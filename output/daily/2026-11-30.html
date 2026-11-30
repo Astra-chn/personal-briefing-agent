@@ -26,275 +26,218 @@ blockquote {
 code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
 </style></head><body><main class="container"><h1>每日个人简报 - 2026-11-30</h1>
 <h2>AI 生成综述</h2>
-<h1>每日个人简报｜2026-11-30</h1>
-<blockquote>
-<p>本期材料以 GitHub、AI 新闻和国际新闻为主。中国政策来源只有两个官网列表页，且标题乱码、无具体政策正文，因此本期<strong>不做中国政策分析</strong>，也不拿 AI/GitHub 新闻硬凑政策结论。</p>
-</blockquote>
+<h1>每日个人简报 · 2026-11-30</h1>
+<p><strong>一句话总览</strong>：今天真正有信息量的是"能源通道风险 + 芯片政治化"这两条国际线，以及"AI 编码工具进入流程化落地"这一条 AI 线。GitHub 里有一个和你方向（Agent 记忆 + MCP）直接对口的项目，但成熟度有限，适合当样本读，不适合当主项目学。中国政策部分本期没有可用材料。</p>
 <hr />
 <h2>一、今日最值得关注的 5 件事</h2>
-<h3>1. iFood 在 15,000 个代码仓库中规模化使用 coding agents</h3>
-<ul>
-<li>来源：OpenAI 客户案例  </li>
-<li>链接：https://openai.com/business/customer-stories/ifood</li>
-<li>为什么重要：这说明 coding agent 的难点不在“生成一段代码”，而在<strong>仓库级检索、权限控制、工作流集成和人工审阅</strong>。材料没有摘要，具体做法未知，但“15,000 个仓库”这个规模本身说明它已不是玩具 demo。</li>
-<li>对你有什么用：你关注 AI Agent 和后端转 AI，这个案例最贴近你的方向。建议你按“小仓库 + 完整流程”练手，而不是一上来追求大规模。</li>
-</ul>
-<h3>2. OpenAI 谈“对抗性蒸馏”防护</h3>
-<ul>
-<li>来源：OpenAI  </li>
-<li>链接：https://openai.com/index/combatting-adversarial-distillation</li>
-<li>为什么重要：材料说 OpenAI 用“模型训练、防护措施、检测、执法”分层应对能力提取。趋势是：模型安全正在从研究话题变成<strong>工程和运营问题</strong>。</li>
-<li>对你有什么用：初学者不必深入，但要知道 RAG/Agent 产品如果调用外部模型，未来可能涉及 API 滥用、数据泄露和合规检测。</li>
-</ul>
-<h3>3. Hebbia 用 GPT-6 Astra 做金融研究，重点是来源覆盖和引用相关性</h3>
-<ul>
-<li>来源：OpenAI  </li>
-<li>链接：https://openai.com/business/customer-stories/hebbia</li>
-<li>为什么重要：材料提到预发布评测在“来源覆盖、引用相关性、呈现质量”上有提升。这说明研究型 AI 的竞争点不只是回答得像不像，而是<strong>引用是否可核验、来源是否全面</strong>。</li>
-<li>对你有什么用：你做 RAG 项目时，应该把“引用来源”和“覆盖检查”作为核心功能，而不是最后才补。</li>
-</ul>
-<h3>4. pxc：用本地 AI 模型做图片编辑，结果以新图层返回</h3>
-<ul>
-<li>来源：GitHub  </li>
-<li>链接：https://github.com/phil-haderer/pxc</li>
-<li>为什么重要：它把文生图、扩图、填充、移除、编辑、放大整合进 ComfyUI，并且结果作为新图层进入编辑流程。Python 项目，167 stars。</li>
-<li>对你有什么用：适合了解“本地模型 + 工作流编排 + 可撤销编辑”的产品思路。但 ComfyUI 工作流对初学者偏复杂，不建议作为第一个项目。</li>
-</ul>
-<h3>5. 哥斯达黎加以“国家安全”为由拒绝联合国特别报告员入境</h3>
-<ul>
-<li>来源：The Guardian、BBC  </li>
-<li>链接：https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories  </li>
-<li>链接：https://www.bbc.co.uk/news/articles/c6wy4wkkd97no</li>
-<li>为什么重要：涉及联合国人权机制、东道国入境权、巴以议题。材料只描述事件和联合国人权高专的不满，没有更多后续。</li>
-<li>对你有什么用：这是国际组织运作和外交摩擦的案例，但<strong>材料没有提供它与科技、就业、产业政策的直接关联</strong>，不建议强行解读为对你的职业环境有直接影响。</li>
-</ul>
+<h3>1. 霍尔木兹海峡：油轮触雷 + 伊朗"两天开放"提案</h3>
+<p>伊朗海军称三艘油轮在海峡触雷，并指责美方"误导性保证"；伊朗外长阿拉格齐称"两天提案"仍在桌上。
+<strong>为什么重要</strong>：霍尔木兹是全球原油与液化天然气运输的关键通道，任何通行风险都会先反映在油价、航运保险和运费上，再传导到通胀和利率预期。
+<strong>对你有什么用</strong>：这是"宏观环境变量"，不是明天就要行动的新闻。但如果你在关注就业市场，能源价格抬升会压制企业招聘预算，属于"间接但真实"的影响。
+<strong>注意</strong>：目前是单一来源（半岛电视台）且事件仍在发展，不要当成已确定的长期趋势。
+<a href="https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss">链接</a></p>
+<h3>2. 美国民主党将就黄仁勋与 Alice Huang 的往来质询</h3>
+<p>英伟达 CEO 将出席众议院情报委员会，民主党议员表示要问"你向她提供了什么信息"，背景是对中国获得美国最强芯片的担忧。
+<strong>为什么重要</strong>：芯片出口管制已经从"政策文件"进入"国会问责"阶段，说明管制会继续收紧而不是放松。
+<strong>对你有什么用</strong>：算力成本和 AI 供应链的不确定性会持续；国内对"国产算力适配、推理优化、合规"的岗位需求是这条线的直接产物。
+<strong>注意</strong>：这是国会质询程序，相关指控未经证实，材料本身也只是议员的表态。
+<a href="https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang">链接</a></p>
+<h3>3. 巴新总理称关闭台湾办事处是为换取中国支持其加入联合国</h3>
+<p>马拉佩把这步操作与布干维尔独立诉求挂钩，议会周三投票。
+<strong>为什么重要</strong>：太平洋岛国是近年外交博弈的密集区，"一个中国原则"在此类双边交易中被直接当作筹码使用。
+<strong>对你有什么用</strong>：如果你备考公考，这是"外交 + 一个中国原则 + 联合国机制"的现成时事素材。答题时用官方口径，外媒报道只作背景理解。
+<a href="https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss">链接</a></p>
+<h3>4. Revolut 用 OpenAI 模型和 Codex，编码时间下降 30–60%</h3>
+<p>OpenAI 官方客户故事：用于缩短开发时间、规模化金融犯罪调查，同时不牺牲安全合规。
+<strong>为什么重要</strong>：这是"AI 编码从个人补全工具 → 团队流程环节"的信号。厂商客户故事有营销属性，数字不能当独立基准，但落地场景描述有参考价值。
+<strong>对你有什么用</strong>：不要被 30–60% 吓到或诱惑。这类收益来自"有测试、有规范、能审查输出"的团队。初学者现在最该练的是<strong>读懂代码 + 把需求说清楚</strong>，这才是你用好这类工具的前提。
+<a href="https://openai.com/business/customer-stories/revolut">链接</a></p>
+<h3>5. <code>anima-brain</code>：本地优先的 AI 伴侣记忆与情感连续性（Python SDK + MCP）</h3>
+<p>89 stars / 23 forks，主语言标记为 HTML。
+<strong>为什么重要</strong>：它同时踩中你关注的两个点——<strong>Agent 长期记忆</strong>和 <strong>MCP 集成</strong>。MCP 正在成为 Agent 调用外部工具/数据的通用接口，这个概念本身比这个仓库更值得学。
+<strong>对你有什么用</strong>：适合作为"一个 Agent 记忆模块长什么样"的阅读样本，不适合当主力学习项目（stars 少、成熟度未知、HTML 占比高说明前端展示可能占大头）。
+<a href="https://github.com/spearsheep/anima-brain">链接</a></p>
 <hr />
-<h2>二、GitHub 热门项目</h2>
-<h3>1. phil-haderer/pxc</h3>
-<ul>
-<li>链接：https://github.com/phil-haderer/pxc</li>
-<li>语言：Python｜Stars：167｜Forks：14</li>
-<li>内容：通过 ComfyUI 调用本地 AI 模型，做文生图、扩图、填充、移除、编辑、放大；结果作为新图层返回；支持 Windows 和 Linux。</li>
-<li>是否适合你：<strong>中等偏上，适合作为兴趣项目，不适合作为入门第一个项目。</strong><br />
-  你可以学到：本地模型调用、ComfyUI 工作流、图层化编辑思路。但需要先理解 ComfyUI 和图像处理基础，初学者容易卡在环境配置。</li>
-</ul>
-<h3>2. genalyu/office-cursor</h3>
-<ul>
-<li>链接：https://github.com/genalyu/office-cursor</li>
-<li>语言：Python｜Stars：60｜Forks：0</li>
-<li>内容：macOS 上的 Word/PowerPoint 伴侣，可审阅 AI 修改、在打开的文档中接受修改、搜索公共领域图片。</li>
-<li>是否适合你：<strong>适合读代码和产品设计，不适合直接复现。</strong><br />
-  它只支持 macOS，且依赖 Office 环境。但“AI 修改需要人工逐条审阅和接受”这个交互值得你学习，做 Agent 工具时可以直接借鉴。</li>
-</ul>
-<h3>3. Taocrypt/MicMask</h3>
-<ul>
-<li>链接：https://github.com/Taocrypt/MicMask</li>
-<li>语言：Kotlin｜Stars：70｜Forks：9</li>
-<li>内容：安卓端原生实时 AI 变声，无需 Root、无需虚拟机，本地 RVC 推理，延迟约 300ms。</li>
-<li>是否适合你：<strong>目前不建议投入。</strong><br />
-  涉及 Android、Kotlin、音频处理和本地推理，门槛较高。你可以关注它“本地低延迟推理”的思路，但不适合作为后端转 AI 的练手项目。</li>
-</ul>
+<h2>二、GitHub 热门项目（按对你的适配度排序）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>是什么</th>
+<th>适合你吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>anima-brain</strong></td>
+<td>本地优先的 AI 记忆/情感连续性，Python SDK + MCP 集成 + 可选 Web 展示</td>
+<td>⭐⭐⭐⭐ <strong>最适合</strong>。Python SDK 对初学者友好；MCP 是 Agent 生态的关键概念。建议只看 README + examples，跑通最小 demo，别通读源码</td>
+</tr>
+<tr>
+<td><strong>xnews</strong></td>
+<td>海外创始人帖子 &amp; AI 视频的中文改写聚合，HTML</td>
+<td>⭐⭐ <strong>一般</strong>。可看它怎么组织"抓取 → 改写 → 输出"的流水线，对你关注的"自动化工具"有一点参考；但代码价值有限，且内容改写涉及版权与信息源问题</td>
+</tr>
+<tr>
+<td><strong>locus</strong></td>
+<td>Rust + GPUI 写的 Windows 数据库客户端，161 stars / 3 forks</td>
+<td>⭐ <strong>不适合现在学</strong>。Rust + GPU 渲染框架门槛高，且 forks 极少说明社区参与度低。可以当"数据库客户端该有哪些功能"的产品参考，别投入时间写代码</td>
+</tr>
+</tbody>
+</table>
 <hr />
-<h2>三、AI 发展动态</h2>
-<h3>趋势 1：Agent 落地转向“规模化工程”</h3>
-<p>iFood 案例的关键词是“15,000 个仓库”。材料没有细节，但方向明确：coding agent 要进入真实研发流程，必须解决仓库检索、权限、评测、人工审阅和回滚。<br />
-<strong>对你的影响：</strong> 学 Agent 不要只学 prompt 和框架 API，要学“怎么让 Agent 在受限范围内可靠完成任务”。</p>
-<h3>趋势 2：研究型 AI 更强调引用和来源覆盖</h3>
-<p>Hebbia 的评测维度是来源覆盖、引用相关性、呈现质量。<br />
-<strong>对你的影响：</strong> 你做 RAG 项目时，建议把“每条结论附来源链接”和“来源覆盖检查”做成默认功能。这比堆模型参数更有区分度。</p>
-<h3>趋势 3：模型安全工程化</h3>
-<p>OpenAI 的对抗性蒸馏防护采用训练、防护、检测、执法分层。<br />
-<strong>对你的影响：</strong> 短期不用深入，但要知道调用模型的产品会越来越关注滥用检测和合规。你做工具时，至少要有日志和权限边界意识。</p>
+<h2>三、AI 发展动态与趋势判断</h2>
+<ol>
+<li><strong>AI 编码进入"流程化"阶段</strong>（Revolut 案例）：趋势不是"AI 替代程序员"，而是"团队把 AI 嵌进开发流程，并要求可审查、可合规"。→ 你的护城河是<strong>能判断输出对不对</strong>，不是打字速度。</li>
+<li><strong>AI 治理讨论升温</strong>（OpenAI 战略未来负责人 Dean Ball《The Silent Consensus》）：讨论更强 AI 如何重塑社会、人们如何保留对机构的控制。这是观点文章不是产品发布，但对公考/政策方向的人有价值——"AI 治理"正在成为政策话语的一部分。</li>
+<li><strong>内容授权模式成型</strong>（Le Groupe Figaro × OpenAI）：新闻以摘要 + 摘录 + 原文链接进 ChatGPT。这其实就是 <strong>RAG 产品的标准形态</strong>：检索原文 → 生成摘要 → 回链溯源。你做 RAG 练手时可以照这个结构设计。</li>
+</ol>
 <hr />
-<h2>四、国际形势</h2>
-<h3>1. 哥斯达黎加拒绝联合国特别报告员入境</h3>
+<h2>四、国际形势（及与科技/就业/政策环境的关系）</h2>
 <ul>
-<li>来源：Guardian、BBC（链接见上）</li>
-<li>材料内容：Francesca Albanese 原计划赴哥斯达黎加大学接受荣誉博士，在圣何塞机场被拦，哥方称“国家安全”理由；联合国人权高专表达不满。</li>
-<li>与科技/就业/政策环境的关系：<strong>材料没有提供直接关联。</strong> 这更多是国际组织、东道国主权和人权议题的摩擦。对你个人的科技就业没有可直接操作的结论。</li>
+<li><strong>能源通道风险</strong>（霍尔木兹）：→ 油价/运费 → 通胀 → 利率 → 企业招聘预算。传导链长，但是真实存在的宏观变量。</li>
+<li><strong>芯片政治化</strong>（黄仁勋质询）：→ 出口管制趋紧 → 算力成本与供应链不确定 → 国内"国产算力适配、推理优化、合规"需求上升。这是<strong>最直接关联你职业方向</strong>的一条。</li>
+<li><strong>太平洋外交</strong>（巴新）：→ "一个中国原则"作为双边交易筹码的使用方式，公考面试可用。</li>
+<li><strong>澳门国安法首案</strong>（Au Kam San 被判 12 年半，欧盟谴责）：→ 外媒视角下对港澳法治环境的评估，会影响外资与人才预期。<strong>注意信息源单一（卫报），且属外媒叙述，不要直接当事实结论引用。</strong>
+  <a href="https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china">链接</a></li>
 </ul>
-<h3>2. 台湾台北市长选举：反对党守住台北，执政党在其他票仓获胜</h3>
-<ul>
-<li>来源：BBC  </li>
-<li>链接：https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo</li>
-<li>材料内容：反对党挡下“北京批评者”保住台北市长位；执政党在被视为反对党票仓的其他地区获胜。</li>
-<li>与科技/就业/政策环境的关系：材料只给选举结果，没有产业政策细节。地缘政治会影响长期科技供应链预期，但<strong>本期材料不足以推出具体就业或政策结论</strong>。</li>
-</ul>
-<h3>3. 阿根廷阻止福克兰群岛石油钻探的请求被驳回</h3>
-<ul>
-<li>来源：BBC  </li>
-<li>链接：https://www.bbc.co.uk/news/articles/c84gnq3qq9rno</li>
-<li>材料内容：英国-以色列合资公司准备勘探油气，阿根廷以主权主张寻求阻止但被驳回。</li>
-<li>与科技/就业/政策环境的关系：这是主权争议和能源议题，材料没有涉及科技或就业。<strong>不做过度延伸。</strong></li>
-</ul>
-<p><strong>总结：</strong> 本期国际新闻集中在人权机制、选举和主权争议，和你的 AI 学习、后端转 AI 没有直接材料支撑的关联。知道即可，不必用来指导职业决策。</p>
 <hr />
 <h2>五、中国国家政策</h2>
-<p>本期两个 <code>china_policy</code> 条目均为官网列表页，标题乱码，摘要只写“中国国家政策官网列表页条目”，<strong>没有具体政策正文、发布时间和政策内容</strong>。</p>
-<ul>
-<li>链接：http://www.ccdi.gov.cn/</li>
-<li>链接：https://www.gov.cn/home/2023-03/29/content_5748953.htm</li>
-</ul>
-<p>因此本期<strong>无法做有效政策分析</strong>。建议你直接访问上述官网核对原始信息，不要根据列表页标题推断政策方向。公考备考时也应以原文为准。</p>
+<p><strong>本期没有可用的政策材料。</strong> 抓到的两条（中国政府网/全国政协、最高人民检察院）标题为乱码、无正文、时间为"未知"，属于列表页抓取失败，无法据此得出任何政策结论。我不拿 GitHub 或 AI 新闻来替代这部分。</p>
+<p>如果你想补这块，建议直接去 <code>gov.cn</code> 的"国务院政策文件库"按周查看，比等聚合强。</p>
 <hr />
-<h2>六、对你的个人建议</h2>
-<h3>本周可执行的动作</h3>
-<ol>
-<li>
-<p><strong>做一个“带引用”的最小 RAG 项目</strong>
-   - 选 10～20 篇公开文档，做问答。
-   - 强制每条回答列出来源段落和链接。
-   - 加一个简单检查：问题涉及几个来源，实际引用了几个。
-   - 目的：对齐 Hebbia 案例强调的“来源覆盖 + 引用相关性”，而不是只做聊天 demo。</p>
-</li>
-<li>
-<p><strong>用一个小仓库练 coding agent 流程</strong>
-   - 流程：读 issue → 检索相关文件 → 生成修改建议 → 人工审阅 → 输出 diff。
-   - 不要追求 15,000 个仓库，先在一个你能完全理解的小项目里跑通。
-   - 目的：理解 iFood 案例背后的工程问题：上下文、权限、审阅、回滚。</p>
-</li>
-<li>
-<p><strong>GitHub 项目按优先级处理</strong>
-   - <code>pxc</code>：有兴趣可以跑通 ComfyUI，了解本地图像工作流；不作为主线。
-   - <code>office-cursor</code>：读它的交互设计，学习“AI 修改必须人工接受”的模式。
-   - <code>MicMask</code>：暂不投入，门槛偏高。</p>
-</li>
-<li>
-<p><strong>政策信息只信原文</strong>
-   - 本期政策材料无效。公考和政策关注建议直接看 gov.cn、ccdi.gov.cn 原文，不依赖二手摘要。
-   - 看到乱码或列表页，不要强行总结。</p>
-</li>
-<li>
-<p><strong>国际新闻保持背景关注，不做过度推断</strong>
-   - 本期三条国际新闻</p>
-</li>
-</ol>
+<h2>六、给你的具体行动建议</h2>
+<p><strong>今天就做（1 小时）</strong>
+1. <code>git clone</code> anima-brain，只读 README 和 <code>examples/</code>，跑通一个最小 demo。
+2. 花 20 分钟搞清楚 <strong>MCP 是什么</strong>：它解决的是"Agent 怎么标准化地调用外部工具和数据"。这个概念你以后做任何 Agent 项目都会用到。</p>
+<p><strong>本周做（一个周末）</strong>
+3. 做一个<strong>自己的最小 RAG</strong>：把你的笔记/文档做向量检索 + 简单对话记忆，能跑通"提问 → 检索 → 带出处回答"就行。<strong>做一个烂的，胜过读十个开源项目。</strong></p>
 <h2>一、今日最值得关注的 5 件事</h2>
 <ul>
-<li><strong>phil-haderer/pxc</strong>（GitHub，评分 3.96）：Python 项目，Stars 167，适合评估是否能拆成练手项目。</li>
-<li><strong>Costa Rica bars UN rapporteur on Palestinian territories from entering the country</strong>（www.theguardian.com，评分 3.88）：命中国际关键词 Gaza、Israel，有助于判断外部环境和科技政策变化。</li>
-<li><strong>genalyu/office-cursor</strong>（GitHub，评分 3.72）：Python 项目，Stars 60，适合评估是否能拆成练手项目。</li>
-<li><strong>Costa Rica bars UN Special Rapporteur from entering country for award</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Gaza、Israel，有助于判断外部环境和科技政策变化。</li>
-<li><strong>Taocrypt/MicMask</strong>（GitHub，评分 3.44）：Kotlin 项目，Stars 70，适合评估是否能拆成练手项目。</li>
+<li><strong>spearsheep/anima-brain</strong>（GitHub，评分 4.08）：HTML 项目，Stars 89，适合评估是否能拆成练手项目。</li>
+<li><strong>Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says</strong>（www.aljazeera.com，评分 3.72）：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+<li><strong>PNG leader says he closed Taiwan office to win China’s UN backing</strong>（www.aljazeera.com，评分 3.64）：命中国际关键词 China、Taiwan，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Democrats to question Jensen Huang on what information he gave Alice Huang</strong>（www.theguardian.com，评分 3.64）：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
+<li><strong>‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures</strong>（www.theguardian.com，评分 3.6）：命中国际关键词 China，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>二、GitHub 热门项目</h2>
-<h3>phil-haderer/pxc</h3>
+<h3>spearsheep/anima-brain</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/phil-haderer/pxc</li>
-<li>评分：3.96</li>
-<li>简介：Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint). Stars: 167; Forks: 14; Language: Python</li>
-<li>为什么值得关注：Python 项目，Stars 167，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/spearsheep/anima-brain</li>
+<li>评分：4.08</li>
+<li>简介：Local-first memory and emotional continuity for AI companions. Python SDK, MCP integrations, and an optional web showcase. Stars: 89; Forks: 23; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 89，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>genalyu/office-cursor</h3>
+<h3>sao-coding/locus</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/genalyu/office-cursor</li>
-<li>评分：3.72</li>
-<li>简介：A macOS companion for Microsoft Word and PowerPoint. Review AI edits, accept them in your open document, and search public-domain images from one app. Stars: 60; Forks: 0; Language: Python</li>
-<li>为什么值得关注：Python 项目，Stars 60，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/sao-coding/locus</li>
+<li>评分：3.36</li>
+<li>简介：A fast, smooth database client for Windows. Built with Rust and GPUI. Stars: 161; Forks: 3; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 161，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>Taocrypt/MicMask</h3>
+<h3>joeseesun/xnews</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/Taocrypt/MicMask</li>
-<li>评分：3.44</li>
-<li>简介：安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android Stars: 70; Forks: 9; Language: Kotlin</li>
-<li>为什么值得关注：Kotlin 项目，Stars 70，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/joeseesun/xnews</li>
+<li>评分：3.16</li>
+<li>简介：X News — overseas founder posts &amp; AI videos, rewritten in Qiaomu Chinese Stars: 144; Forks: 18; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 144，适合评估是否能拆成练手项目。</li>
 </ul>
 <h2>三、AI 发展动态</h2>
-<h3>Hebbia sees improvements in financial research with GPT-6 Astra</h3>
+<h3>How Revolut raises ambition without lowering the bar</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/business/customer-stories/hebbia</li>
-<li>评分：3.38</li>
-<li>简介：Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.</li>
-<li>为什么值得关注：命中关键词 RAG，可能影响学习方向或技术判断。</li>
-</ul>
-<h3>Combatting adversarial distillation</h3>
-<ul>
-<li>来源：openai.com</li>
-<li>链接：https://openai.com/index/combatting-adversarial-distillation</li>
-<li>评分：3.3</li>
-<li>简介：OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.</li>
+<li>链接：https://openai.com/business/customer-stories/revolut</li>
+<li>评分：3.54</li>
+<li>简介：Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
-<h3>How iFood scales coding agents across 15,000 repositories</h3>
+<h3>The Silent Consensus</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/business/customer-stories/ifood</li>
-<li>评分：3.24</li>
-<li>简介：无摘要</li>
-<li>为什么值得关注：命中关键词 coding agent，可能影响学习方向或技术判断。</li>
+<li>链接：https://openai.com/index/the-silent-consensus</li>
+<li>评分：3.06</li>
+<li>简介：Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership</li>
+<li>评分：3.06</li>
+<li>简介：Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
 <h2>四、国际形势</h2>
-<h3>Costa Rica bars UN rapporteur on Palestinian territories from entering the country</h3>
+<h3>Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss</li>
+<li>评分：3.72</li>
+<li>简介：Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.</li>
+<li>为什么值得关注：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>PNG leader says he closed Taiwan office to win China’s UN backing</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss</li>
+<li>评分：3.64</li>
+<li>简介：James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.</li>
+<li>为什么值得关注：命中国际关键词 China、Taiwan，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Democrats to question Jensen Huang on what information he gave Alice Huang</h3>
 <ul>
 <li>来源：www.theguardian.com</li>
-<li>链接：https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories</li>
-<li>评分：3.88</li>
-<li>简介：Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue readi...</li>
-<li>为什么值得关注：命中国际关键词 Gaza、Israel，有助于判断外部环境和科技政策变化。</li>
-</ul>
-<h3>Costa Rica bars UN Special Rapporteur from entering country for award</h3>
-<ul>
-<li>来源：feeds.bbci.co.uk</li>
-<li>链接：https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&amp;at_campaign=rss</li>
+<li>链接：https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang</li>
 <li>评分：3.64</li>
-<li>简介：Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.</li>
-<li>为什么值得关注：命中国际关键词 Gaza、Israel，有助于判断外部环境和科技政策变化。</li>
+<li>简介：Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips. Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.” Continue reading...</li>
+<li>为什么值得关注：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty</h3>
+<h3>‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures</h3>
 <ul>
-<li>来源：feeds.bbci.co.uk</li>
-<li>链接：https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss</li>
-<li>评分：3.36</li>
-<li>简介：But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.</li>
-<li>为什么值得关注：命中国际关键词 Taiwan，有助于判断外部环境和科技政策变化。</li>
-</ul>
-<h3>Argentina's bid to stop Falklands oil drilling rejected</h3>
-<ul>
-<li>来源：feeds.bbci.co.uk</li>
-<li>链接：https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss</li>
-<li>评分：3.36</li>
-<li>简介：A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.</li>
-<li>为什么值得关注：命中国际关键词 Israel，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china</li>
+<li>评分：3.6</li>
+<li>简介：EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week. “I think I’m going to be here a while,” he told her. No one in the family, least of all Au, foresaw how much of an understatement that would be. This month, the 69-year-old was sentenced to 12 and a half years for a host of crimes including subversion. The former legislator – one of Macau...</li>
+<li>为什么值得关注：命中国际关键词 China，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>五、中国国家政策</h2>
-<h3>å½å®¶çå¯å§åä¼</h3>
+<h3>å ¨å½æ¿å</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：http://www.ccdi.gov.cn/</li>
+<li>链接：http://www.cppcc.gov.cn/</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
-<h3>å½å¡é¢é¨é¨ç½ç«</h3>
+<h3>æé«äººæ°æ£å¯é¢</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：https://www.gov.cn/home/2023-03/29/content_5748953.htm</li>
+<li>链接：http://www.spp.gov.cn/</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
 <h2>六、对我的个人建议</h2>
 <ol>
-<li>优先拆解：phil-haderer/pxc。</li>
-<li>重点阅读：Costa Rica bars UN rapporteur on Palestinian territories from entering the country。</li>
+<li>优先拆解：spearsheep/anima-brain。</li>
+<li>重点阅读：Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says。</li>
 <li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
 </ol>
 <h2>七、来源链接</h2>
 <ul>
-<li><a href="https://github.com/phil-haderer/pxc">phil-haderer/pxc</a> - GitHub</li>
-<li><a href="https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories">Costa Rica bars UN rapporteur on Palestinian territories from entering the country</a> - www.theguardian.com</li>
-<li><a href="https://github.com/genalyu/office-cursor">genalyu/office-cursor</a> - GitHub</li>
-<li><a href="https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&amp;at_campaign=rss">Costa Rica bars UN Special Rapporteur from entering country for award</a> - feeds.bbci.co.uk</li>
-<li><a href="https://github.com/Taocrypt/MicMask">Taocrypt/MicMask</a> - GitHub</li>
-<li><a href="https://openai.com/business/customer-stories/hebbia">Hebbia sees improvements in financial research with GPT-6 Astra</a> - openai.com</li>
-<li><a href="https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss">Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty</a> - feeds.bbci.co.uk</li>
-<li><a href="https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss">Argentina's bid to stop Falklands oil drilling rejected</a> - feeds.bbci.co.uk</li>
-<li><a href="https://openai.com/index/combatting-adversarial-distillation">Combatting adversarial distillation</a> - openai.com</li>
-<li><a href="https://openai.com/business/customer-stories/ifood">How iFood scales coding agents across 15,000 repositories</a> - openai.com</li>
-<li><a href="http://www.ccdi.gov.cn/">å½å®¶çå¯å§åä¼</a> - 中国政府网</li>
-<li><a href="https://www.gov.cn/home/2023-03/29/content_5748953.htm">å½å¡é¢é¨é¨ç½ç«</a> - 中国政府网</li>
+<li><a href="https://github.com/spearsheep/anima-brain">spearsheep/anima-brain</a> - GitHub</li>
+<li><a href="https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss">Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says</a> - www.aljazeera.com</li>
+<li><a href="https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss">PNG leader says he closed Taiwan office to win China’s UN backing</a> - www.aljazeera.com</li>
+<li><a href="https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang">Democrats to question Jensen Huang on what information he gave Alice Huang</a> - www.theguardian.com</li>
+<li><a href="https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china">‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures</a> - www.theguardian.com</li>
+<li><a href="https://openai.com/business/customer-stories/revolut">How Revolut raises ambition without lowering the bar</a> - openai.com</li>
+<li><a href="https://github.com/sao-coding/locus">sao-coding/locus</a> - GitHub</li>
+<li><a href="https://github.com/joeseesun/xnews">joeseesun/xnews</a> - GitHub</li>
+<li><a href="https://openai.com/index/the-silent-consensus">The Silent Consensus</a> - openai.com</li>
+<li><a href="https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership">Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT</a> - openai.com</li>
+<li><a href="http://www.cppcc.gov.cn/">å ¨å½æ¿å</a> - 中国政府网</li>
+<li><a href="http://www.spp.gov.cn/">æé«äººæ°æ£å¯é¢</a> - 中国政府网</li>
 </ul></main></body></html>
