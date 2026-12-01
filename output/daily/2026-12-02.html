@@ -1,0 +1,242 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-02</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报｜2026-12-02</h1>
+<p><strong>先说明材料范围</strong>：本期材料时间为 2026-11-18 至 2026-12-01，主要是 GitHub 项目、OpenAI 动态、两条国际新闻，以及两条中国政府网页面（无有效政策正文）。这不是一份“12 月 2 日当天新闻全集”，下面会区分事实和推断。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p>按“对你（后端转 AI、Agent/RAG、项目学习）的相关度”排序，不是按材料评分排序。</p>
+<h3>1. OpenAI：编码 Agent 正在加速 AI 研究，但能力“参差不齐”</h3>
+<ul>
+<li>链接：https://openai.com/index/research-acceleration-jagged-frontier</li>
+<li>事实：OpenAI 度量了编码 Agent 对 AI 研究的加速程度，指出其表现并不均衡，并讨论这对“递归自我改进”意味着什么。材料没有给出具体提升数字。</li>
+<li>为什么重要：这说明 Agent 的价值不在“全能”，而在“某些环节很强、某些环节会出错”。工程上的重点因此是<strong>任务拆分 + 评估 + 人工审查</strong>，不是追求全自动。</li>
+<li>对你：你学 Agent 时，应该同时学“怎么测它”，而不只是“怎么调它”。这比再做一个聊天 Demo 更有用。</li>
+</ul>
+<h3>2. clippy：本地 AI 长视频转竖屏切片工具（Python）</h3>
+<ul>
+<li>链接：https://github.com/hajdu-patrik/clippy</li>
+<li>事实：输入长视频、播客、直播流，输出带字幕的 9:16 竖屏片段；有聊天应用和 CLI，英文，Python，78 stars。</li>
+<li>为什么重要：这是一个典型的“本地 AI + 自动化流水线”小项目，链路清晰：转写 → 选段 → 裁剪 → 字幕 → 导出。</li>
+<li>对你：<strong>本期最适合你动手拆解的项目</strong>。Python 门槛低，且每一步都能单独替换成你自己的实现。注意它只有 78 stars，属于早期项目，代码质量和维护情况需要你自己看 issue 和提交记录。</li>
+</ul>
+<h3>3. EchoBench：本地优先的移动测试工作台（TypeScript/Electron）</h3>
+<ul>
+<li>链接：https://github.com/Echoxiawan/echobench</li>
+<li>事实：支持录制、回放、定位器校验、多端同步、AI CSV 导出；Electron 桌面版，通过 GitHub Releases 更新；TypeScript，82 stars，材料评分 4.04（本期最高）。</li>
+<li>为什么重要：它把“测试录制回放”做成了完整桌面工具，是学习<strong>工程化结构</strong>（桌面壳、设备通信、数据导出）的参考。</li>
+<li>对你：适合<strong>读架构</strong>，不适合作为第一个动手项目。TypeScript + Electron + 移动端调试，对初学者同时上手这三个方向偏重。建议只看 README、目录结构和数据流，不逐行读。</li>
+</ul>
+<h3>4. UpaSārathi：知识图谱 + “检验 AI 是否迎合你”的测试框架</h3>
+<ul>
+<li>链接：https://github.com/HimanshuMohanty-Git24/upasarathi</li>
+<li>事实：把 13 部主要奥义书做成可读、可听、可提问的知识图谱，并附带一个 harness，用来测试 AI 是否会“告诉你你想听的话”；TypeScript，87 stars。</li>
+<li>为什么重要：它同时包含两个对你很关键的东西：<strong>知识图谱/结构化知识</strong> 和 <strong>AI 迎合性评估</strong>。后者是 RAG 和 Agent 落地时最容易被忽略的质量问题。</li>
+<li>对你：内容主题是宗教文本，但你完全可以迁移思路——把公考常识、政策文件做成小型知识图谱，再做一个“用户给错误前提时，模型会不会顺着说”的测试集。</li>
+</ul>
+<h3>5. 国际两条：俄乌袭击升级 + 卡塔尔斡旋美伊</h3>
+<ul>
+<li>BBC：俄罗斯白天大规模袭击乌克兰一座关键桥梁，基辅 5 人死亡、50 多人受伤<br />
+  https://www.bbc.co.uk/news/articles/cxj0514zge6yo</li>
+<li>Al Jazeera：卡塔尔外交部称正努力恢复美伊谈判<br />
+  https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks</li>
+<li>为什么重要：两条都是时政高频考点级别的信息，但材料<strong>只给了事件本身</strong>，没有给油价、供应链、国防预算、签证政策等数据。</li>
+<li>对你：适合做时政积累，不适合据此推断“科技行业要涨/要跌”。具体关系见第四节。</li>
+</ul>
+<hr />
+<h2>二、GitHub 项目（本期 star 都不高，别当“热门榜”看）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言/Stars</th>
+<th>是否适合你</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Echoxiawan/echobench</td>
+<td>TypeScript，82</td>
+<td>中等：适合读架构</td>
+<td>先看 README 和目录，理解“录制-回放-定位器校验”的数据流</td>
+</tr>
+<tr>
+<td>hajdu-patrik/clippy</td>
+<td>Python，78</td>
+<td><strong>最适合动手</strong></td>
+<td>拆成转写、切片、字幕三步，先做不接 AI 的 CLI 骨架</td>
+</tr>
+<tr>
+<td>HimanshuMohanty-Git24/upasarathi</td>
+<td>TypeScript，87</td>
+<td>中等：思路可迁移</td>
+<td>重点看它的“AI 迎合性”测试怎么设计，不必照搬主题</td>
+</tr>
+<tr>
+<td>ProtonLumo/lumo-desktop</td>
+<td>Rust，104</td>
+<td>暂不建议</td>
+<td>材料只有一句“codebase”，无功能说明；Rust 学习曲线陡，信息不足</td>
+</tr>
+</tbody>
+</table>
+<p><strong>提醒</strong>：这四个项目 star 都在 80–104 之间，属于早期项目。学习前先看 license、最近提交、issue 是否有人维护，别直接投入大量时间。</p>
+<hr />
+<h2>三、AI 发展动态</h2>
+<p><strong>1. 企业 Agent 从“演示”走向“客户体验工作流”</strong>
+- Netomi 用 OpenAI 模型做“Agentic Digital Experience Studio”，按每个</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>Echoxiawan/echobench</strong>（GitHub，评分 4.04）：TypeScript 项目，Stars 82，适合评估是否能拆成练手项目。</li>
+<li><strong>hajdu-patrik/clippy</strong>（GitHub，评分 3.72）：Python 项目，Stars 78，适合评估是否能拆成练手项目。</li>
+<li><strong>HimanshuMohanty-Git24/upasarathi</strong>（GitHub，评分 3.72）：TypeScript 项目，Stars 87，适合评估是否能拆成练手项目。</li>
+<li><strong>Netomi unlocks the agentic web for the enterprise</strong>（openai.com，评分 3.72）：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+<li><strong>Research acceleration: The jagged frontier</strong>（openai.com，评分 3.7）：命中关键词 OpenAI、coding agent，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>Echoxiawan/echobench</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/Echoxiawan/echobench</li>
+<li>评分：4.04</li>
+<li>简介：EchoBench — local-first Android/iOS mobile test studio: recording, replay, locator validation, multi-device sync and AI CSV export; Electron desktop with GitHub Releases updates. 本机优先的 Android/iOS 移动测试工作台：录制、回放、定位器校验、多端同步、AI 用例导出，支持 Electron 桌面版和 GitHub 更新。 Stars: 82; Forks: 10; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 82，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>hajdu-patrik/clippy</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/hajdu-patrik/clippy</li>
+<li>评分：3.72</li>
+<li>简介：Local AI clipper: long videos, podcasts and streams in, vertical 9:16 clips with captions out. Chat app + CLI, English. Stars: 78; Forks: 1; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 78，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>HimanshuMohanty-Git24/upasarathi</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/HimanshuMohanty-Git24/upasarathi</li>
+<li>评分：3.72</li>
+<li>简介：UpaSārathi (उपसारथि): the 13 Principal Upanishads as a knowledge graph you can read, hear and ask, and a harness that tests whether AI tells you what you want to hear. Stars: 87; Forks: 29; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 87，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>ProtonLumo/lumo-desktop</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/ProtonLumo/lumo-desktop</li>
+<li>评分：3.36</li>
+<li>简介：The Lumo Desktop codebase Stars: 104; Forks: 11; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 104，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Netomi unlocks the agentic web for the enterprise</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/netomi-2026</li>
+<li>评分：3.72</li>
+<li>简介：Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Research acceleration: The jagged frontier</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/research-acceleration-jagged-frontier</li>
+<li>评分：3.7</li>
+<li>简介：OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</li>
+<li>为什么值得关注：命中关键词 OpenAI、coding agent，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Advancing chip design with OpenAI models</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/advancing-chip-design-with-our-models</li>
+<li>评分：3.58</li>
+<li>简介：OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>People must remain in control of the future</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/people-must-remain-in-control-of-the-future</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Russia strikes key Ukrainian bridge in major daytime attack</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Qatar says it’s trying to revive US-Iran talks</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss</li>
+<li>评分：3.36</li>
+<li>简介：Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.</li>
+<li>为什么值得关注：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é¦é¡µ</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>é®ç®±</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：Echoxiawan/echobench。</li>
+<li>重点阅读：Russia strikes key Ukrainian bridge in major daytime attack。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/Echoxiawan/echobench">Echoxiawan/echobench</a> - GitHub</li>
+<li><a href="https://github.com/hajdu-patrik/clippy">hajdu-patrik/clippy</a> - GitHub</li>
+<li><a href="https://github.com/HimanshuMohanty-Git24/upasarathi">HimanshuMohanty-Git24/upasarathi</a> - GitHub</li>
+<li><a href="https://openai.com/business/customer-stories/netomi-2026">Netomi unlocks the agentic web for the enterprise</a> - openai.com</li>
+<li><a href="https://openai.com/index/research-acceleration-jagged-frontier">Research acceleration: The jagged frontier</a> - openai.com</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&amp;at_campaign=rss">Russia strikes key Ukrainian bridge in major daytime attack</a> - feeds.bbci.co.uk</li>
+<li><a href="https://openai.com/index/advancing-chip-design-with-our-models">Advancing chip design with OpenAI models</a> - openai.com</li>
+<li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss">Qatar says it’s trying to revive US-Iran talks</a> - www.aljazeera.com</li>
+<li><a href="https://github.com/ProtonLumo/lumo-desktop">ProtonLumo/lumo-desktop</a> - GitHub</li>
+<li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future">People must remain in control of the future</a> - openai.com</li>
+<li><a href="https://www.gov.cn/">é¦é¡µ</a> - 中国政府网</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
+</ul></main></body></html>
