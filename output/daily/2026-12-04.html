@@ -1,0 +1,261 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-04</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-04</h1>
+<p>先说本期材料的局限：<code>china_policy</code> 只有两条编码错误（乱码）的政府网站列表页，没有可用政策内容；因此本期无法给出任何中国政策结论，下面会单独说明，不会拿 GitHub/AI 新闻补缺。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p><strong>1. 黄仁勋在美国参议院听证会遭质询，焦点是 AI 芯片走私和国家安全</strong>
+<a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss">BBC</a>｜2026-12-03</p>
+<ul>
+<li>发生了什么：Nvidia CEO 在参议院听证会上被就 AI 芯片走私进入中国、国家安全问题严厉质询。</li>
+<li>为什么重要：这是美国立法层面对芯片出口管制的公开施压，不是单纯的口水仗。芯片流向问题被摆到参议院台面上，通常意味着后续监管只会更紧。</li>
+<li>对你的用处：如果你关注 AI 行业就业和创业方向，“算力供给受限”是一个中期变量。国内做推理优化、国产算力适配、模型轻量化的方向会更有需求。但材料只到听证会这一步，没有任何政策落地信息，别过度解读。</li>
+</ul>
+<p><strong>2. 八家巨头联合支持加速采用后量子密码标准</strong>
+<a href="https://openai.com/index/joint-statement-post-quantum-cryptography">OpenAI</a>｜2026-12-02</p>
+<ul>
+<li>发生了什么：Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 联署，支持美国推动更快采用 NIST 后量子密码（PQC）标准。</li>
+<li>为什么重要：这是基础设施层面的迁移信号。密码学换代是长周期工程，一旦大厂集体表态，服务端、证书、密钥管理都要在未来几年跟进。</li>
+<li>对你的用处：你是后端转 AI，这是少数“既属后端、又和 AI 安全沾边、且还处在早期”的领域。现在花两小时搞懂 PQC 是什么、为什么 RSA/ECC 会受威胁，性价比很高，面试也能聊。</li>
+</ul>
+<p><strong>3. TypeScript 办公套件 MROffice 迁移为 MRNote，主打 MCP + Copilot 编辑真实 Office 文件</strong>
+<a href="https://github.com/XinaTian/MROffice">GitHub</a>｜2026-12-04｜5024 stars</p>
+<ul>
+<li>发生了什么：MR Office 并入 MRNote，原仓库内容迁移到 github.com/mrnote-ai/MRNote。核心卖点是 Copilot 直接编辑真实的 Word/Excel/PPT 文件，并支持通过 MCP 接入 Claude、ChatGPT、Codex。</li>
+<li>为什么重要：它代表了一类正在成型的模式——“AI 通过标准协议操作真实软件和文件”，而不是在聊天框里生成一段文本让你自己复制。</li>
+<li>对你的用处：这是你关注方向（AI Agent + 自动化工具）里最直接的一条。但项目本身很大，别去通读源码，重点看它的 MCP 接入方式。</li>
+</ul>
+<p><strong>4. AI 正在进入“安全工程”日常流程：GoDaddy、Intuit 两个落地案例</strong>
+<a href="https://openai.com/business/customer-stories/godaddy">GoDaddy 案例</a>｜<a href="https://openai.com/business/customer-stories/intuit">Intuit 案例</a></p>
+<ul>
+<li>发生了什么：GoDaddy 用 OpenAI Daybreak 加速代码审查和漏洞分类、强化红队测试；Intuit 和 OpenAI 做了 NightFalcon，用业务上下文加 AI 能力自动做安全调查和修复指引。</li>
+<li>为什么重要：AI 在企业里的角色正从“帮你写代码”走向“帮你审代码、查漏洞、跑调查”。这类工作过去是安全团队的重复劳动，现在被自动化。</li>
+<li>对你的用处：这说明“AI + 安全运营”是一个真实的岗位需求方向，而且比“AI 写代码”竞争小。你后端出身，天然懂系统和日志，这是优势。</li>
+</ul>
+<p><strong>5. Hebbia 用 GPT-6 Astra 做金融研究评测：赢在引用质量</strong>
+<a href="https://openai.com/business/customer-stories/hebbia">OpenAI</a>｜2026-11-20</p>
+<ul>
+<li>发生了什么：Hebbia 在预发布阶段测试 GPT-6 Astra 做金融研究，发现来源覆盖率、引用相关性、呈现质量有提升。</li>
+<li>为什么重要：注意它评测的指标不是“答案对不对”，而是“来源覆盖、引用是否相关”。这说明 RAG 类应用的竞争点已经从“能不能答”变成“能不能给出可核查的依据”。</li>
+<li>对你的用处：你关注 RAG，这条直接给了你一套现成的项目评测维度，比你凭感觉说“我的 RAG 效果不错”有用得多。</li>
+</ul>
+<hr />
+<h2>二、GitHub 热门项目（附是否适合你）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言/热度</th>
+<th>是什么</th>
+<th>适合你吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/XinaTian/MROffice">XinaTian/MROffice</a> → MRNote</td>
+<td>TypeScript，5.0k★</td>
+<td>开源办公套件，Copilot 编辑真实 Office 文件，支持 MCP</td>
+<td>⚠️ <strong>不适合通读源码</strong>（项目太大）。适合当工具用，重点看它的 MCP 集成文档和配置方式</td>
+</tr>
+<tr>
+<td><a href="https://github.com/piomin/ai-software-factory">piomin/ai-software-factory</a></td>
+<td>Dockerfile，238★</td>
+<td>跑在 K8s/OpenShift 上，用 Tekton + vLLM 搭“AI 软件工厂”</td>
+<td>❌ <strong>暂不适合动手</strong>。需要 Kubernetes、CI/CD、模型部署基础，初学者会被环境卡死。可以读它的架构图理解“AI 流水线”概念</td>
+</tr>
+<tr>
+<td><a href="https://github.com/felixbfx/MuleCreate">felixbfx/MuleCreate</a></td>
+<td>Python，93★</td>
+<td>在 3D 空间画线稿，AI 在 Houdini/Blender 里把它建出来，Alpha 阶段</td>
+<td>❌ 不适合。除非你本来就想学 3D，且需要 Houdini/Blender 基础。Alpha 阶段代码不稳定</td>
+</tr>
+<tr>
+<td><a href="https://github.com/h4lo-void/bageo-call">h4lo-void/bageo-call</a></td>
+<td>Rust，77★</td>
+<td>用一台备用 root 安卓手机 + 自己的 SIM 卡，做 AI 接电话/代打电话，含骚扰拦截、转写、摘要</td>
+<td>❌ <strong>不建议复现</strong>（Rust + root 手机，门槛高）。✅ 但<strong>值得读它的产品设计</strong>：语音 Agent 怎么拆成“接听—转写—判断—代打”几步，这个思路你能用到别的自动化项目里</td>
+</tr>
+</tbody>
+</table>
+<p>一句话总结：<strong>今天这四个项目对初学者都不友好</strong>，最值得你花时间的是 MROffice 的 MCP 接入方式，以及 bageo-call 的任务拆分思路。</p>
+<hr />
+<h2>三、AI 发展动态</h2>
+<p><strong>趋势一：AI 从“生成”走向“操作真实系统”。</strong> MROffice 通过 MCP 让 Claude/ChatGPT/Codex 编辑真实 Office 文件，是这一趋势的具体体现。协议标准化（MCP）正在成为 Agent 调用外部工具的事实接口。</p>
+<p><strong>趋势二：AI 安全成为企业采购的独立场景。</strong> GoDaddy（代码审查、漏洞分类、红队）和 Intuit（自动调查与修复）都不是“生成内容”的案例，是“自动化安全流程”的案例。这说明 AI 落地正在往运维、安全、合规这些后台职能走。</p>
+<p><strong>趋势三：RAG 的竞争点转向可核查性。</strong> Hebbia 的评测维度（来源覆盖、引用相关性、呈现质量）值得记住，这是行业在给“好用”下定义。</p>
+<p><strong>趋势四：AI 与密码学的交叉变紧。</strong> 后量子密码的联合声明说明，AI 公司的安全责任已经延伸到基础密码设施层面。</p>
+<hr />
+<h2>四、国际形势</h2>
+<p><strong>（1）美中芯片博弈进入国会层面</strong>
+黄仁勋被参议院质询，议题包括芯片走私和国家安全。材料只显示质询本身，<strong>没有任何新规出台</strong>。和科技/就业的关系：如果出口管制继续收紧，算力成本与供给会成为国内 AI 公司的长期约束，这会抬高“降本增效类技术”（推理优化、小模型、国产硬件适配）的相对价值。这是基于材料的合理推断，不是材料直接结论。</p>
+<p><strong>（2）乌克兰拦截弹短缺，美国寻求欧洲协助</strong>
+<a href="https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify">Al Jazeera</a>｜2026-12-03</p>
+<p>材料显示：泽连斯基要求更多拦截弹，鲁比奥称美国正寻求欧洲帮助供应。和科技/就业的关系：材料里<strong>没有</strong>关于科技产业或就业的直接数据，只能说防务采购压力在上升。我不会据此推断具体岗位机会。</p>
+<p><strong>（3）注意</strong>：今天两条世界新闻都和“安全”有关——一条是技术出口安全，一条是军事安全。整体环境对“安全相关技术能力”是利好，这对你选择细分方向有参考价值。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期无可用材料。</strong></p>
+<p>两条 <code>china_policy</code> 条目分别是：
+- 全国人大网 http://www.npc.gov.cn/ （标题乱码，内容为“官网列表页条目”）
+- 国家监察委员会网 http://www.ccdi.gov.cn/ （同上）</p>
+<p>这两条只有网站入口，<strong>没有任何政策条文、发布日期或具体内容</strong>，而且标题是编码错误。按你的要求，我不拿 GitHub 或 AI 新闻去拼凑政策结论。</p>
+<p>如果今天确实需要政策信息，建议直接访问上面两个官网，或等下一期有正常抓取结果再看。</p>
+<hr />
+<h2>六、给你的具体行动建议</h2>
+<p><strong>优先级 1（本周做，约 3 小时）：打通一个 MCP 小 demo</strong>
+- 目标：让一个支持 MCP 的客户端（Claude 或 ChatGPT 桌面端）调用一个你自己写的 MCP server，完成一次“读文件 + 写</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>XinaTian/MROffice</strong>（GitHub，评分 4.99）：TypeScript 项目，Stars 5024，适合评估是否能拆成练手项目。</li>
+<li><strong>piomin/ai-software-factory</strong>（GitHub，评分 4.37）：Dockerfile 项目，Stars 238，适合评估是否能拆成练手项目。</li>
+<li><strong>felixbfx/MuleCreate</strong>（GitHub，评分 4.16）：Python 项目，Stars 93，适合评估是否能拆成练手项目。</li>
+<li><strong>h4lo-void/bageo-call</strong>（GitHub，评分 4.08）：Rust 项目，Stars 77，适合评估是否能拆成练手项目。</li>
+<li><strong>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</strong>（feeds.bbci.co.uk，评分 3.88）：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>XinaTian/MROffice</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/XinaTian/MROffice</li>
+<li>评分：4.99</li>
+<li>简介：MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex. Stars: 5024; Forks: 278; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 5024，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>piomin/ai-software-factory</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/piomin/ai-software-factory</li>
+<li>评分：4.37</li>
+<li>简介：AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM Stars: 238; Forks: 43; Language: Dockerfile</li>
+<li>为什么值得关注：Dockerfile 项目，Stars 238，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>felixbfx/MuleCreate</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/felixbfx/MuleCreate</li>
+<li>评分：4.16</li>
+<li>简介：Sketch in 3D space with lines – and hand the sketch to an AI that builds it in Houdini or Blender. Alpha. Stars: 93; Forks: 7; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 93，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>h4lo-void/bageo-call</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/h4lo-void/bageo-call</li>
+<li>评分：4.08</li>
+<li>简介：AI phone assistant for your real phone number: Gemini Live answers and makes calls through a spare rooted Android phone (Pixel) with your own SIM. Call screening, spam/scam call stalling, transcripts, summaries. Self-hosted, open source. 八哥 AI 接電話／代打電話 Stars: 77; Forks: 4; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 77，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Joint statement on transition to post-quantum cryptography</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/joint-statement-post-quantum-cryptography</li>
+<li>评分：3.64</li>
+<li>简介：Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</li>
+<li>为什么值得关注：命中关键词 Anthropic、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>How GoDaddy brings OpenAI Daybreak into everyday security work</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/godaddy</li>
+<li>评分：3.5</li>
+<li>简介：GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Intuit and OpenAI build NightFalcon to secure complex workflows</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/intuit</li>
+<li>评分：3.44</li>
+<li>简介：NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Hebbia sees improvements in financial research with GPT-6 Astra</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/hebbia</li>
+<li>评分：3.38</li>
+<li>简介：Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.</li>
+<li>为什么值得关注：命中关键词 RAG，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.88</li>
+<li>简介：The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.</li>
+<li>为什么值得关注：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Zelenskyy pushes for interceptors as Russian attacks intensify</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss</li>
+<li>评分：3.64</li>
+<li>简介：US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>å ¨å½äººå¤§</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.npc.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>å½å®¶çå¯å§åä¼</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.ccdi.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：XinaTian/MROffice。</li>
+<li>重点阅读：Jensen Huang says AI chips were smuggled into China in bruising Senate hearing。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/XinaTian/MROffice">XinaTian/MROffice</a> - GitHub</li>
+<li><a href="https://github.com/piomin/ai-software-factory">piomin/ai-software-factory</a> - GitHub</li>
+<li><a href="https://github.com/felixbfx/MuleCreate">felixbfx/MuleCreate</a> - GitHub</li>
+<li><a href="https://github.com/h4lo-void/bageo-call">h4lo-void/bageo-call</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a> - feeds.bbci.co.uk</li>
+<li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography">Joint statement on transition to post-quantum cryptography</a> - openai.com</li>
+<li><a href="https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss">Zelenskyy pushes for interceptors as Russian attacks intensify</a> - www.aljazeera.com</li>
+<li><a href="https://openai.com/business/customer-stories/godaddy">How GoDaddy brings OpenAI Daybreak into everyday security work</a> - openai.com</li>
+<li><a href="https://openai.com/business/customer-stories/intuit">Intuit and OpenAI build NightFalcon to secure complex workflows</a> - openai.com</li>
+<li><a href="https://openai.com/business/customer-stories/hebbia">Hebbia sees improvements in financial research with GPT-6 Astra</a> - openai.com</li>
+<li><a href="http://www.npc.gov.cn/">å ¨å½äººå¤§</a> - 中国政府网</li>
+<li><a href="http://www.ccdi.gov.cn/">å½å®¶çå¯å§åä¼</a> - 中国政府网</li>
+</ul></main></body></html>
