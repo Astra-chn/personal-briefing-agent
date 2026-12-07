@@ -26,285 +26,238 @@ blockquote {
 code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
 </style></head><body><main class="container"><h1>每日个人简报 - 2026-12-07</h1>
 <h2>AI 生成综述</h2>
-<h1>每日个人简报｜2026-12-07</h1>
-<p><strong>本期材料局限先说明：</strong>
-- <code>world_news</code> 多数条目摘要只有时间戳，只有标题可读，不能据此展开细节。
-- <code>china_policy</code> 两条是中国政府网列表页，且标题乱码，<strong>没有可用的政策原文内容</strong>。
-- 因此本期“国际形势”“中国国家政策”只做<strong>线索级提示</strong>，不硬凑结论。</p>
+<h1>每日个人简报 · 2026-12-07</h1>
+<p><strong>一句话总结</strong>：本期唯一与你目标（AI Agent、后端转 AI）高度对口的材料，是一个小型 Agent 教学仓库；AI 侧的三条消息都指向“企业级落地与渠道整合”；政策侧材料不可用，不要据此下结论。</p>
 <hr />
 <h2>一、今日最值得关注的 5 件事</h2>
-<h3>1. OfinTech Desk：把“读文件→算数→填表→留来源→人工确认”做成 Agent 流水线</h3>
-<ul>
-<li>来源：GitHub｜https://github.com/OfinTech/ofinTech-Desk</li>
-<li>它读账本、表格、文档和收件箱，用代码做算术，把结果填进你自己的 Excel/Word，并给每个数字标来源；发送或修改前必须人工确认；支持自带云模型或本地模型。Python，87 stars。</li>
-<li><strong>为什么重要</strong>：这不是“让 AI 聊天”，而是把 AI 放进真实业务文件和高风险操作里，重点在<strong>可追溯来源 + 人工审批</strong>。</li>
-<li><strong>对你有什么用</strong>：这是“后端转 AI”很好的架构参考——工具调用、文件读写、来源标注、人工确认，都是企业落地 Agent 的关键模块。</li>
-</ul>
-<h3>2. “9.9万亿元让创新有保险”：科技金融/创新风险分担线索</h3>
-<ul>
-<li>来源：163.com｜https://www.163.com/dy/article/LDCD0TQN0530QRMB.html</li>
-<li>标题指向“创新保险”，但摘要只有时间戳，<strong>无法确认 9.9 万亿元的具体口径、覆盖范围和发布主体</strong>。</li>
-<li><strong>为什么值得留意</strong>：如果属实，说明政策方向在用保险机制分担科技创新风险，属于“科技政策 + 金融工具”的结合。</li>
-<li><strong>对你有什么用</strong>：公考/申论可积累“科技保险、风险分担、耐心资本”这类表述，但<strong>必须去原文或 gov.cn 核实后再用</strong>。</li>
-</ul>
-<h3>3. 世界级产业集群：制造强国叙事的持续强化</h3>
-<ul>
-<li>来源：千龙网｜https://china.qianlong.com/2026/1206/8759710.shtml</li>
-<li>这是“好评中国”评论文章，主题是从“各有所长”到“聚而成强”，讲世界级产业集群支撑制造强国。</li>
-<li><strong>为什么重要</strong>：产业集群是产业政策、就业结构、区域发展的核心词，和高端制造、供应链韧性直接相关。</li>
-<li><strong>对你有什么用</strong>：如果你关注公考或产业政策，这类文章适合提炼“集群化、链式协同、制造强国”的表述；但它是评论，不是政策文件。</li>
-</ul>
-<h3>4. 印度芯片补贴争论：各国科技产业政策都在被“算账”</h3>
-<ul>
-<li>来源：Business Today｜https://www.businesstoday.in/technology/news/story/bt-big-story-why-raghuram-rajans-chip-subsidy-argument-faces-the-test-of-history-571081-2026-12-04</li>
-<li>标题显示讨论 Raghuram Rajan 对芯片补贴的论点“面临历史检验”。摘要没有具体观点，<strong>不能编造他支持或反对什么</strong>。</li>
-<li><strong>为什么重要</strong>：芯片补贴不是印度独有，各国都在争论“政府砸钱扶芯片是否有效”。这直接影响科技竞争、财政资源分配和相关就业。</li>
-<li><strong>对你有什么用</strong>：观察科技政策时，别只看“投了多少钱”，要看<strong>补贴效率、产业外溢、人才供给</strong>这三个维度。</li>
-</ul>
-<h3>5. OpenAI Performance Factory：用 Codex 工作流自动找性能问题</h3>
-<ul>
-<li>来源：OpenAI｜https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</li>
-<li>OpenAI 用 Codex 驱动的 workflow 发现并修复性能问题，让 ChatGPT 保持快速。</li>
-<li><strong>为什么重要</strong>：AI 不只写业务代码，还在介入<strong>性能工程、基础设施维护</strong>这类后端硬活。</li>
-<li><strong>对你有什么用</strong>：后端转 AI 不一定要做模型，<strong>“AI + 性能排查/回归检测/日志分析”</strong>是很现实的方向，和你的后端背景直接衔接。</li>
-</ul>
+<p><strong>1. GitHub 出现“从零学 Agentic AI”项目，主题和你完全对口</strong>
+<a href="https://github.com/Ramakm/agentic-ai-from-scratch">Ramakm/agentic-ai-from-scratch</a>｜Python｜120 stars / 44 forks
+- 为什么重要：它明确是“learn → build → ship”的学习型仓库，正好符合你“通过项目学习”的方式。
+- 注意：star 数不高（120），说明它不是社区验证过的成熟教程。fork/star 比接近 1:2.7，说明确实有人动手改代码，这一点比纯收藏型项目好。
+- 对你：<strong>这是今天最值得打开的一个链接</strong>，但先看 README 完整度、最近提交时间和是否有依赖说明，再决定投入。</p>
+<p><strong>2. OpenAI 同时扩大与 Salesforce、AWS 的合作</strong>
+<a href="https://openai.com/index/expanding-our-salesforce-partnership">Salesforce 合作</a>｜<a href="https://openai.com/index/openai-aws-reinvent-2026">AWS 合作</a>
+- 为什么重要：两条消息都在讲同一件事——模型能力正在被接入企业已有的业务流程（销售、营销、收入运营）和云基础设施（安全防护、生产环境部署）。
+- 对你：后端转 AI 的现实路径，重点在<strong>把模型接入已有系统、把流程串起来</strong>，而不在训练模型。这类岗位要的正是“懂后端 + 会调模型 + 会做集成”。</p>
+<p><strong>3. OpenAI 经济研究：企业使用前沿推理模型的需求在增长</strong>
+<a href="https://openai.com/index/the-demand-for-frontier-intelligence">The demand for frontier intelligence</a>
+- 为什么重要：这是需求侧信号，说明“推理型模型”在企业中的使用在扩散，且不同岗位用法不同。
+- 注意：这是 OpenAI 自己发布的研究，存在自我背书倾向，看趋势即可，别当成中立统计。</p>
+<p><strong>4. 印度推进芯片产业，但短期追不上台韩</strong>
+<a href="https://www.bbc.co.uk/news/articles/c54gn3mwgx8no">BBC 报道</a>
+- 为什么重要：全球芯片供应链在尝试分散化，但报道本身明确说“需要时间”。这是长期结构性变化，不是短期就业冲击。
+- 对你：如果你关注科技就业，这类消息的价值是“判断未来 3–5 年产业地理”，而不是“下个月岗位变化”。</p>
+<p><strong>5. 澳大利亚电气化落后于亚洲贸易伙伴（WWF-Australia 分析）</strong>
+<a href="https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification">Guardian 报道</a>
+- 为什么重要：亚洲主要经济体在加速电气化，澳煤、澳气出口市场面临收缩风险，这会影响澳经济和相关就业结构。
+- 注意：来源是环保组织的分析报告，属于倡议性材料，结论方向可信但幅度需谨慎看待。</p>
 <hr />
-<h2>二、GitHub 热门项目（按材料列出，附适合度）</h2>
+<h2>二、GitHub 热门项目（含是否适合你）</h2>
 <table>
 <thead>
 <tr>
 <th>项目</th>
-<th>语言/Stars</th>
-<th>是什么</th>
+<th>语言 / 热度</th>
 <th>是否适合你</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>OfinTech Desk</strong></td>
-<td>Python / 87</td>
-<td>读账本表格文档，代码算数，填 Excel/Word，标来源，人工确认</td>
-<td><strong>最适合作为架构学习样本</strong>。业务复杂，不建议一上来全跑通；先读它的工具调用、文件写入、人工审批设计</td>
+<td><a href="https://github.com/Ramakm/agentic-ai-from-scratch">agentic-ai-from-scratch</a></td>
+<td>Python，120★/44 fork</td>
+<td><strong>最适合</strong>。主题 = Agent，形式 = 边学边做。风险是仓库小、文档可能不全，先验证再投入。</td>
 </tr>
 <tr>
-<td><strong>bridge</strong></td>
-<td>JavaScript / 98</td>
-<td>本地工作区通过 MCP 接 Gemini、Claude、ChatGPT、DeepSeek</td>
-<td><strong>适合了解 MCP 和本地-云端桥接</strong>。JS 对你可能稍陌生，但概念价值高；先跑官方 MCP 示例再读它</td>
+<td><a href="https://github.com/yincongcyincong/VA">VA（语音交互 + 3D 虚拟人）</a></td>
+<td>JavaScript，53★/3 fork</td>
+<td><strong>不适合上手，适合读架构</strong>。涉及语音打断、本地 3D 渲染、多平台，对初学者门槛高。可以只看它怎么组织“语音→LLM→响应”的链路。</td>
 </tr>
 <tr>
-<td><strong>MRNote</strong></td>
-<td>TypeScript / 150</td>
-<td>AI 工作区，写作、绘图、规划、Word/Excel/PPT/PDF 编辑</td>
-<td><strong>不适合初学者直接改</strong>。TypeScript 大型协作项目，适合当产品形态参考，不适合当第一个练手项目</td>
+<td><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">final-round-ai-desktop</a></td>
+<td>HTML，163★/0 fork</td>
+<td><strong>谨慎</strong>。0 fork 但 163 star、主语言标 HTML，与“桌面 AI 面试助手”的描述不太吻合，可能是展示页或引流仓库。不要作为学习主线。</td>
 </tr>
 <tr>
-<td><strong>ai-image-upscaler</strong></td>
-<td>未知 / 176</td>
-<td>Windows 本地 AI 图片放大 4 倍，不联网</td>
-<td><strong>不建议投入学习</strong>。语言未知、摘要信息少、偏桌面工具，和你的 Agent/RAG/后端方向关联弱</td>
+<td><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">ai-visual-prompt-cookbook</a></td>
+<td>HTML，160★/0 fork</td>
+<td><strong>可选</strong>。JSON 风格提示词合集，技术门槛低，练提示词工程可以翻，但和 Agent/RAG 无关。同样是 0 fork，别当技术项目学。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>注意</strong>：MRNote 显示 150 stars、0 forks，ai-image-upscaler 语言未知，材料信息有限，判断时保留谨慎。</p>
+<p><strong>观察</strong>：今天这批项目普遍 star 数不高，且两个 160★ 项目 fork 为 0，属于“被浏览多、被动手少”的类型。别把 star 当质量证明。</p>
 <hr />
-<h2>三、AI 发展动态</h2>
-<p>本期两条 OpenAI 材料，指向同一个趋势：<strong>AI 从“单点问答”转向“嵌入业务流程 + 自动化工程”。</strong></p>
-<ol>
-<li>
-<p><strong>法律行业：连接业务上下文、建可复用工作流</strong>
-   - https://openai.com/business/learn/connected-intelligence-for-in-house-legal
-   - 面向公司法务团队，强调连接业务上下文、构建可复用 workflow、更好利用外部律师。
-   - <strong>趋势</strong>：企业 AI 的卖点不再是模型多强，而是<strong>能不能接上企业自己的上下文和流程</strong>。这正是 RAG 和 Agent 的核心问题。</p>
-</li>
-<li>
-<p><strong>Performance Factory：AI 参与自身基础设施的性能优化</strong>
-   - https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
-   - 用 Codex 驱动的工作流找性能问题并修复。
-   - <strong>趋势</strong>：AI 开始进入“工程效率”环节，性能、回归、日志分析都可能被 Agent 辅助。</p>
-</li>
-</ol>
-<p><strong>对你的判断</strong>：学 AI 不要只学调 API。<strong>上下文连接、工作流编排、人工确认、可观测性</strong>，才是企业真正缺的能力，也更适合后端出身的人。</p>
+<h2>三、AI 发展动态（趋势判断）</h2>
+<p>三条 OpenAI 消息可以合成一个判断：<strong>AI 竞争的重心正从“模型能力展示”转向“嵌入别人已有的工作流和云平台”。</strong></p>
+<ul>
+<li>Salesforce 合作：把销售/营销/收入运营流程搬进 ChatGPT 和插件体系 → 模型变成业务入口。</li>
+<li>AWS 合作：强调网络安全防御和“把 AI 带到生产环境” → 企业最痛的是上线和合规，不是 demo。</li>
+<li>需求研究：企业用推理模型的角色和用法在分化 → 说明采购方开始按岗位细化场景。</li>
+</ul>
+<p><strong>对你的含义</strong>：
+1. 后端经验在这里是优势，不是包袱——生产部署、权限、稳定性、集成，正是企业落地的瓶颈。
+2. 学 Agent 时，重点应该是<strong>“怎么接进真实系统、怎么处理失败和监控”</strong>，而不是只做聊天 demo。
+3. RAG 的长期价值在“企业私有数据 + 业务流程”，这和上面两条合作消息的方向一致。</p>
 <hr />
-<h2>四、国际形势</h2>
-<p><strong>本期可直接用的国际材料只有一条：印度芯片补贴争论。</strong>
-- https://www.businesstoday.in/technology/news/story/bt-big-story-why-raghuram-rajans-chip-subsidy-argument-faces-the-test-of-history-571081-2026-12-04</p>
-<p>能说的只有：
-- 芯片补贴是各国科技产业政策的核心争议点；
-- 争论焦点通常在于<strong>补贴是否有效、是否造成资源错配、能否形成产业竞争力</strong>；
-- 这会间接影响科技就业结构、财政投向和全球供应链布局。</p>
-<p><strong>不能说的</strong>：材料没有提供美国、欧洲、日韩等更多国际动态，也没有具体补贴规模、政策文本或就业数据。<strong>本期不宜据此判断“全球科技政策转向”之类的大结论。</strong></p>
-<p>另外几条 <code>world_news</code> 实际是中国国内内容（创新保险、产业集群、股市标题），不应硬归为国际形势。</p>
+<h2>四、国际形势（只谈与科技/就业/政策环境的关联）</h2>
+<p><strong>1. 泽连斯基访英，警告俄将加大“混合攻击”并针对金融市场</strong>
+<a href="https://www.bbc.co.uk/news/articles/crwy4j7yvw4do">BBC</a>
+- 关联点：如果这类警告持续，欧洲在网络安全、金融系统韧性上的投入会维持高位，网络安全相关岗位需求偏强。
+- 克制说明：这是政治人物在访问中的表态，属于警告而非已发生事件，不要放大为“市场即将动荡”。</p>
+<p><strong>2. 印度芯片雄心 vs 台韩差距</strong>
+- 关联点：各国产业政策继续押注半导体自主，长期会改变芯片制造的就业分布；但报道明确说“需要时间”。
+- 对你的直接就业影响：<strong>短期接近于零</strong>，属于背景认知。</p>
+<p><strong>3. 澳大利亚电气化落后</strong>
+- 关联点：能源转型速度差异 → 传统能源出口相关就业承压、新能源与电网相关岗位增加。
+- 注意：数据来自 WWF-Australia 的分析，方向性参考，不当作官方统计。</p>
+<p><strong>本期没有关于中国对外政策或中美关系的直接材料，以上不构成对中国政策环境的推断。</strong></p>
 <hr />
 <h2>五、中国国家政策</h2>
-<p><strong>本期没有可用的政策原文。</strong>
-- <code>china_policy</code> 两条均为中国政府网列表页，标题乱码，无实质内容：
-  - https://www.gov.cn/home/2023-03/29/content_5748953.htm
-  - https://www.gov.cn/home/2023-03/29/content_5748955.htm
-- 只能从 <code>world_news</code> 标题看到两个<strong>线索级</strong>关键词：
-  1. <strong>创新保险 / 9.9 万亿元</strong>：可能涉及科技金融、创新风险分担，但具体政策口径未核实。
-  2. <strong>世界级产业集群 / 制造强国</strong>：评论文章，反映产业政策话语，不是政策文件。</p>
-<p><strong>结论</strong>：本期不要基于这些标题写政策分析。要看中国政策，直接去 <strong>gov.cn</strong> 找原文，尤其是发改委、工信部、科技部、财政部的最新文件。</p>
-<p>另外，“大跌之后突然放出大招”这类标题党，<strong>信息量为零，不建议纳入判断</strong>。</p>
+<p><strong>本期政策材料不可用，我不做任何解读。</strong></p>
+<p>两条 china_policy 条目存在明显问题：
+- 标题是乱码（编码错误），可辨认的是“最高人民法院”“地方政府网站”；
+- 链接分别是 <code>court.gov.cn</code> 首页和 <code>gov.cn</code> 的一个 2023 年导航页；
+- 时间为“未知”，摘要仅为“国家政策官网列表页条目”。</p>
+<p>也就是说，<strong>这是两个网站入口，不是政策文件</strong>。没有任何可引用的政策内容，任何“政策风向”的说法都会是编造。</p>
+<p><strong>你应该自己做的</strong>：直接打开 <a href="https://www.gov.cn">gov.cn</a> 看“国务院政策文件库”当日更新，<a href="http://www.court.gov.cn">court.gov.cn</a> 看司法解释与典型案例发布。如果你在备考公考，这个信息源问题需要优先修掉——政策简报的价值全在“原文可核”。</p>
 <hr />
-<h2>六、对你的个人建议</h2>
-<h3>今天就能做</h3>
-<ol>
-<li><strong>读 OfinTech Desk 的 README 和目录结构</strong>，只回答三个问题：它怎么读文件？怎么标来源？哪里做人工确认？不用跑通。</li>
-<li><strong>读 OpenAI Performance Factory 文章</strong>，记下它的工作流步骤：发现问题→定位→修复→验证。这套流程可以迁移到你的后端项目。</li>
-</ol>
-<h3>本周做一个最小项目（最适合你的学习方式）</h3>
-<p>用 Python 做一个“迷你 OfinTech”：
-- 输入：一个 Excel 表格；
-- 处理：pandas 做计算；
-- 输出：openpyxl 写回 Excel，每个结果旁边加“来源列”；
-- 加一个 <code>input()</code> 或简单确认步骤，人工点确认后才写入；
-- 最后写 200 字说明：哪些步骤适合交给 Agent，哪些必须人工。</p>
-<p>这个项目同时练到：<strong>文件读写、数据处理、来源追溯、人工审批</strong>，正好是 AI Agent 落地的核心。</p>
-<h3>学 MCP，但别一上来读 bridge</h3>
-<ul>
-<li>先跑通官方 MCP 示例，理解“工具暴露给模型”的机制；</li>
-<li>再回头看 <code>bridge</code> 怎么把本地工作区接给多个模型；</li>
-<li>你是初学者，<strong>先概念后代码</strong>，否则容易卡在 JS 工程配置上。</li>
-</ul>
-<h3>公考/政策素材</h3>
-<ul>
-<li>不要用“突发重磅利好”这类标题党；</li>
-<li>去 gov.cn 核实“科技保险”“产业集群”原文；</li>
-<li>每个政策词做一张卡片：<strong>政策名、发布主体、核心手段、和科技/就业的关系</strong>。申论用得上。</li>
-</ul>
-<h3>信息源治理</h3>
-<p>本期材料里，真正有信息密度的是 <strong>GitHub 项目 + OpenAI 两篇</strong>；政策类材料质量差。建议你后续把信息源分成三档：
-- 一手：gov.cn、OpenAI 官方、GitHub README；
-- 二手：行业媒体；
-- 噪音：标题党、无摘要时间戳条目。</p>
-<p><strong>一句话总结</strong>：今天最值得你花时间的不是“看新闻”，而是把 OfinTech Desk 的“来源标注 + 人工确认”思路，做成你自己的第一个小项目。</p>
+<h2>六、给你的具体行动建议</h2>
+<p><strong>本周内（3 件事，按顺序做）</strong>
+1. <strong>打开 agentic-ai-from-scratch，用 30 分钟做“可投入性判断”</strong>：看 README 是否有环境安装步骤、最后一次 commit 距今多久、有没有 issue 无人回复。三项都过关才 clone；否则只读代码结构，另找替代教程。
+2. <strong>定一个小目标：跑通一个最小 Agent 闭环</strong>（一个工具调用 + 一次失败重试 + 日志输出）。不要一上来做多 Agent。你的后端经验正好用在“日志、重试、错误处理”上，这是多数教程不做但工作里必须有的部分。
+3. <strong>修好你的政策信息源</strong>：把 gov.cn 政策文件库、court.gov.cn 加入 RSS 或收藏夹，替换掉当前会产出乱码的抓取源。这是工具问题，不是内容问题。</p>
+<p><strong>本月内（2 件事）</strong>
+4. <strong>补 RAG 的“工程侧”而非“模型侧”</strong>：重点学文档切分、检索召回评估、权限隔离、更新机制。理由是本篇 AI 动态里的三条消息都指向“企业私有数据 + 生产环境”，这正是 RAG 的真实战场。
+5. <strong>做一次“后端 → AI”的能力映射表</strong>：左边写你现有的后端技能（接口设计、数据库、部署、监控），右边写 AI 应用需要的能力，标出缺口。这比泛泛“学 AI”有用得多。</p>
+<p><strong>要避开的坑</strong>
+- 不要因为 star 数选项目。今天两个 160★ 项目 fork 都是 0，说明收藏多、实践少。
+- 不要把 OpenAI 自家研究和自家合作公告当作行业中立事实，看方向、不看结论强度。
+- 本期政策材料为零，<strong>不要用 AI 新闻去填补政策判断的空缺</strong>——这两件事没有因果关系。</p>
 <h2>一、今日最值得关注的 5 件事</h2>
 <ul>
-<li><strong>OfinTech/ofinTech-Desk</strong>（GitHub，评分 4.32）：Python 项目，Stars 87，适合评估是否能拆成练手项目。</li>
-<li><strong>9 . 9万亿元让创新有保险 （ 经济新方位 ）</strong>（163.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
-<li><strong>大跌之后 ， 突然放出大招 ， 突发重磅利好 ！</strong>（163.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
-<li><strong>【 好评中国 】 从 各有所长 到 聚而成强 ， 世界级产业集群厚植制造强国根基 - 千龙网 · 中国首都网</strong>（china.qianlong.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
-<li><strong>BT BIG STORY : Why Raghuram Rajan chip subsidy argument faces the test of history</strong>（businesstoday.in，评分 4.22）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Ramakm/agentic-ai-from-scratch</strong>（GitHub，评分 4.16）：Python 项目，Stars 120，适合评估是否能拆成练手项目。</li>
+<li><strong>yincongcyincong/VA</strong>（GitHub，评分 4.16）：JavaScript 项目，Stars 53，适合评估是否能拆成练手项目。</li>
+<li><strong>thebodytheory01-commits/final-round-ai-desktop</strong>（GitHub，评分 3.88）：HTML 项目，Stars 163，适合评估是否能拆成练手项目。</li>
+<li><strong>Zelensky warns UK that Russia 'hates you'</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>India wants to be a chip powerhouse. What's standing in its way?</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Taiwan、chip，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>二、GitHub 热门项目</h2>
-<h3>OfinTech/ofinTech-Desk</h3>
+<h3>Ramakm/agentic-ai-from-scratch</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/OfinTech/ofinTech-Desk</li>
-<li>评分：4.32</li>
-<li>简介：OfinTech Desk reads your ledger, spreadsheets, documents and inbox, does the arithmetic in code, fills in your own Excel and Word files with sources for every figure, and asks a person before it sends or changes anything. Bring any model: a cloud provider with your own key, or a local model. Stars: 87; Forks: 12; Language: Python</li>
-<li>为什么值得关注：Python 项目，Stars 87，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/Ramakm/agentic-ai-from-scratch</li>
+<li>评分：4.16</li>
+<li>简介：Learn Agentic AI from sratch. Learn, build and Ship it for others. Stars: 120; Forks: 44; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 120，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>Manimaran-tech/bridge</h3>
+<h3>yincongcyincong/VA</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/Manimaran-tech/bridge</li>
-<li>评分：4.2</li>
-<li>简介：Universal Local-to-Web AI Coding Harness — Connect Local Workspaces to Gemini, Claude, ChatGPT &amp; DeepSeek via Secure MCP Stars: 98; Forks: 12; Language: JavaScript</li>
-<li>为什么值得关注：JavaScript 项目，Stars 98，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/yincongcyincong/VA</li>
+<li>评分：4.16</li>
+<li>简介：Hands-free voice interaction with any LLM, featuring voice interruption and a locally running 3D avatar across platforms. Stars: 53; Forks: 3; Language: JavaScript</li>
+<li>为什么值得关注：JavaScript 项目，Stars 53，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>mrnote-ai/MRNote</h3>
+<h3>thebodytheory01-commits/final-round-ai-desktop</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/mrnote-ai/MRNote</li>
-<li>评分：4.08</li>
-<li>简介：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). Stars: 150; Forks: 0; Language: TypeScript</li>
-<li>为什么值得关注：TypeScript 项目，Stars 150，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/thebodytheory01-commits/final-round-ai-desktop</li>
+<li>评分：3.88</li>
+<li>简介：Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions Stars: 163; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 163，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>Onyxoacolander/ai-image-upscaler</h3>
+<h3>SenpaiSpide664/ai-visual-prompt-cookbook</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/Onyxoacolander/ai-image-upscaler</li>
-<li>评分：3.6</li>
-<li>简介：Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account. Stars: 176; Forks: 87; Language: Unknown</li>
-<li>为什么值得关注：Unknown 项目，Stars 176，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook</li>
+<li>评分：3.44</li>
+<li>简介：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation Stars: 160; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 160，适合评估是否能拆成练手项目。</li>
 </ul>
 <h2>三、AI 发展动态</h2>
-<h3>Connected intelligence for in-house legal</h3>
+<h3>The demand for frontier intelligence</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/business/learn/connected-intelligence-for-in-house-legal</li>
-<li>评分：3.06</li>
-<li>简介：Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.</li>
+<li>链接：https://openai.com/index/the-demand-for-frontier-intelligence</li>
+<li>评分：3.4</li>
+<li>简介：OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
-<h3>How OpenAI’s Performance Factory keeps ChatGPT fast</h3>
+<h3>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</li>
-<li>评分：2.86</li>
-<li>简介：Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.</li>
+<li>链接：https://openai.com/index/expanding-our-salesforce-partnership</li>
+<li>评分：3.16</li>
+<li>简介：OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>OpenAI and AWS expand partnership at re:Invent</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/openai-aws-reinvent-2026</li>
+<li>评分：3.16</li>
+<li>简介：OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
 <h2>四、国际形势</h2>
-<h3>9 . 9万亿元让创新有保险 （ 经济新方位 ）</h3>
+<h3>Zelensky warns UK that Russia 'hates you'</h3>
 <ul>
-<li>来源：163.com</li>
-<li>链接：https://www.163.com/dy/article/LDCD0TQN0530QRMB.html</li>
-<li>评分：4.24</li>
-<li>简介：20261205T123000Z</li>
-<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>大跌之后 ， 突然放出大招 ， 突发重磅利好 ！</h3>
+<h3>India wants to be a chip powerhouse. What's standing in its way?</h3>
 <ul>
-<li>来源：163.com</li>
-<li>链接：https://www.163.com/dy/article/LDFN95RO0519B7K0.html</li>
-<li>评分：4.24</li>
-<li>简介：20261206T073000Z</li>
-<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Despite a government push, catching up with Taiwan or South Korea will take time, say experts.</li>
+<li>为什么值得关注：命中国际关键词 Taiwan、chip，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>【 好评中国 】 从 各有所长 到 聚而成强 ， 世界级产业集群厚植制造强国根基 - 千龙网 · 中国首都网</h3>
+<h3>Australia lags behind Asian trading partners in electrification, report finds</h3>
 <ul>
-<li>来源：china.qianlong.com</li>
-<li>链接：https://china.qianlong.com/2026/1206/8759710.shtml</li>
-<li>评分：4.24</li>
-<li>简介：20261206T041500Z</li>
-<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
-</ul>
-<h3>BT BIG STORY : Why Raghuram Rajan chip subsidy argument faces the test of history</h3>
-<ul>
-<li>来源：businesstoday.in</li>
-<li>链接：https://www.businesstoday.in/technology/news/story/bt-big-story-why-raghuram-rajans-chip-subsidy-argument-faces-the-test-of-history-571081-2026-12-04</li>
-<li>评分：4.22</li>
-<li>简介：20261204T023000Z</li>
-<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification</li>
+<li>评分：3.64</li>
+<li>简介：WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and...</li>
+<li>为什么值得关注：命中国际关键词 China、Taiwan，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>五、中国国家政策</h2>
-<h3>å½å¡é¢é¨é¨ç½ç«</h3>
+<h3>æé«äººæ°æ³é¢</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：https://www.gov.cn/home/2023-03/29/content_5748953.htm</li>
+<li>链接：http://www.court.gov.cn/</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
-<h3>é©»æ¸¯æ¾³æºæç½ç«</h3>
+<h3>å°æ¹æ¿åºç½ç«</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：https://www.gov.cn/home/2023-03/29/content_5748955.htm</li>
+<li>链接：https://www.gov.cn/home/2023-03/29/content_5748954.htm</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
 <h2>六、对我的个人建议</h2>
 <ol>
-<li>优先拆解：OfinTech/ofinTech-Desk。</li>
-<li>重点阅读：9 . 9万亿元让创新有保险 （ 经济新方位 ）。</li>
+<li>优先拆解：Ramakm/agentic-ai-from-scratch。</li>
+<li>重点阅读：Zelensky warns UK that Russia 'hates you'。</li>
 <li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
 </ol>
 <h2>七、来源链接</h2>
 <ul>
-<li><a href="https://github.com/OfinTech/ofinTech-Desk">OfinTech/ofinTech-Desk</a> - GitHub</li>
-<li><a href="https://www.163.com/dy/article/LDCD0TQN0530QRMB.html">9 . 9万亿元让创新有保险 （ 经济新方位 ）</a> - 163.com</li>
-<li><a href="https://www.163.com/dy/article/LDFN95RO0519B7K0.html">大跌之后 ， 突然放出大招 ， 突发重磅利好 ！</a> - 163.com</li>
-<li><a href="https://china.qianlong.com/2026/1206/8759710.shtml">【 好评中国 】 从 各有所长 到 聚而成强 ， 世界级产业集群厚植制造强国根基 - 千龙网 · 中国首都网</a> - china.qianlong.com</li>
-<li><a href="https://www.businesstoday.in/technology/news/story/bt-big-story-why-raghuram-rajans-chip-subsidy-argument-faces-the-test-of-history-571081-2026-12-04">BT BIG STORY : Why Raghuram Rajan chip subsidy argument faces the test of history</a> - businesstoday.in</li>
-<li><a href="https://github.com/Manimaran-tech/bridge">Manimaran-tech/bridge</a> - GitHub</li>
-<li><a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a> - GitHub</li>
-<li><a href="https://github.com/Onyxoacolander/ai-image-upscaler">Onyxoacolander/ai-image-upscaler</a> - GitHub</li>
-<li><a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal">Connected intelligence for in-house legal</a> - openai.com</li>
-<li><a href="https://www.gov.cn/home/2023-03/29/content_5748953.htm">å½å¡é¢é¨é¨ç½ç«</a> - 中国政府网</li>
-<li><a href="https://www.gov.cn/home/2023-03/29/content_5748955.htm">é©»æ¸¯æ¾³æºæç½ç«</a> - 中国政府网</li>
-<li><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast">How OpenAI’s Performance Factory keeps ChatGPT fast</a> - openai.com</li>
+<li><a href="https://github.com/Ramakm/agentic-ai-from-scratch">Ramakm/agentic-ai-from-scratch</a> - GitHub</li>
+<li><a href="https://github.com/yincongcyincong/VA">yincongcyincong/VA</a> - GitHub</li>
+<li><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">thebodytheory01-commits/final-round-ai-desktop</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss">Zelensky warns UK that Russia 'hates you'</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&amp;at_campaign=rss">India wants to be a chip powerhouse. What's standing in its way?</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification">Australia lags behind Asian trading partners in electrification, report finds</a> - www.theguardian.com</li>
+<li><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">SenpaiSpide664/ai-visual-prompt-cookbook</a> - GitHub</li>
+<li><a href="https://openai.com/index/the-demand-for-frontier-intelligence">The demand for frontier intelligence</a> - openai.com</li>
+<li><a href="https://openai.com/index/expanding-our-salesforce-partnership">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a> - openai.com</li>
+<li><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI and AWS expand partnership at re:Invent</a> - openai.com</li>
+<li><a href="http://www.court.gov.cn/">æé«äººæ°æ³é¢</a> - 中国政府网</li>
+<li><a href="https://www.gov.cn/home/2023-03/29/content_5748954.htm">å°æ¹æ¿åºç½ç«</a> - 中国政府网</li>
 </ul></main></body></html>
