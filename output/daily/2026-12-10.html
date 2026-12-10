@@ -1,0 +1,266 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-10</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-10</h1>
+<blockquote>
+<p>说明：本期材料中 world_news 4 条只提供标题、无正文摘要；china_policy 只有一条 gov.cn 首页列表页，无具体政策内容。因此国际形势与中国政策两部分只能做“有限提示”，不做延伸推断。</p>
+</blockquote>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p><strong>1. OpenAI 与 Anthropic 联合就密码学发声明（2026-12-05）</strong>
+两家公司称发现部分在线使用的密码学存在弱点，支持加快采用 NIST 后量子标准，并明确该标准本身不受影响。
+<strong>为什么重要</strong>：这是少数由两家竞争公司联合署名、且直接涉及工程基础设施的声明。后量子迁移不是学术话题，而是会在未来几年落到 TLS、证书、密钥管理这些后端日常里。
+<strong>对你</strong>：你做后端转 AI，这条比大多数 AI 产品新闻更有长期价值。
+链接：https://openai.com/index/joint-statement-recent-advances-cryptography</p>
+<p><strong>2. Mazda 与 OpenAI 用 Astra 做汽车设计（2026-12-09）</strong>
+官方摘要称，双方探索用 AI Agent 做汽车设计，通过仿真测试碰撞部件、改进空气动力学，并支持后续研究。
+<strong>为什么重要</strong>：这是“Agent 从聊天框走进工业仿真流程”的一个样本。注意这是厂商合作案例，属宣传性质，材料没有给出效果数据，不宜当作已验证的普遍趋势。
+链接：https://openai.com/index/mazda-openai-automotive-design-astra</p>
+<p><strong>3. sleepytoken：睡觉时消耗剩余 AI token 把笔记变项目</strong>
+Rust 项目，663 stars / 64 forks。
+<strong>为什么重要</strong>：它代表一类“把闲置额度批处理成产出”的思路，和自动化、Agent 编排相关。但概念性较强，实际产出质量材料未说明。
+链接：https://github.com/erkamyaman/sleepytoken</p>
+<p><strong>4. walzer：用几行 JavaScript 写歌</strong>
+TypeScript + Rust/WASM，677 stars / 58 forks，MIT 许可，自称“音频界的 three.js”。
+<strong>为什么重要</strong>：是“小引擎 + 多端播放”的工程范例，MIT 许可对学习友好。
+链接：https://github.com/DominikScholz/walzer</p>
+<p><strong>5. Netomi 用 OpenAI 构建企业级 Agentic 体验（2026-11-30）</strong>
+Netomi 的 Agentic Digital Experience Studio 基于 OpenAI 模型为品牌构建面向客户的数字体验。
+<strong>为什么重要</strong>：展示了 Agent 在客服/营销侧的商业化形态，属于客户案例，不是技术评估。
+链接：https://openai.com/business/customer-stories/netomi-2026</p>
+<hr />
+<h2>二、GitHub 热门项目（按是否适合你排序）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言 / 热度</th>
+<th>是否适合你学习</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>awesome-academic-map-tw</strong></td>
+<td>JavaScript，109★/10 fork</td>
+<td>✅ 最适合，成本最低</td>
+<td>台湾学术资源地图，含各站 AI 工具与“使用界限”说明，多语言。不是代码项目，读 README 就能用，对你写材料、查文献、判断 AI 工具边界有直接帮助。</td>
+</tr>
+<tr>
+<td><strong>walzer</strong></td>
+<td>TypeScript + Rust/WASM，677★/58 fork</td>
+<td>⚠️ 中等，看示例即可</td>
+<td>MIT 许可。建议只看 <code>examples</code> 和 API 设计，不要一上来读 WASM 引擎。对理解“DSL + 运行时”有启发。</td>
+</tr>
+<tr>
+<td><strong>pxc</strong></td>
+<td>Python，273★/22 fork</td>
+<td>⚠️ 中等偏难</td>
+<td>通过 ComfyUI 调本地模型做文生图/扩图/填充/去物/放大，结果以图层返回。Python 你能看懂，但环境依赖重（本地模型 + ComfyUI），初学者容易卡在配置上。价值在于看它怎么把 AI 能力封装成“图层”这种产品化接口。</td>
+</tr>
+<tr>
+<td><strong>sleepytoken</strong></td>
+<td>Rust，663★/64 fork</td>
+<td>❌ 不建议现在读源码</td>
+<td>Rust 对初学者门槛高。可以只读 README 理解“夜间批处理 + 任务队列”的思路，把它当成自动化点子来源，而不是学习材料。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>三、AI 发展动态（趋势判断）</h2>
+<p>材料里能支撑三条趋势，其余不延伸：</p>
+<ol>
+<li><strong>Agent 正在往“垂直行业流程”走</strong>：汽车设计仿真（Mazda）、企业数字体验（Netomi）都是把模型嵌进既有业务流程，而不是做通用聊天。对求职的含义：懂一个具体业务域（制造、客服、金融）比只会调 API 更有价值。</li>
+<li><strong>AI 公司开始对“底层基础设施”联合表态</strong>：后量子密码声明说明模型公司也在介入安全标准议程。对后端人的含义：安全与密码学知识不会被 AI 替代，反而更值钱。</li>
+<li><strong>“闲置算力/额度再利用”这类工具出现</strong>：sleepytoken 是信号，但仅一个项目，不足以称为趋势。</li>
+</ol>
+<p><strong>不加判断的部分</strong>：材料没有给出模型能力、价格、评测数据，因此不对“谁更强”做结论。</p>
+<hr />
+<h2>四、国际形势（信息有限，只做提示）</h2>
+<p>本期 4 条国际新闻都只有标题，摘要字段仅为时间戳，内容无法核实：</p>
+<ul>
+<li>泽连斯基称俄罗斯通过加深与美国对手的关系加剧全球紧张（defensenews.com，12-09）
+  https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says</li>
+<li>以色列与 UNRWA 关系需重置，负责人回应“armchair warrior”批评（jpost.com，12-08）
+  https://www.jpost.com/israel-news/article-917517</li>
+<li>Mladenov：科索沃士兵将在加沙参与排雷（albeu.com，12-08）
+  https://albeu.com/english/mladenov-kosovos-soldiers-in-gaza-will-be-engaged-in-mine-clearance/1132958</li>
+<li>卢比奥年终简报会遭质询，议题含 2028 野心、伊朗、Nvidia 争议（timesofindia，12-09）
+  https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms</li>
+</ul>
+<p><strong>与科技/就业/政策环境的关联</strong>：唯一能挂钩的是第 4 条里出现的“Nvidia 争议”——涉及美国政界与芯片议题，可能影响出口管制讨论，但<strong>材料没有给出任何细节</strong>，不做推定。前三条属于地缘安全议题，与你的技术就业没有直接传导路径，材料也不支持进一步分析。</p>
+<p><strong>处理建议</strong>：把这 4 条当作“待跟进线索”，不要据此形成判断。若你要写公考或政策类材料，需要另行找原文。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期缺少实质性来源。</strong> china_policy 仅有一条“中国政府网首页列表页”（https://www.gov.cn/），无标题、无正文、无发布日期，无法据此得出任何政策结论。</p>
+<p>我不会用 GitHub 或 AI 新闻去补这一块——那会是编造关联。建议你直接访问 gov.cn 或对应部委网站获取当日发布。</p>
+<hr />
+<h2>六、对你的个人建议（具体可执行）</h2>
+<p><strong>今天（30 分钟内）</strong>
+1. 打开 awesome-academic-map-tw，只做一件事：把里面“AI 工具使用界限”那部分读完，记下 3 条你以前没注意的限制。这直接关系到你以后用 AI 写材料是否踩坑。
+2. 把后量子密码那篇声明原文读一遍（篇幅应该不长），只需搞懂一件事：为什么“现在加密的数据，将来可能被解密”。这是面试和后端安全的常见话题。</p>
+<p><strong>本周</strong>
+3. 不要碰 sleepytoken 源码。改为写一个 30 行的 Python 小脚本：读取一个笔记文件夹，把每个文件内容拼成 prompt，调用一次 API，输出到 <code>output/</code>。这就是 sleepytoken 的最小可用版，也是你第一个“自动化 + Agent”入门项目。
+4. 如果你想做 RAG：用上面那个脚本的输出目录当语料库，加一个本地向量检索，做成“我的笔记问答”。这比直接 clone 别人的 RAG 框架更适合你——你能看懂每一行。
+5. pxc 先收藏，等你能独立跑通一个 ComfyUI 工作流再看。现在打开大概率会卡在依赖安装上。</p>
+<p><strong>求职方向（后端转 AI）</strong>
+6. 把重心放在“把 AI 接进现有后端系统”：任务队列、重试、限流、成本核算、日志追踪。这些是 Agent 落地真正卡住的地方，也是后端经验的直接迁移点。Mazda 和 Netomi 两个案例的共同点就是：模型不是难点，流程集成才是。
+7. 安全方向值得投入一点时间（对应第 1 条新闻），后量子迁移是未来几年确定会发生、但懂的人不多的领域。</p>
+<p><strong>公考 / 政策关注</strong>
+8. 本期没有可用政策材料。建议你固定每天早上花 5 分钟看 gov.cn 的“最新政策”栏目，而不是依赖这类聚合简报——政策原文的时效性和准确性无法被摘要替代。</p>
+<hr />
+<p><strong>一句话总结</strong>：今天真正对你有长期价值的是“后量子密码联合声明”和“Agent 进入工业流程”两个信号；GitHub 项目里只有学术资源地图能立刻用上；国际和政策两块本期信息不足，不要急着下结论。</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>erkamyaman/sleepytoken</strong>（GitHub，评分 4.53）：Rust 项目，Stars 663，适合评估是否能拆成练手项目。</li>
+<li><strong>phil-haderer/pxc</strong>（GitHub，评分 4.17）：Python 项目，Stars 273，适合评估是否能拆成练手项目。</li>
+<li><strong>DominikScholz/walzer</strong>（GitHub，评分 4.17）：TypeScript 项目，Stars 677，适合评估是否能拆成练手项目。</li>
+<li><strong>iamvista/awesome-academic-map-tw</strong>（GitHub，评分 4.08）：JavaScript 项目，Stars 109，适合评估是否能拆成练手项目。</li>
+<li><strong>How Mazda and OpenAI are rethinking automotive design with Astra</strong>（openai.com，评分 4.0）：命中关键词 AI Agent、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>erkamyaman/sleepytoken</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/erkamyaman/sleepytoken</li>
+<li>评分：4.53</li>
+<li>简介：Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. Stars: 663; Forks: 64; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 663，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>phil-haderer/pxc</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/phil-haderer/pxc</li>
+<li>评分：4.17</li>
+<li>简介：Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta) Stars: 273; Forks: 22; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 273，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>DominikScholz/walzer</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/DominikScholz/walzer</li>
+<li>评分：4.17</li>
+<li>简介：The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed. Stars: 677; Forks: 58; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 677，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>iamvista/awesome-academic-map-tw</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/iamvista/awesome-academic-map-tw</li>
+<li>评分：4.08</li>
+<li>简介：臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語） Stars: 109; Forks: 10; Language: JavaScript</li>
+<li>为什么值得关注：JavaScript 项目，Stars 109，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>How Mazda and OpenAI are rethinking automotive design with Astra</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/mazda-openai-automotive-design-astra</li>
+<li>评分：4.0</li>
+<li>简介：Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</li>
+<li>为什么值得关注：命中关键词 AI Agent、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Joint statement from OpenAI and Anthropic on recent advances in cryptography</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/joint-statement-recent-advances-cryptography</li>
+<li>评分：3.44</li>
+<li>简介：OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</li>
+<li>为什么值得关注：命中关键词 Anthropic、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Netomi unlocks the agentic web for the enterprise</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/netomi-2026</li>
+<li>评分：3.42</li>
+<li>简介：Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Russia escalates global tensions by deepening ties with American adversaries , Zelenskyy says</h3>
+<ul>
+<li>来源：defensenews.com</li>
+<li>链接：https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says</li>
+<li>评分：4.0</li>
+<li>简介：20261209T234500Z</li>
+<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Easy to be an armchair warrior : Israel must reset ties with UNRWA , chief says</h3>
+<ul>
+<li>来源：jpost.com</li>
+<li>链接：https://www.jpost.com/israel-news/article-917517</li>
+<li>评分：4.0</li>
+<li>简介：20261208T171500Z</li>
+<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Mladenov : Kosovo soldiers in Gaza will be engaged in mine clearance</h3>
+<ul>
+<li>来源：albeu.com</li>
+<li>链接：https://albeu.com/english/mladenov-kosovos-soldiers-in-gaza-will-be-engaged-in-mine-clearance/1132958</li>
+<li>评分：4.0</li>
+<li>简介：20261208T171500Z</li>
+<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing</h3>
+<ul>
+<li>来源：timesofindia.indiatimes.com</li>
+<li>链接：https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms</li>
+<li>评分：4.0</li>
+<li>简介：20261209T151500Z</li>
+<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é¦é¡µ</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：erkamyaman/sleepytoken。</li>
+<li>重点阅读：Russia escalates global tensions by deepening ties with American adversaries , Zelenskyy says。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/erkamyaman/sleepytoken">erkamyaman/sleepytoken</a> - GitHub</li>
+<li><a href="https://github.com/phil-haderer/pxc">phil-haderer/pxc</a> - GitHub</li>
+<li><a href="https://github.com/DominikScholz/walzer">DominikScholz/walzer</a> - GitHub</li>
+<li><a href="https://github.com/iamvista/awesome-academic-map-tw">iamvista/awesome-academic-map-tw</a> - GitHub</li>
+<li><a href="https://openai.com/index/mazda-openai-automotive-design-astra">How Mazda and OpenAI are rethinking automotive design with Astra</a> - openai.com</li>
+<li><a href="https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says">Russia escalates global tensions by deepening ties with American adversaries , Zelenskyy says</a> - defensenews.com</li>
+<li><a href="https://www.jpost.com/israel-news/article-917517">Easy to be an armchair warrior : Israel must reset ties with UNRWA , chief says</a> - jpost.com</li>
+<li><a href="https://albeu.com/english/mladenov-kosovos-soldiers-in-gaza-will-be-engaged-in-mine-clearance/1132958">Mladenov : Kosovo soldiers in Gaza will be engaged in mine clearance</a> - albeu.com</li>
+<li><a href="https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms">2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing</a> - timesofindia.indiatimes.com</li>
+<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a> - openai.com</li>
+<li><a href="https://openai.com/business/customer-stories/netomi-2026">Netomi unlocks the agentic web for the enterprise</a> - openai.com</li>
+<li><a href="https://www.gov.cn/">é¦é¡µ</a> - 中国政府网</li>
+</ul></main></body></html>
