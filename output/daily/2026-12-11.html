@@ -1,0 +1,289 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-11</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-11</h1>
+<p><strong>总览</strong>：今天材料里真正有信息量的是两条 AI 工具类 GitHub 项目和一条 Nvidia 芯片出口相关新闻。中国政策两条是官网列表页且标题乱码、无正文，本期<strong>无法提炼政策内容</strong>，我不会用别的内容替代。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<h3>1. Nvidia 黄仁勋国会作证引发议员不满（科技 × 政策交叉，优先级最高）</h3>
+<ul>
+<li><strong>是什么</strong>：BBC 报道，黄仁勋向美国议员作证时的表态引发不满。几天前他承认公司 AI 芯片被走私进入中国，加剧了国家安全层面的担忧。</li>
+<li><strong>为什么重要</strong>：这是"AI 芯片出口管制"从政策文件走进听证会现场的标志。管制执行一旦收紧，会直接传导到算力供给和云服务成本，再传导到模型训练/推理的价格。</li>
+<li><strong>对我有什么用</strong>：后端转 AI 的人，实际工作里最先感受到的是"能用什么卡、API 多少钱、公司能不能买到算力"，而不是模型论文。这条新闻是这条链的源头信号。</li>
+<li><strong>注意</strong>：材料只有 BBC 这一条报道，没有具体管制措施、没有时间表。<strong>不要据此推断"马上断供"或"某公司要涨價"</strong>。</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cmglr31p7w87o</li>
+</ul>
+<h3>2. liorui：本地优先的 AI UI 生成器（最贴近我关注方向）</h3>
+<ul>
+<li><strong>是什么</strong>：把一句话或截图变成可运行的 React / Next.js / Expo 项目，可以逐个元素编辑。桌面应用，支持 macOS/Windows/Linux，BYOK（自带 API key，支持 OpenAI、DeepSeek、Ollama）。定位是 v0、Figma Make、Lovable、Bolt 的免费替代。119 stars，Shell 为主。</li>
+<li><strong>为什么重要</strong>：两个趋势信号：①"本地优先 + BYOK"正在成为 AI 桌面工具的主流形态，成本可控、数据不出本机；② 输出"可运行、可编辑的工程"而不是截图，说明生成式工具在往"能接进真实开发流程"走。</li>
+<li><strong>对我有什么用</strong>：不是让我拿它替代学 React，而是可以当"对照组"——看 AI 生成的代码结构和我手写的差在哪，这比看教程更快暴露自己缺什么。</li>
+<li>链接：https://github.com/blue-idea/liorui</li>
+</ul>
+<h3>3. AxureRP-return-rp：MCP server + AI Skills 的工程范式（对学 Agent 最有参考价值）</h3>
+<ul>
+<li><strong>是什么</strong>：把截图/设计稿/需求简报转成 Axure RP 原生 <code>.rp</code> 文件（不是截图、不是 HTML，可继续在 Axure 里编辑）。形态是"Studio 画布 + CLI + MCP server + AI Skills"，明确支持 Claude、ChatGPT、DeepSeek 等。TypeScript，59 stars。</li>
+<li><strong>为什么重要</strong>：这个项目本身小众，但它的<strong>结构</strong>值得看：一个传统桌面软件，通过 MCP server 把自己"接进"各家 LLM，再用 Skills 封装具体能力。这是 2026 年工具类软件接入 AI 的典型套路。</li>
+<li><strong>对我有什么用</strong>：我想做 AI Agent / 自动化工具，MCP 是目前最省力的接入方式。这个 repo 可以直接当"别人怎么包 MCP server"的样例读，不必读全部源码。</li>
+<li>链接：https://github.com/karlmoriaty/AxureRP-return-rp</li>
+</ul>
+<h3>4. 乌克兰：普京宣称战果，CIA 局长称"俄罗斯进展不佳"（国际形势，但信息有限）</h3>
+<ul>
+<li><strong>是什么</strong>：普京宣称在乌克兰取得领土战果；CIA 局长公开表示"俄罗斯做得不好"；战争监测机构对俄方领土宣称存疑，同时又有数十人死亡。</li>
+<li><strong>为什么重要</strong>：双方叙事明显冲突，说明战场态势没有单方面明朗。这类"宣称 vs 质疑"的报道，本身的价值在于提醒我<strong>不要拿单方战报当结论</strong>。</li>
+<li><strong>和科技/就业/政策的关系</strong>：材料只提供了军事与政治层面信息，<strong>没有能源价格、供应链、制裁或产业数据</strong>。我不做"所以油价会涨/就业会受影响"的推断——那是我编的，不是材料给的。</li>
+<li>链接：https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well</li>
+</ul>
+<h3>5. 以色列在加沙和西岸发动袭击，同时 Eisenkot 上台</h3>
+<ul>
+<li><strong>是什么</strong>：以色列领导层更替（Eisenkot 上台）同期，加沙和西岸发生致命袭击。报道指出，外界担忧领导层变化不会改善地面局势。</li>
+<li><strong>为什么重要</strong>：这是"领导层更换 ≠ 政策转向"的典型案例，对理解政治决策的惯性有帮助。</li>
+<li><strong>和科技/就业/政策的关系</strong>：材料无经济、科技、能源相关数据，<strong>本期不对我的职业或政策环境做任何推导</strong>。</li>
+<li>链接：https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power</li>
+</ul>
+<hr />
+<h2>二、GitHub 热门项目（含是否适合我学习）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言 / 热度</th>
+<th>是什么</th>
+<th>适合我这个初学者吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>patchmind-free-api-for-blender</strong></td>
+<td>语言未知，715★ / 8 fork</td>
+<td>Blender 的 AI 局部编辑插件：圈选区域或点选物体，只对该部分重贴图、重塑、雕刻、替换。声称无需 API key</td>
+<td>❌ <strong>不建议上手</strong>。它和其余项目相比 stars 高得异常但 fork 极少、语言未标注、"无需 API key"来源不明。<strong>不要在有敏感数据或公司环境的机器上安装</strong>，要试也放在隔离环境/虚拟机里，先读源码确认请求发往哪里</td>
+</tr>
+<tr>
+<td><strong>lumo-desktop</strong></td>
+<td>Rust，137★ / 16 fork</td>
+<td>Lumo 桌面端代码库</td>
+<td>❌ 不适合。Rust 对初学者学习曲线太陡，且摘要只有一句话，看不出可学的架构。想看桌面端 AI 应用，优先看 liorui</td>
+</tr>
+<tr>
+<td><strong>liorui</strong></td>
+<td>Shell 为主，119★ / 1 fork</td>
+<td>本地优先 AI UI 生成器，prompt/截图 → 可运行 React/Next.js/Expo 项目，BYOK</td>
+<td>⚠️ <strong>可以"用"，不适合"读源码"</strong>。价值在于：把它生成的项目和你自己写的对比，练"读代码 + 判断结构好坏"。Shell 为主说明主体可能是脚本拼装，工程参考价值有限</td>
+</tr>
+<tr>
+<td><strong>AxureRP-return-rp</strong></td>
+<td>TypeScript，59★ / 6 fork</td>
+<td>AI 设计稿 → 原生 <code>.rp</code>，含 Studio + CLI + <strong>MCP server</strong> + AI Skills</td>
+<td>✅ <strong>本期最值得我读的项目</strong>，但只读三处：MCP server 的 tool 定义、CLI 入口、Skills 的组织方式。不用懂 Axure，也不用读画布部分</td>
+</tr>
+<tr>
+<td><strong>lumo-desktop / 其余</strong></td>
+<td>—</td>
+<td>—</td>
+<td>本期材料<strong>没有 RAG、没有 Agent 框架、没有 Python 后端项目</strong>，我的主攻方向今天没有对口新项目</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话结论</strong>：今天热度最高的项目（Blender 插件）恰恰是最该谨慎的那个；对我真正有用的是 stars 只有 59 的 Axure 项目，因为它展示了 MCP 的接法。</p>
+<hr />
+<h2>三、AI 发展动态（3 条，均来自 OpenAI 官方，非技术发布）</h2>
+<ol>
+<li>
+<p><strong>OpenAI 承诺最高 1 亿美元贷款，投向旧金山住房加速基金</strong>，帮停滞的住房项目开工。
+   → <strong>趋势</strong>：头部 AI 公司开始用资本做"本地社区/政策关系"投入，而不只是发模型。这类动作通常出现在面临地方政策压力或需要长期扎根的时期。
+   → 链接：https://openai.com/index/investing-in-san-francisco-housing</p>
+</li>
+<li>
+<p><strong>人权日：面向人权捍卫者发布资源</strong>，包括账户安全、数据管理、问题上报指引。
+   → <strong>趋势</strong>：AI 厂商在把"高风险用户的安全使用"产品化，说明 AI 工具被用于敏感场景已是常态。
+   → 链接：https://openai.com/index/honoring-human-rights-defenders</p>
+</li>
+<li>
+<p><strong>澳大利亚用户隐私补充说明</strong>，说明哪些个人信息用于账户管理和服务个性化。
+   → <strong>趋势</strong>：按司法辖区拆分隐私条款，是合规本地化的常规动作。
+   → 链接：https://openai.com/policies/au-privacy-information</p>
+</li>
+</ol>
+<p><strong>诚实的判断</strong>：今天这 3 条都是公司治理/合规/公关类消息，<strong>没有模型能力、价格、API 变更</strong>。不要从它们推出"AI 又有大突破"。真正的技术信号在今天的 GitHub 项目里（MCP 接入、本地 BYOK），不在 OpenAI 官网上。</p>
+<hr />
+<h2>四、国际形势（只讲材料支持的部分）</h2>
+<ul>
+<li><strong>芯片出口管制进入执法争议阶段</strong>：黄仁勋承认芯片走私进入中国 + 国会作证引发不满。这是本期<strong>唯一一条和科技产业直接相关的国际新闻</strong>。</li>
+<li>对科技环境的含义：出口管制的争论焦点正在从"该不该管"转向"管住了没有"。执行层面的收紧（查验、审计、客户清单）比政策文本更容易影响实际采购。</li>
+<li>对就业的含义：<strong>材料没有岗位、招聘、薪资数据，我不做预测</strong>。</li>
+<li><strong>乌克兰、加沙两条</strong>：只有军事与政治叙事，双方说法互相矛盾。材料不含能源、供应链、制裁、市场数据，<strong>本期不推导对我的就业或政策环境的影响</strong>。</li>
+<li><strong>明确说明</strong>：本期 world_news 只有 3 条，覆盖面和代表性都有限，不能当作"国际形势全貌"。</li>
+</ul>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期无法提供有效内容，原因如下：</strong></p>
+<ul>
+<li>两条 <code>china_policy</code> 材料分别是：</li>
+<li><code>mail.www.gov.cn/nsmail/index.html</code> —— 这是<strong>中国政府网的邮箱登录页面</strong>，不是政策发布页；</li>
+<li><code>www.court.gov.cn</code> —— 这是<strong>最高人民法院网站首页</strong>，不是具体政策文本。</li>
+<li>两条标题均为乱码（<code>é®ç®±</code>、<code>æé«äººæ°æ³é¢</code>），无发布时间、无正文、无政策条款。</li>
+<li>摘要本身写着"中国国家政策官网列表页条目"，即抓取到的是导航页而非内容。</li>
+</ul>
+<p><strong>所以：本期没有可分析的中国政策信息，我不会用 GitHub 或 AI 新闻去凑政策结论。</strong> 对我考公的意义是：<strong>今天的材料源在这个栏目上是失效的</strong>，需要单独看原文渠道，而不是依赖这份简报。建议把这两个"列表页 URL"从信息源里剔除。</p>
+<hr />
+<h2>六、对我的具体建议</h2>
+<p><strong>做（本周内，按顺序）</strong></p>
+<ol>
+<li><strong>写一个最小 MCP server</strong>，不要先学框架。
+   - 用 Python，</li>
+</ol>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>karlmoriaty/AxureRP-return-rp</strong>（GitHub，评分 4.16）：TypeScript 项目，Stars 59，适合评估是否能拆成练手项目。</li>
+<li><strong>blue-idea/liorui</strong>（GitHub，评分 3.92）：Shell 项目，Stars 119，适合评估是否能拆成练手项目。</li>
+<li><strong>Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales</strong>（feeds.bbci.co.uk，评分 3.88）：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
+<li><strong>onuncapca1973/patchmind-free-api-for-blender</strong>（GitHub，评分 3.81）：Unknown 项目，Stars 715，适合评估是否能拆成练手项目。</li>
+<li><strong>Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’</strong>（www.aljazeera.com，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>karlmoriaty/AxureRP-return-rp</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/karlmoriaty/AxureRP-return-rp</li>
+<li>评分：4.16</li>
+<li>简介：AI design-to-Axure prototype generator for Axure RP 9/11: turn screenshots, design files, briefs, or RP/1 source into editable native .rp. Studio canvas + CLI + MCP server + AI Skills for Claude, ChatGPT, DeepSeek and other LLMs. Native .rp—not screenshots or HTML—so you can keep editing in Axure. Stars: 59; Forks: 6; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 59，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>blue-idea/liorui</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/blue-idea/liorui</li>
+<li>评分：3.92</li>
+<li>简介：Local-first AI UI generator for desktop - a free alternative to v0, Google Stitch, Figma Make, Lovable and Bolt. Turns a prompt or screenshot into a runnable React / Next.js / Expo project you can edit element by element. BYOK: OpenAI, DeepSeek or Ollama. macOS / Windows / Linux. Stars: 119; Forks: 1; Language: Shell</li>
+<li>为什么值得关注：Shell 项目，Stars 119，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>onuncapca1973/patchmind-free-api-for-blender</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/onuncapca1973/patchmind-free-api-for-blender</li>
+<li>评分：3.81</li>
+<li>简介：Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed. Stars: 715; Forks: 8; Language: Unknown</li>
+<li>为什么值得关注：Unknown 项目，Stars 715，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>ProtonLumo/lumo-desktop</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/ProtonLumo/lumo-desktop</li>
+<li>评分：3.36</li>
+<li>简介：The Lumo Desktop codebase Stars: 137; Forks: 16; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 137，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Investing in San Francisco</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/investing-in-san-francisco-housing</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Honoring human rights defenders</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/honoring-human-rights-defenders</li>
+<li>评分：3.36</li>
+<li>简介：On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Additional privacy information for Australian users</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/policies/au-privacy-information</li>
+<li>评分：3.36</li>
+<li>简介：Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.88</li>
+<li>简介：Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.</li>
+<li>为什么值得关注：命中国际关键词 China、chip，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss</li>
+<li>评分：3.64</li>
+<li>简介：War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss</li>
+<li>评分：3.6</li>
+<li>简介：The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.</li>
+<li>为什么值得关注：命中国际关键词 Gaza、Israel，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é®ç®±</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>æé«äººæ°æ³é¢</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.court.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：karlmoriaty/AxureRP-return-rp。</li>
+<li>重点阅读：Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/karlmoriaty/AxureRP-return-rp">karlmoriaty/AxureRP-return-rp</a> - GitHub</li>
+<li><a href="https://github.com/blue-idea/liorui">blue-idea/liorui</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss">Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales</a> - feeds.bbci.co.uk</li>
+<li><a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender">onuncapca1973/patchmind-free-api-for-blender</a> - GitHub</li>
+<li><a href="https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss">Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’</a> - www.aljazeera.com</li>
+<li><a href="https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss">Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power</a> - www.aljazeera.com</li>
+<li><a href="https://openai.com/index/investing-in-san-francisco-housing">Investing in San Francisco</a> - openai.com</li>
+<li><a href="https://openai.com/index/honoring-human-rights-defenders">Honoring human rights defenders</a> - openai.com</li>
+<li><a href="https://openai.com/policies/au-privacy-information">Additional privacy information for Australian users</a> - openai.com</li>
+<li><a href="https://github.com/ProtonLumo/lumo-desktop">ProtonLumo/lumo-desktop</a> - GitHub</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
+<li><a href="http://www.court.gov.cn/">æé«äººæ°æ³é¢</a> - 中国政府网</li>
+</ul></main></body></html>
