@@ -1,0 +1,255 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-14</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-14</h1>
+<p><strong>本期材料构成</strong>：GitHub 3 条、国际新闻 4 条、AI 新闻 3 条、中国政策 2 条（均为官网列表页，无实质内容）。先说明一点：本期 AI 新闻时间在 12 月 1—3 日，不是当日新闻；中国政策两条是乱码标题的列表页，不能据此得出任何政策结论。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<h3>1. 美国起诉 Megaspeed 关联高管，涉 25 亿美元 Nvidia 芯片走私</h3>
+<p><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case">thestar.com.my</a></p>
+<p><strong>是什么</strong>：材料只有标题和极简摘要，能确认的是“美国起诉”“Megaspeed 关联高管”“涉 25 亿美元 Nvidia 芯片走私案”。具体指控细节、当事人回应，材料里没有，不要脑补。</p>
+<p><strong>为什么重要</strong>：这说明出口管制已经从“立规则”进入“抓执行”阶段。AI 算力被当作战略物资处理，芯片流向会成为长期执法对象。</p>
+<p><strong>对你有什么用</strong>：如果你走后端/AI 工程路线，这类新闻决定了两件事——算力成本不会单向下降；涉及跨境业务的公司会增设“出口管制/供应链合规”相关岗位。这是非算法岗的一条差异化路径。</p>
+<hr />
+<h3>2. AI 压缩加密迁移时间表，美国议员警告中国网络威胁</h3>
+<p><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats">thestar.com.my</a></p>
+<p><strong>是什么</strong>：标题信息是“AI 加速了加密（迁移）的最后期限”，同时美国议员就中国网络威胁发出警告。材料没有给出具体标准名称、时间表数字，不要引用具体年限。</p>
+<p><strong>为什么重要</strong>：这条把两件事连起来了——AI 提升了攻防速度，密码体系的升级（尤其抗量子方向）被迫提前；而“安全”正在成为 AI 采购的前置条件，这一点和第 10 条 OpenAI×AWS 的“强化网络防御”是同一个趋势。</p>
+<p><strong>对你有什么用</strong>：安全 + AI 是少数“需求确定、门槛可控”的方向。后端出身的人补 TLS、密钥管理、身份认证、日志审计，比硬转算法更快出成果。</p>
+<hr />
+<h3>3. DeepMind 开源机器人 Agent 技能插件（GitHub）</h3>
+<p><a href="https://github.com/google-deepmind/robotics-antigravity-plugin">google-deepmind/robotics-antigravity-plugin</a> · Python · 568 stars / 53 forks</p>
+<p><strong>是什么</strong>：面向“仿真 + 真机”的 agentic robotics 工作流技能集（GDM Robotics Skills）。摘要只有这些，不要假定它包含完整训练框架。</p>
+<p><strong>为什么重要</strong>：它代表一个明确方向——Agent 不只调 API，还要调“物理世界的工具”。而“Skills（技能）”这种封装方式，正是当前 Agent 工程的主流抽象：把能力写成可被模型选择和调用的模块。</p>
+<p><strong>对你有什么用</strong>：<strong>不建议你跑起来</strong>（机器人仿真依赖重、环境难配，初学者容易卡死在一堆安装错误上）。但<strong>强烈建议读它的目录结构和技能定义方式</strong>——这是理解“Agent 工具设计”最省力的样本，比看教程有效。</p>
+<hr />
+<h3>4. sleepytoken：用睡觉时间消费剩余 AI token，把笔记变成项目</h3>
+<p><a href="https://github.com/erkamyaman/sleepytoken">erkamyaman/sleepytoken</a> · Rust · 1242 stars / 122 forks</p>
+<p><strong>是什么</strong>：后台批处理工具，把笔记里的想法在空闲时段转成项目雏形。</p>
+<p><strong>为什么重要</strong>：它踩中了两个真实痛点——token 有额度但利用率低；想法多但没时间执行。这类“离线批处理 Agent”会越来越多。</p>
+<p><strong>对你有什么用</strong>：<strong>Rust 对初学者不友好，不要照着学语言</strong>。但产品思路可以 30 行 Python 复刻：读笔记 → 拆分任务 → 调模型 → 输出到文件。这就是你的第一个 Agent 项目雏形。注意：跑它要给它你的 key 和笔记，先看清它把数据发到哪。</p>
+<hr />
+<h3>5. OpenAI 企业侧三连：Salesforce、AWS、Intuit</h3>
+<p><a href="https://openai.com/index/expanding-our-salesforce-partnership">Salesforce 合作</a> · <a href="https://openai.com/index/openai-aws-reinvent-2026">AWS 合作</a> · <a href="https://openai.com/business/customer-stories/intuit">Intuit NightFalcon</a></p>
+<p><strong>是什么</strong>：
+- 与 Salesforce 扩大合作，把销售/营销/收入运营流程接进 ChatGPT 和 dots（通过更新的插件）。
+- 与 AWS 扩大合作，帮企业强化网络防御、把 AI 推向生产环境。
+- Intuit 与 OpenAI 做 NightFalcon，结合业务上下文与模型能力做安全调查自动化和修复指引。</p>
+<p><strong>为什么重要</strong>：三条指向同一个结论——<strong>AI 的竞争重心从“模型能力”转到“接进谁的流程”</strong>。插件/连接器、云分发渠道、安全运营，是落地的三个卡口。Agent 最早跑通的场景是流程清晰、结果可验证的地方（安全调查就是典型）。</p>
+<p><strong>对你有什么用</strong>：后端转 AI，最现实的切入点是“把 AI 接到已有系统”，不是训模型。你的后端经验在这里是资产，不是包袱。</p>
+<hr />
+<h2>二、GitHub 热门项目（含学习适配度）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言/热度</th>
+<th>是什么</th>
+<th>适合你吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/google-deepmind/robotics-antigravity-plugin">robotics-antigravity-plugin</a></td>
+<td>Python · 568★</td>
+<td>DeepMind 机器人 Agent 技能插件，覆盖仿真与真机</td>
+<td><strong>读不适合跑</strong>。读目录、技能定义、工具描述写法，理解 Agent 工具抽象。跑仿真会卡在依赖上</td>
+</tr>
+<tr>
+<td><a href="https://github.com/erkamyaman/sleepytoken">sleepytoken</a></td>
+<td>Rust · 1242★</td>
+<td>空闲时消费 token，把笔记变项目</td>
+<td><strong>抄思路不抄语言</strong>。用 Python 做个 50 行 MVP，是很好的第一个 Agent 练习</td>
+</tr>
+<tr>
+<td><a href="https://github.com/TkgJamuKeliling/opencode-hop">opencode-hop</a></td>
+<td>Shell · 230★</td>
+<td>自动注册免费账号、按请求轮换、换地址重连以绕过免费额度限制</td>
+<td><strong>不建议用，也不建议学这套做法</strong>。属于规避服务限制，可能违反服务条款，账号和 key 有风险。唯一可看的是它对“限流/重试/代理”的处理思路，但没必要为此冒险</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>三、AI 发展动态（趋势判断）</h2>
+<ol>
+<li><strong>Agent 的抽象单位是“技能/插件”，不是“提示词”</strong>。DeepMind 的技能集、Salesforce 的插件更新，都在做同一件事：把能力打包成模型可调用的单元。你学 Agent，优先学“怎么定义工具、怎么描述输入输出、怎么处理失败”。</li>
+<li><strong>企业 AI 的落地顺序：先安全，再生产</strong>。AWS 合作明确提到“强化网络防御”和“推向生产”。这说明安全和合规是前置门槛，不是附加项。</li>
+<li><strong>安全运营（SecOps）是 Agent 的高确定性场景</strong>。Intuit NightFalcon 的“自动调查 + 修复指引”逻辑清晰、可验证，比开放式任务更容易做成。如果你想做一个能写进简历的 Agent 项目，这是好选题。</li>
+<li><strong>注意信息性质</strong>：本期三条 AI 新闻都是厂商官方页面，属于“自我披露”，不带第三方评估。看趋势可以，别当成效果证明。</li>
+</ol>
+<hr />
+<h2>四、国际形势（仅基于本期材料，说明与科技/就业/政策的关系）</h2>
+<ul>
+<li><strong>出口管制在执行层面加码</strong>（第 1 条）：芯片走私被刑事追诉，意味着算力流动的合规成本上升。关联影响：算力价格、跨境业务合规岗、国产替代叙事。<strong>材料未提供案情细节，不作延伸推断。</strong></li>
+<li><strong>网络安全与加密标准被 AI 推动提速</strong>（第 2 条）：这会转化为政企 IT 改造需求，对后端、安全、运维方向是就业利好。<strong>材料未给出具体标准和时间表，不要引用具体年限。</strong></li>
+<li><strong>美国国内政治监督议题</strong>（<a href="https://redstate.com/joesquire/2026/12/13/lutnick-may-not-be-the-only-trump-official-the-senate-wants-to-talk-to-sen-kennedy-says-n2210432">Lutnick 相关报道</a>）：材料仅显示参议员 Kennedy 称参议院可能想谈的不止 Lutnick 一人。<strong>信息量极低，属于美国内政人事监督，不能据此推断对华政策走向。</strong></li>
+<li><strong>Nvidia 估值评论</strong>（<a href="https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027">fool.com</a>）：这是<strong>观点文章，不是事实新闻</strong>。标题本身就是设问句。不要当投资依据，也不要用来判断行业景气度。</li>
+</ul>
+<p><strong>总结一句</strong>：本期国际材料真正有信息量的只有“管制执行”和“安全提速”两条，其余一条信息不足、一条是观点。不要用它们去推宏观结论。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期无有效政策信息。</strong></p>
+<p>两条材料均为中国政府网列表页条目（<a href="https://www.gov.cn/home/2023-03/29/content_5748955.htm">链接1</a>、<a href="https://www.gov.cn/home/2023-03/29/content_5748956.htm">链接2</a>），标题是编码乱码（疑似“驻港澳机构网站”“驻外机构”一类导航页），时间为“未知”，摘要仅说明是“官网列表页条目”。</p>
+<p><strong>结论</strong>：这两条不构成政策信号，<strong>不能从中读出任何政策方向，也不能用本期 GitHub/AI 新闻去替代政策分析</strong>。如果你关注公考或科技政策，请直接去 gov.cn 或相关部委官网看原文，本期简报在这块帮不上忙。</p>
+<hr />
+<h2>六、对你的个人建议（具体可执行）</h2>
+<p><strong>今天 30 分钟</strong>
+- 打开 DeepMind 那个仓库，只看三个东西：README 里“skill”怎么定义、目录怎么分层、一个技能文件长什么样。不装环境，不跑代码。</p>
+<p><strong>本周（一个能做完的小项目）</strong>
+- 用 Python 复刻 sleepytoken 的最小版本：读一个 <code>notes.md</code> → 按空行切成条目 → 逐条调用模型生成“下一步任务” → 输出到 <code>tasks.md</code>。要求：带重试、带超时、带日志、把结果写文件而不是只打印。这个练习同时覆盖 Agent 调用、错误处理、文件 IO——都是后端转 AI 的真实工作内容。</p>
+<p><strong>本月（选一个方向深一点）</strong>
+- 如果想做能写进简历的：做“日志/告警 → 自动分类 → 生成处置建议”的小 demo，对应 NightFalcon 那类场景。流程</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>google-deepmind/robotics-antigravity-plugin</strong>（GitHub，评分 4.61）：Python 项目，Stars 568，适合评估是否能拆成练手项目。</li>
+<li><strong>US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case</strong>（thestar.com.my，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Lutnick May Not Be the Only Trump Official the Senate Wants to Talk to , Sen . Kennedy Says</strong>（redstate.com，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats</strong>（thestar.com.my，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?</strong>（fool.com，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>google-deepmind/robotics-antigravity-plugin</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/google-deepmind/robotics-antigravity-plugin</li>
+<li>评分：4.61</li>
+<li>简介：GDM Robotics Skills for agentic robotics workflows across simulation and real robots. Stars: 568; Forks: 53; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 568，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>TkgJamuKeliling/opencode-hop</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/TkgJamuKeliling/opencode-hop</li>
+<li>评分：3.81</li>
+<li>简介：Unofficial opencode build that sets up its own free accounts, rotates them per request, and reconnects over a fresh address when the free tier still refuses — no key to bring. Stars: 230; Forks: 25; Language: Shell</li>
+<li>为什么值得关注：Shell 项目，Stars 230，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>erkamyaman/sleepytoken</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/erkamyaman/sleepytoken</li>
+<li>评分：3.08</li>
+<li>简介：Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. Stars: 1242; Forks: 122; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 1242，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Intuit and OpenAI build NightFalcon to secure complex workflows</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/intuit</li>
+<li>评分：3.14</li>
+<li>简介：NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/expanding-our-salesforce-partnership</li>
+<li>评分：3.06</li>
+<li>简介：OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>OpenAI and AWS expand partnership at re:Invent</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/openai-aws-reinvent-2026</li>
+<li>评分：3.06</li>
+<li>简介：OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case</h3>
+<ul>
+<li>来源：thestar.com.my</li>
+<li>链接：https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case</li>
+<li>评分：4.48</li>
+<li>简介：20261213T030000Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Lutnick May Not Be the Only Trump Official the Senate Wants to Talk to , Sen . Kennedy Says</h3>
+<ul>
+<li>来源：redstate.com</li>
+<li>链接：https://redstate.com/joesquire/2026/12/13/lutnick-may-not-be-the-only-trump-official-the-senate-wants-to-talk-to-sen-kennedy-says-n2210432</li>
+<li>评分：4.48</li>
+<li>简介：20261213T164500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats</h3>
+<ul>
+<li>来源：thestar.com.my</li>
+<li>链接：https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats</li>
+<li>评分：4.48</li>
+<li>简介：20261213T030000Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?</h3>
+<ul>
+<li>来源：fool.com</li>
+<li>链接：https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027?source=iedfolrf0000001</li>
+<li>评分：4.48</li>
+<li>简介：20261213T030000Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é©»æ¸¯æ¾³æºæç½ç«</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/home/2023-03/29/content_5748955.htm</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>é©»å¤æºæ</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/home/2023-03/29/content_5748956.htm</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：google-deepmind/robotics-antigravity-plugin。</li>
+<li>重点阅读：US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/google-deepmind/robotics-antigravity-plugin">google-deepmind/robotics-antigravity-plugin</a> - GitHub</li>
+<li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case">US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case</a> - thestar.com.my</li>
+<li><a href="https://redstate.com/joesquire/2026/12/13/lutnick-may-not-be-the-only-trump-official-the-senate-wants-to-talk-to-sen-kennedy-says-n2210432">Lutnick May Not Be the Only Trump Official the Senate Wants to Talk to , Sen . Kennedy Says</a> - redstate.com</li>
+<li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/ai-accelerates-encryption-deadlines-as-us-lawmakers-warn-of-chinese-cyber-threats">AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats</a> - thestar.com.my</li>
+<li><a href="https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027?source=iedfolrf0000001">Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?</a> - fool.com</li>
+<li><a href="https://github.com/TkgJamuKeliling/opencode-hop">TkgJamuKeliling/opencode-hop</a> - GitHub</li>
+<li><a href="https://openai.com/business/customer-stories/intuit">Intuit and OpenAI build NightFalcon to secure complex workflows</a> - openai.com</li>
+<li><a href="https://github.com/erkamyaman/sleepytoken">erkamyaman/sleepytoken</a> - GitHub</li>
+<li><a href="https://openai.com/index/expanding-our-salesforce-partnership">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a> - openai.com</li>
+<li><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI and AWS expand partnership at re:Invent</a> - openai.com</li>
+<li><a href="https://www.gov.cn/home/2023-03/29/content_5748955.htm">é©»æ¸¯æ¾³æºæç½ç«</a> - 中国政府网</li>
+<li><a href="https://www.gov.cn/home/2023-03/29/content_5748956.htm">é©»å¤æºæ</a> - 中国政府网</li>
+</ul></main></body></html>
