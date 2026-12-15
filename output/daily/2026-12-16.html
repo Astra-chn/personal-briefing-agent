@@ -1,0 +1,250 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-16</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-15/16</h1>
+<p><strong>本期材料质量提示（先看这段）</strong>
+- 本期 <code>world_news</code> 的 4 条<strong>没有正文摘要</strong>，只有标题和时间戳，下面的判断只能停在标题层面，不能当作已经核实的事实。
+- <code>china_policy</code> 只有 2 条中国政府网首页或邮箱链接，标题乱码、无任何政策内容。<strong>本期没有可用的中国国家政策材料，我不给政策结论。</strong>
+- GitHub 和 AI 新闻有明确摘要，内容可以放心使用。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p><strong>1. 德银：AI 瓶颈可能从芯片转向数据中心，2029 年起美国容量或跟不上芯片存量</strong>
+来源：<a href="https://www.163.com/dy/article/LE6HLPJB05198NMR.html">163.com</a>（world_news，评分 4.24）
+注意，这是<strong>德银的预测观点</strong>，不是已经发生的事。标题的意思是：芯片供应上来之后，真正卡住 AI 的可能变成电力和数据中心容量。
+<strong>为什么重要</strong>：如果这个判断成立，AI 产业链的紧张点会从“买不到 GPU”变成“拿不到算力机位”。<strong>对你有什么用</strong>：这解释了为什么云上 GPU 价格和排队时间不会因为“芯片变多”就立刻缓解；如果你以后做 Agent 或 RAG 产品，推理成本仍是你需要算的一笔账。</p>
+<p><strong>2. 赛力斯 AIROB 发布在即，人形机器人已在工厂上岗</strong>
+来源：<a href="https://baijiahao.baidu.com/s?id=1884605927390263817">baijiahao.baidu.com</a>（world_news，评分 4.48，本期评分最高）
+只有标题，无摘要。能确认的信息只有“发布前、工厂场景已在使用机器人”。
+<strong>为什么值得看</strong>：具身智能（人形机器人）从展示转向工厂实际岗位，是“AI 从屏幕走到物理世界”的信号。<strong>对你有什么用</strong>：岗位层面，机器人本体的软件栈（视觉、调度、控制）和你有重叠，但目前这条消息不足以支撑任何就业判断，先当趋势观察即可。</p>
+<p><strong>3. 习近平在 G20 峰会提三方面主张，称中国将长期成为可靠伙伴</strong>
+来源：<a href="https://www.enanyang.my/news/20261215/International/1486536">enanyang.my</a>（world_news）
+只有标题。标题层面可确认的是：G20 场合，中方强调“可靠伙伴”和对外开放姿态。
+<strong>为什么重要</strong>：科技产业（芯片、设备、AI 算力）受外部政策影响大，这类高层表态是观察后续政策与环境变化的前置信号。<strong>对你有什么用</strong>：如果你是公考备考生，这是本期唯一可用的时政素材，但<strong>只有标题，必须自己找原文核对</strong>再使用。</p>
+<p><strong>4. 台湾关键基建韧性考验：从能源安全到金融资安</strong>
+来源：<a href="https://n.yam.com/Article/20261215734153">n.yam.com</a>（world_news，评分 4.24）
+只有标题。标题点出两类风险：能源安全和金融网络安全。
+<strong>为什么重要</strong>：台海周边的基建韧性问题，会牵动半导体供应链和区域风险溢价。<strong>对你有什么用</strong>：和你的关联是间接的——它属于“供应链风险”这一类背景知识，不用每天追，但值得知道有这条线在。</p>
+<p><strong>5. OpenAI：保险能否成为前沿 AI 风险的解法？</strong>
+来源：<a href="https://openai.com/index/is-insurance-the-answer">openai.com/index/is-insurance-the-answer</a>（ai_news）
+内容：Dean Ball 探讨保险公司如何通过<strong>独立评估</strong>，为“研究实验室内部前沿 AI agent 失控”的风险定价。
+<strong>为什么重要</strong>：这是 AI 治理的一条新路线——不靠新法规，而靠“谁来承保、怎么定价”。用真金白银的承保要求倒推风险披露，比口号更有执行力。<strong>对你有什么用</strong>：它说明业界把<strong>Agent 可靠性与可审计性</strong>当成核心问题。你做 RAG/Agent 时，“可测、可记录、可追责”会成为产品的隐含要求，现在养成写日志、留 trace 的习惯是划算的。</p>
+<hr />
+<h2>二、GitHub 热门项目（含是否适合你）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言/Star</th>
+<th>是什么</th>
+<th>适不适合你</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/imdodd/AIStock4A">imdodd/AIStock4A</a></td>
+<td>Python，103★ / 33 fork</td>
+<td>面向 A 股散户的 AI 量化分析工具，内置温斯坦阶段理论，自动筛出当前处于筑底/上升/滞涨/下跌阶段的板块与个股，附个股跟踪。作者明确说明是个人学习产品，不能作为投资依据</td>
+<td><strong>最适合当“读代码”素材</strong>。它把一套领域规则（行情靠成交量推动、股市有周期）拆成数据筛选条件，是“把人的判断写成代码”的典型练习。逻辑不复杂，Python 初学者能读；量化部分不建议深挖</td>
+</tr>
+<tr>
+<td><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">thebodytheory01-commits/final-round-ai-desktop</a></td>
+<td>HTML，164★ / <strong>0 fork</strong></td>
+<td>实时面试辅导桌面端：语音转录、回答建议</td>
+<td><strong>谨慎</strong>。164 star 但 0 fork，都是 fork 数为 0，说明几乎没人真的复刻或二次开发；HTML 为主，项目成熟度未知。可以扫一眼它的语音转录到 LLM 建议的流程怎么串联，但别指望照它搭出东西</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">SenpaiSpide664/ai-visual-prompt-cookbook</a></td>
+<td>HTML，161★ / 1 fork</td>
+<td>可复用的 JSON 风格提示词集合，用于生成风格一致的图片</td>
+<td><strong>适合入门练手</strong>。核心思路（把 prompt 写成结构化 JSON 而不是一段话）对初学者理解成本低，且这个思路可以直接迁移到 Agent 的输出 schema 设计</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>三、AI 发展动态</h2>
+<ul>
+<li><strong>趋势一：AI 风险管理开始被金融化。</strong>（对应上面第 5 件事）前沿模型的风险正在从“伦理讨论”进入“谁来承保、怎么定价”的阶段。这背后需要一个前提——<strong>独立第三方能评估你的系统</strong>。对做 AI 工程师的人来说，这意味着“可评估、可留痕”会变成工程上的要求，不只是书面要求。</li>
+<li><strong>趋势二：AI 被直接用于安全研究。</strong> <a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a>：OpenAI 用 GPT-6 Cyber 和一种叫 dynamic weird machine programming 的方法，评估了 NGINX 的 HTTP/2 漏洞，结论是<strong>部分缺陷可能比此前认为的更容易被利用</strong>。这是“AI 找漏洞”从演示走向严肃安全评估的信号。对后端背景的人有个明确含义：<strong>AI × 代码审计</strong> 是一个门槛相对低、又能用到你后端经验的切入点。</li>
+<li><strong>趋势三（弱信息）</strong>：<a href="https://openai.com/index/norad-tracks-santa-2026">OpenAI 与 NORAD 的圣诞活动</a> 是营销和公益性质，无技术或产业信息量，可以跳过。</li>
+</ul>
+<hr />
+<h2>四、国际形势</h2>
+<p><strong>本期可用的直接材料只有 3 条，且全部只有标题</strong>，所以这一节我只能给“方向”，不能给结论：</p>
+<ul>
+<li><strong>G20 层面</strong>：中方提“三方面主张”，强调“长期成为可靠伙伴”——这属于对外开放的表态，标题是唯一可确认的内容。</li>
+<li><strong>区域风险</strong>：台湾能源安全与金融资安（网络安全）的韧性议题，是供应链和地缘风险的背景线。</li>
+<li><strong>产业层面</strong>：德银对 AI 数据中心容量的预测（见第一件事），是全球算力基建投资节奏的观察点。</li>
+</ul>
+<p><strong>这三条和科技、就业、政策环境的关系</strong>：它们共同指向“AI 扩张的物理约束”和“外部对华态度”两个变量，但<strong>材料不足以支撑任何关于就业或政策的判断</strong>。想要真正有用的国际信息，本期这批材料不够。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期没有可用的政策材料。</strong></p>
+<p>收到的 2 条 <code>china_policy</code> 条目分别是 <a href="https://www.gov.cn/">中国政府网首页</a> 和 <a href="https://mail.www.gov.cn/nsmail/index.html">gov.cn 邮箱入口</a>，标题编码损坏、无正文摘要，属于抓取失败的列表页，不能作为政策依据。</p>
+<p>我不会用 GitHub 或 AI 新闻来补充中国政策结论。想看政策，可以自行到 gov.cn“政策文件库”按关键词（如算力、人工智能、数据要素）翻，下周材料修复后再看。</p>
+<hr />
+<h2>六、给你的具体行动建议</h2>
+<p><strong>本周就做（2 小时内可完成）：</strong>
+1. <strong>clone AIStock4A 读代码</strong>，只看一件事：它的“温斯坦阶段”判断是怎么从价格和成交量数据变成筛选条件的。把你读懂的规则用自己的话写成 5 行伪代码。这个练习的价值在于“领域规则 → 可执行代码”，跟你以后写 RAG 的过滤规则是同一件事。
+2. <strong>翻一遍 ai-visual-prompt-cookbook 的 JSON 结构</strong>，试着把你的一个 prompt 改写成 JSON（字段：风格、光照、构图等）。目的是熟悉“结构化指令”的写法，这对 Agent 提示词直接有用。</p>
+<p><strong>本周可做（各 20–30 分钟）：</strong>
+3. <strong>读 OpenAI 那篇保险文章</strong>（Is insurance the answer）。只回答一个问题：保险公司要定风险价，会要求实验室提供什么？答案基本就是“未来 AI 系统必须具备的工程属性”。
+4. <strong>记一条选题</strong>：把“用 LLM 做代码或依赖漏洞审计”列进你的项目候选清单，这是个能用上你后端经验、又能衔接 AI 的方向。相关参考就是那篇 NGINX HTTP/2 的文章。</p>
+<p><strong>明确不建议做的事：</strong>
+- <strong>不要按 AIStock4A 的实际筛选结果操作股票或基金</strong>。作者自己写了“不能作为投资依据”，代码也只是学习产品。当学习材料看，不要当投资工具看。
+- <strong>不要 fork final-round-ai-desktop 去改造</strong>，0 fork 说明没人验证过它，性价比低。
+- <strong>公考或时政素材不要直接用 G20 那条标题</strong>，去找原文核实后再记。</p>
+<p><strong>下期期望</strong>：如果 <code>world_news</code> 仍然只有标题、且 <code>china_policy</code> 仍是首页链接，我会继续只给有限判断。建议你在材料采集端检查一下 gov.cn 政策文件的抓取和中文编码问题，这是目前最大的信息缺口。</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>赛力斯AIROB发布在即 ， 人形机器人已在工厂 上岗</strong>（baijiahao.baidu.com，评分 4.48）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>從能源安全到金融資安 ？ 台灣關鍵基建韌性考驗 ？</strong>（n.yam.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>德银 ： AI瓶颈或从芯片转向数据中心 ， 2029年起美国容量或跟不上芯片存量</strong>（163.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>【 G20峰会 】 习近平提三方面主张 称中国将长期成为可靠伙伴</strong>（enanyang.my，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>imdodd/AIStock4A</strong>（GitHub，评分 4.16）：Python 项目，Stars 103，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>imdodd/AIStock4A</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/imdodd/AIStock4A</li>
+<li>评分：4.16</li>
+<li>简介：为A股中普通股民散户提供的一个基于AI分析的量化分析工具，降低散户的理论学习门槛，内置温斯坦阶段理论，一目了然看懂当前大盘以及板块处于筑底、上升、滞涨还是下跌阶段，散户可以根据所处阶段进行合理的仓位管理，减少满仓杀跌的情况发生。 相对于其他AI股市分析软件，AIStock4A，最大的优点就是把筛选合适阶段的股票这件事做到了极致，你不需要懂各种战法，只需要知道行情是靠量推动的，股市有周期这些基础理论就行。AIStock4A，会为你提供当前可关注的板块以及可关注的个股清单，同时提供个股跟踪机制，你可以结合这些信息较快完成对股票的理解。 最后，AIStock4A是个人学习产品，不能作为投资依据。 Stars: 103; Forks: 33; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 103，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>thebodytheory01-commits/final-round-ai-desktop</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/thebodytheory01-commits/final-round-ai-desktop</li>
+<li>评分：3.88</li>
+<li>简介：Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions Stars: 164; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 164，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>SenpaiSpide664/ai-visual-prompt-cookbook</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook</li>
+<li>评分：3.44</li>
+<li>简介：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation Stars: 161; Forks: 1; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 161，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Is insurance the answer?</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/is-insurance-the-answer</li>
+<li>评分：3.72</li>
+<li>简介：Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</li>
+<li>为什么值得关注：命中关键词 AI Agent，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Dynamic Weird Machine Programming</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/dynamic-weird-machine-programming</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/norad-tracks-santa-2026</li>
+<li>评分：3.36</li>
+<li>简介：Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>赛力斯AIROB发布在即 ， 人形机器人已在工厂 上岗</h3>
+<ul>
+<li>来源：baijiahao.baidu.com</li>
+<li>链接：https://baijiahao.baidu.com/s?id=1884605927390263817</li>
+<li>评分：4.48</li>
+<li>简介：20261215T043000Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>從能源安全到金融資安 ？ 台灣關鍵基建韌性考驗 ？</h3>
+<ul>
+<li>来源：n.yam.com</li>
+<li>链接：https://n.yam.com/Article/20261215734153</li>
+<li>评分：4.24</li>
+<li>简介：20261215T043000Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>德银 ： AI瓶颈或从芯片转向数据中心 ， 2029年起美国容量或跟不上芯片存量</h3>
+<ul>
+<li>来源：163.com</li>
+<li>链接：https://www.163.com/dy/article/LE6HLPJB05198NMR.html</li>
+<li>评分：4.24</li>
+<li>简介：20261215T043000Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>【 G20峰会 】 习近平提三方面主张 称中国将长期成为可靠伙伴</h3>
+<ul>
+<li>来源：enanyang.my</li>
+<li>链接：https://www.enanyang.my/news/20261215/International/1486536</li>
+<li>评分：4.24</li>
+<li>简介：20261215T033000Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é¦é¡µ</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>é®ç®±</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：imdodd/AIStock4A。</li>
+<li>重点阅读：赛力斯AIROB发布在即 ， 人形机器人已在工厂 上岗。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://baijiahao.baidu.com/s?id=1884605927390263817">赛力斯AIROB发布在即 ， 人形机器人已在工厂 上岗</a> - baijiahao.baidu.com</li>
+<li><a href="https://n.yam.com/Article/20261215734153">從能源安全到金融資安 ？ 台灣關鍵基建韌性考驗 ？</a> - n.yam.com</li>
+<li><a href="https://www.163.com/dy/article/LE6HLPJB05198NMR.html">德银 ： AI瓶颈或从芯片转向数据中心 ， 2029年起美国容量或跟不上芯片存量</a> - 163.com</li>
+<li><a href="https://www.enanyang.my/news/20261215/International/1486536">【 G20峰会 】 习近平提三方面主张 称中国将长期成为可靠伙伴</a> - enanyang.my</li>
+<li><a href="https://github.com/imdodd/AIStock4A">imdodd/AIStock4A</a> - GitHub</li>
+<li><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">thebodytheory01-commits/final-round-ai-desktop</a> - GitHub</li>
+<li><a href="https://openai.com/index/is-insurance-the-answer">Is insurance the answer?</a> - openai.com</li>
+<li><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">SenpaiSpide664/ai-visual-prompt-cookbook</a> - GitHub</li>
+<li><a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a> - openai.com</li>
+<li><a href="https://openai.com/index/norad-tracks-santa-2026">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a> - openai.com</li>
+<li><a href="https://www.gov.cn/">é¦é¡µ</a> - 中国政府网</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
+</ul></main></body></html>
