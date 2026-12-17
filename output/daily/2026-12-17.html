@@ -1,0 +1,236 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-17</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-17</h1>
+<p><strong>本期材料构成</strong>：GitHub 4 条、国际新闻 3 条（BBC）、AI 新闻 3 条（均来自 openai.com）、中国政策 2 条（均为官网列表页、标题乱码、无时间）。
+<strong>先说结论</strong>：本期信息质量参差不齐——GitHub 和 AI 部分有可用的东西，国际部分只有俄乌相关内容，中国政策部分实际上<strong>没有可用材料</strong>（详见第 5 节）。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p><strong>1. discovery-one：一个和你的需求高度重合的开源项目</strong>
+https://github.com/bruceyan1028/discovery-one
+这是一个面向 AI 从业者的多平台资讯聚合和行业情报平台：汇集新闻、论文、开源项目、社交动态、视频和播客，用 AI 生成日报和周报，还有模型、产品和资本市场的看板。支持自定义信源、飞书推送和 MCP/API 接入。
+<strong>为什么值得关注</strong>：这就是你现在让我做的事情的开源版本，而它这次是材料里评分最高的一条（4.48）。它的价值在于你可以看别人的“信源配置 → LLM 摘要 → 结构化输出 → 推送”整条链路是怎么做的。
+<strong>注意</strong>：71 stars、0 forks，属于很早期的项目，文档和代码稳定性需要你自行判断。</p>
+<p><strong>2. AI Agent 的“失控风险”开始被讨论如何定价</strong>
+https://openai.com/index/is-insurance-the-answer
+Dean Ball 的文章，探讨保险公司如何用<strong>独立评估</strong>来为“前沿 AI Agent 在实验室内部失控”这类风险定价。
+<strong>为什么重要</strong>：这条的分数不高（2.82），但方向值得注意：AI Agent 的讨论正从“能不能用”转向“出了问题谁负责、风险怎么衡量”。你做 Agent 类工具时，日志、权限边界、可审计性这些“不酷但必需”的东西，未来很可能被要求提供。</p>
+<p><strong>3. AI Site Cloner：AI 驱动的站点复刻工具</strong>
+https://github.com/ammarkassabli/ai-site-cloner
+摘要写的是“像素级复刻 Next.js 站点，配合 Spec-Gated AI Builders”，121 stars，语言标为 HTML。
+<strong>为什么值得关注</strong>：这属于“AI 自动化生成代码”中的一个具体应用。<strong>我的判断（并非材料中的结论）</strong>：复刻他人网站涉及授权和合规问题，这一点你需要自己判断；另外，直接拿它当作学习项目对你并不合适，原因在各项目的学习建议中说明。</p>
+<p><strong>4. 俄乌完成开战以来最大规模战俘交换</strong>
+https://www.bbc.co.uk/news/articles/cwdr18prkzj2o
+周二到周三在白俄罗斯交换了 2000 多名战俘（POW）；美方特使 Kushner 和 Witkoff 到场。
+<strong>为什么重要</strong>：美方高层到场，说明至少存在一条正在运作的沟通渠道。<strong>但</strong>材料只描述了交换本身，<strong>不能据此推断停火或和平进程</strong>。这一点不要被标题带偏。</p>
+<p><strong>5. 俄乌情报战两端：拉脱维亚间谍案和乌克兰投毒案</strong>
+- 拉脱维亚保安 Igors Andrejevs 因替俄罗斯搜集乌克兰支持者和边境防务信息，被判 8 年：https://www.bbc.co.uk/news/articles/cmg46747990qo
+- 乌克兰警方称约 60 名士兵遭投毒，部分嫌疑人是儿童，被俄方诱导参与：https://www.bbc.co.uk/news/articles/ck86824g8351o
+<strong>为什么值得关注</strong>：一条是欧洲用司法手段处理俄情报活动，一条是低成本代理人招募。<strong>两条都来自英国媒体或乌克兰警方的说法，属于单一信源，使用时需要保留这个前提。</strong></p>
+<hr />
+<h2>二、GitHub 热门项目（含“是否适合你”的判断）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言、数据</th>
+<th>一句话说明</th>
+<th>对你是初学者的判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>discovery-one</strong><br>https://github.com/bruceyan1028/discovery-one</td>
+<td>Python · 71★ 0 fork</td>
+<td>多平台资讯聚合 + AI 生成日报、周报 + 飞书推送 + MCP/API</td>
+<td>✅ <strong>本期最推荐</strong>。它用 Python 编写，是一个完整的“信息聚合”流程，和你的关注方向、当前需求重合度最高。它不是让你直接使用，其价值在于当“教材”来读</td>
+</tr>
+<tr>
+<td><strong>nostrface</strong><br>https://github.com/nostrface/nostrface</td>
+<td>TypeScript · 53★ 10 fork</td>
+<td>基于 Nostr + BitTorrent v1/v2 的开放权重 AI 模型与数据集归档</td>
+<td>⚠️ <strong>暂时不适合</strong>。涉及 Nostr 协议和 BT 两种协议，属于分布式存储和协议层的事情，以你目前的基础来看，性价比太低。可以知道它存在即可</td>
+</tr>
+<tr>
+<td><strong>openfang-auto-clip</strong><br>https://github.com/B3D-Makers/openfang-auto-clip</td>
+<td>HTML · 120★ 0 fork</td>
+<td>视觉素材切片、剪辑流程</td>
+<td>⚠️ <strong>信息不足，暂无法判断</strong>。摘要只有一句话，语言标为 HTML，star 数量不少但 fork 为 0。材料里看不出工程质量，想看的话先读 README，不要直接运行</td>
+</tr>
+<tr>
+<td><strong>ai-site-cloner</strong><br>https://github.com/ammarkassabli/ai-site-cloner</td>
+<td>HTML · 121★ 0 fork</td>
+<td>AI 像素级复刻 Next.js 站点</td>
+<td>❌ <strong>不推荐现在碰</strong>。前置要求（Next.js 全栈 + “Spec-Gated”构建流程）对初学者要求太高；另外，合规风险需要自己判断</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>提醒：这四个项目的 fork 数分别是 0、10、0、0。<strong>fork 数为 0 并不代表项目不好</strong>，但说明目前几乎没有人基于它开发，你遇到的问题大概率需要自己解决，不要指望社区。</p>
+</blockquote>
+<hr />
+<h2>三、AI 发展动态（本期来源全部是 OpenAI 官方，视角单一）</h2>
+<p><strong>1. 保险公司能否为前沿 AI Agent 失控提供保险机制</strong>
+https://openai.com/index/is-insurance-the-answer （12-14）
+趋势上的信息是：<strong>Agent 的安全治理正在从“技术界自律”转向“制度化风险评估”</strong>。对从事 Agent 开发的人来说，这是一个早期信号：可审计性会成为产品要求，而不只是加分项。</p>
+<p><strong>2. 德国电信用 OpenAI 模型和 Codex 做通话实时翻译</strong>
+https://openai.com/business/customer-stories/deutsche-telekom-iaw （12-16）
+趋势上的信息是：模型能力正在进入<strong>电信级的实时场景</strong>（低延迟、高可靠）。对就业的直接含义是：语言翻译、跨语言客服这类流程会被重新拆分，但这是企业案例宣传稿，不要把它当作行业整体统计。</p>
+<p><strong>3. OpenAI 面向澳大利亚用户的隐私信息说明</strong>
+https://openai.com/policies/au-privacy-information （12-10）
+这是地区性的隐私合规更新。信息有限，仅是一条政策页面，但可以看出<strong>大模型厂商在按司法辖区做合规本地化</strong>。</p>
+<p><strong>本期 AI 部分的局限</strong>：三条全部来自 openai.com，属于厂商视角，没有第三方评测、没有竞品动态，</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>bruceyan1028/discovery-one</strong>（GitHub，评分 4.48）：Python 项目，Stars 71，适合评估是否能拆成练手项目。</li>
+<li><strong>nostrface/nostrface</strong>（GitHub，评分 3.88）：TypeScript 项目，Stars 53，适合评估是否能拆成练手项目。</li>
+<li><strong>Latvian security guard jailed for spying for Russia</strong>（feeds.bbci.co.uk，评分 3.88）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>B3D-Makers/openfang-auto-clip</strong>（GitHub，评分 3.7）：HTML 项目，Stars 120，适合评估是否能拆成练手项目。</li>
+<li><strong>ammarkassabli/ai-site-cloner</strong>（GitHub，评分 3.7）：HTML 项目，Stars 121，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>bruceyan1028/discovery-one</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/bruceyan1028/discovery-one</li>
+<li>评分：4.48</li>
+<li>简介：面向 AI 从业者的多平台资讯聚合与行业情报平台。汇聚国内外新闻、论文、开源项目、社交动态、视频与播客，通过 AI 分析生成日报与周报，结合模型、产品与资本市场数据看板，持续追踪机构、人物和技术动向。支持自定义信源、飞书推送与 MCP/API 接入。 AI news aggregator &amp; industry intelligence platform with daily/weekly briefings, dashboards, and entity tracking. Custom sources · Feishu · MCP/API. Stars: 71; Forks: 0; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 71，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>nostrface/nostrface</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/nostrface/nostrface</li>
+<li>评分：3.88</li>
+<li>简介：Uncensorable open-weight AI model &amp; dataset archive on Nostr + BitTorrent v1+v2 Stars: 53; Forks: 10; Language: TypeScript</li>
+<li>为什么值得关注：TypeScript 项目，Stars 53，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>B3D-Makers/openfang-auto-clip</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/B3D-Makers/openfang-auto-clip</li>
+<li>评分：3.7</li>
+<li>简介：OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows Stars: 120; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 120，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>ammarkassabli/ai-site-cloner</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/ammarkassabli/ai-site-cloner</li>
+<li>评分：3.7</li>
+<li>简介：AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders Stars: 121; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 121，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Additional privacy information for Australian users</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/policies/au-privacy-information</li>
+<li>评分：3.16</li>
+<li>简介：Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Is insurance the answer?</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/is-insurance-the-answer</li>
+<li>评分：2.82</li>
+<li>简介：Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</li>
+<li>为什么值得关注：命中关键词 AI Agent，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>How Deutsche Telekom turns conversation into connection</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/deutsche-telekom-iaw</li>
+<li>评分：2.8</li>
+<li>简介：Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Latvian security guard jailed for spying for Russia</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.88</li>
+<li>简介：Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Vulnerable girls groomed by Russia to poison soldiers in Ukraine</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>å ¨å½äººå¤§</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.npc.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>æé«äººæ°æ£å¯é¢</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.spp.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：bruceyan1028/discovery-one。</li>
+<li>重点阅读：Latvian security guard jailed for spying for Russia。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/bruceyan1028/discovery-one">bruceyan1028/discovery-one</a> - GitHub</li>
+<li><a href="https://github.com/nostrface/nostrface">nostrface/nostrface</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&amp;at_campaign=rss">Latvian security guard jailed for spying for Russia</a> - feeds.bbci.co.uk</li>
+<li><a href="https://github.com/B3D-Makers/openfang-auto-clip">B3D-Makers/openfang-auto-clip</a> - GitHub</li>
+<li><a href="https://github.com/ammarkassabli/ai-site-cloner">ammarkassabli/ai-site-cloner</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss">US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&amp;at_campaign=rss">Vulnerable girls groomed by Russia to poison soldiers in Ukraine</a> - feeds.bbci.co.uk</li>
+<li><a href="https://openai.com/policies/au-privacy-information">Additional privacy information for Australian users</a> - openai.com</li>
+<li><a href="http://www.npc.gov.cn/">å ¨å½äººå¤§</a> - 中国政府网</li>
+<li><a href="http://www.spp.gov.cn/">æé«äººæ°æ£å¯é¢</a> - 中国政府网</li>
+<li><a href="https://openai.com/index/is-insurance-the-answer">Is insurance the answer?</a> - openai.com</li>
+<li><a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw">How Deutsche Telekom turns conversation into connection</a> - openai.com</li>
+</ul></main></body></html>
