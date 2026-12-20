@@ -1,0 +1,272 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-20</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-20</h1>
+<p><strong>本期材料概况</strong>：国际新闻 4 条（俄乌 3 条、加沙 1 条）、AI 新闻 4 条（均来自 openai.com）、GitHub 项目 2 个、中国政策 2 条。需要提前说明：<strong>本期 china_policy 的 2 条材料标题是乱码、链接是官网列表页、没有正文摘要</strong>，属于低质量抓取，本期不会基于它们写中国政策结论。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<h3>1. GPT-Live-1.2 支持全双工视频（AI，最贴近你的方向）</h3>
+<ul>
+<li>来源：openai.com | https://openai.com/index/introducing-gpt-live-1-2 | 2026-12-18</li>
+<li>事实：接入 ChatGPT 和 OpenAI API，摘要描述为“能在听你说话、实时回应的同时看到你分享的画面”。</li>
+<li>为什么重要：这是模型从“请求—响应”式交互往“同时看、听、说”的实时交互走的一步。对 Agent 来说，意味着<strong>感知输入可以不只是文本</strong>。</li>
+<li>对你：短期别急着做视频 Agent。你现在该理解的是这个概念：<strong>延迟（latency）和流式处理会变成 Agent 工程里的核心问题</strong>。这跟你做后端转 AI 有交叉——实时链路本质上还是并发、流、背压那套东西。</li>
+</ul>
+<h3>2. 罗马尼亚指控俄罗斯袭击其水域内 3 艘货船（国际）</h3>
+<ul>
+<li>来源：BBC | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo | 2026-12-19</li>
+<li>事实：罗马尼亚是北约成员国，指称本国水域内 3 艘货船被袭。摘要原话是“欧洲对俄针对支持乌克兰国家的动作的担忧在上升”。</li>
+<li>为什么重要：注意这是<strong>指控</strong>，材料未给出证据、伤亡或后续措施。它的关键点是涉事地点在北约成员国水域，风险外溢的门槛被讨论。</li>
+<li>与你关心的环境的关系（谨慎说）：这类事件若持续，通常影响的是<strong>航运保险、能源与粮食运输成本、欧洲国防开支</strong>。这些都不是“今天会改变你就业”的变量，但国防、供应链、合规类的技术岗位需求与地缘紧张度有历史相关性。<strong>这只是关联，不是本材料能证明的因果。</strong></li>
+</ul>
+<h3>3. 乌克兰袭击克里米亚大桥，俄方称铁路运输临时停运（国际）</h3>
+<ul>
+<li>来源：BBC | https://www.bbc.co.uk/news/articles/cvglrr7804rro | 2026-12-19</li>
+<li>事实：俄交通部称火车服务临时暂停，<strong>损失程度不清楚</strong>。</li>
+<li>为什么重要：和第 2 条放一起看，第 2 条和第 3 条放在一起看，显示的是<strong>双方互相打击对方后方/补给线的动作同时发生</strong>。材料只到这儿，不要延伸出“局势必然升级”的结论。</li>
+</ul>
+<h3>4. OpenAI 用 GPT-6 Cyber 做 NGINX HTTP/2 漏洞评估（AI × 安全）</h3>
+<ul>
+<li>来源：openai.com | https://openai.com/index/dynamic-weird-machine-programming | 2026-12-15</li>
+<li>事实：用 GPT-6 Cyber 和“dynamic weird machine programming”方法评估 NGINX 的 HTTP/2 漏洞；摘要说“某些缺陷的可利用性可能比此前认为的更强”。</li>
+<li>为什么重要：这是 <strong>AI 用于漏洞挖掘/安全研究</strong>的一个具体案例，而不是“AI 写代码”。安全领域是 AI Agent 落地相对清晰的方向（目标明确、可验证、有已知环境）。</li>
+<li>对你：如果你在考虑后端转 AI 的细分切入点，<strong>AI for Security / 自动化测试</strong>这一类比做通用聊天机器人更有护城河。但门槛是安全基础，不是 AI 基础——你自己权衡。</li>
+</ul>
+<h3>5. Gradiated/grad：开源 post-training 栈（GitHub，1514 stars）</h3>
+<ul>
+<li>来源：GitHub | https://github.com/Gradiated/grad | 2026-12-20</li>
+<li>事实：Python，定位是“训练、评估、发布任务专用模型”的 post-training 工具栈，88 forks。</li>
+<li>为什么重要：post-training（微调/对齐）正在从研究走向“标准工具链”。</li>
+<li>见下面 GitHub 部分的适配度评估。</li>
+</ul>
+<hr />
+<h2>二、GitHub 热门项目</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言/数据</th>
+<th>说明</th>
+<th>适不适合你</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gradiated/grad</strong><br>https://github.com/Gradiated/grad</td>
+<td>Python，1514★ / 88 fork</td>
+<td>开源 post-training 栈，覆盖训练→评估→发布任务专用模型</td>
+<td><strong>暂不建议上手，但建议读 README</strong>。它解决的是“微调之后怎么评估和发布”，对你目前是超纲阶段。先看清楚它需要什么前置条件（显卡、数据格式、依赖），当作路线图看，而不是当作项目做。</td>
+</tr>
+<tr>
+<td><strong>Harsh0704H/unsloth-windows-local-ai-dalelor</strong><br>https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor</td>
+<td>HTML，80★ / 0 fork</td>
+<td>描述为“Windows 下的本地 AI 环境搭建与运行”</td>
+<td><strong>谨慎看待，别当依赖用</strong>。信号偏弱：仓库名含含义不明的 “dalelor”、主语言是 HTML（通常是文档/教程页而非可运行代码）、0 fork、无近期活跃证据。可能是一份“本地跑 AI 的 Windows 安装指南”。如果你确实要在 Windows 上本地跑模型，<strong>优先看 Unsloth 官方文档</strong>，把这个仓库仅作为安装踩坑的参考。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>给你的判断标准</strong>（以后看 GitHub 项目都能用）：主语言是不是项目声称的语言、fork/star 比例、README 有没有明确的前置条件和最小可运行示例。这个仓库至少在最后一项上不达标。</p>
+<hr />
+<h2>三、AI 发展动态</h2>
+<p>本期 4 条 AI 新闻全部来自 OpenAI，来源单一，<strong>不要当成行业全貌</strong>。</p>
+<ol>
+<li><strong>GPT-Live-1.2 全双工视频</strong>（见上）— 趋势：实时多模态成为交互层竞争点。</li>
+<li><strong>GPT-6 Cyber + dynamic weird machine programming</strong>（见上）— 趋势：模型厂商开始专门做安全垂类模型，安全自动化是早期落地场景。</li>
+<li><strong>OpenAI 与 NORAD 的“NORAD Tracks Santa”</strong> — https://openai.com/index/norad-tracks-santa-2026 — 节日互动活动：换装精灵、设计玩具、改写过节故事。<strong>这条对你的技术价值很低</strong>，唯一可取的：它是一个“多模态 + 结构化小工具”的消费级玩法样例，做自动化工具时可以忽略。</li>
+<li><strong>OpenAI 出资最高 1 亿美元贷款给旧金山住房加速基金</strong> — https://openai.com/index/investing-in-san-francisco-housing — 目标是帮停滞的住房项目开工。这属于<strong>公司的地方政策/公共事务行为</strong>，不是技术新闻。值得注意的只是趋势：AI 大厂与所在城市的住房、基础设施、就业关系会成为本地政策议题。材料没说这与你所在地区有任何关联，别过度联想。</li>
+</ol>
+<hr />
+<h2>四、国际形势</h2>
+<p>本期国际材料集中在两条线，<strong>没有涉及中国经济政策或国内形势的来源</strong>，所以我不做跨国比较结论。</p>
+<p><strong>俄乌方向（3 条）</strong>
+- 罗马尼亚指控俄袭击其水域货船（北约成员国水域）。
+- 乌方袭击克里米亚大桥，俄方称铁路临时停运，损失不明。
+- 乌方称已锁定基辅汽车炸弹案嫌疑人（致死一名高级将领），该嫌疑人将被缺席起诉，姓名未公布。
+- 综合读法：本期的三个事件共同指向 <strong>冲突正在向“后方目标 + 第三方国家周边”扩展</strong>。但三条材料都来自同一家媒体、都是单方说法或初步信息，<strong>不要下“全面战争外溢”这类结论</strong>。</p>
+<p><strong>中东方向（1 条）</strong>
+- 埃及将训练加沙新民警部队：材料称特朗普的“和平委员会”与美国支持的巴勒斯坦行政当局（NCAG，National Committee for the Administration of Gaza）与埃及签署协议，训练一支新民事警察部队，作为替代哈马斯统治的安全安排；NCAG 已于 2 月开放招募。
+- 注意：这条信息时间较早（12-17），且摘要被截断，细节不完整。</p>
+<p><strong>与你关心的科技/就业/政策环境的关系（严格按材料边界）</strong>
+- 材料能支持的只有一点：欧洲对俄方动作的担忧在上升（BBC 自己的表述）。<strong>是否能推及军费、供应链、就业，材料没有提供任何数据。</strong>
+- 对我的直接含义：这类新闻对个人技术路线的短期影响接近于零。真正值得跟的是<strong>以这些事件为背景的政策文件</strong>（出口管制、制裁清单、国防采购），而这些本期<strong>没有来源</strong>。
+- 建议做法：把国际新闻当“背景音”，除非它出现在具体政策文本里。下一期如果有 gov.cn / 商务部 / 工信部的实质内容，再谈对你就业环境的实际影响。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期无可用材料。</strong></p>
+<ul>
+<li>抓到的 2 条 china_policy 条目：标题都是编码乱码（“é®ç®±”、“é©»æ¸¯æ¾³æºææç½ç«”），链接分别是 <code>mail.www.gov.cn</code> 邮箱入口和 <code>gov.cn</code> 的一个 2023 年的列表页，摘要只有“中国国家政策官网列表页条目”。</li>
+<li>这两条<strong>不包含任何政策内容</strong>，所以本期<strong>不生成任何政策解读，也不拿 AI 或 GitHub 新闻去补这个空缺</strong>——那会得出编造的结论。</li>
+</ul>
+<p><strong>替代动作</strong>：如果你要跟踪科技政策，直接查这几个入口的原始文件页（不是列表页）：国务院政策文件库、工信部政策发布、科技部通知公告。看到具体文件名（带发文字号）再发给我，我帮你拆解。</p>
+<hr />
+<h2>六、给你的个人建议（具体可执行）</h2>
+<p><strong>本周就该做的（2 件，别多）</strong>
+1. <strong>把“实时/流式”这个概念补上。</strong> GPT-Live-1.2 说明了交互层在往全双工走。你后端出身，这正好是你的存量优势：去读一遍 SSE（Server-Sent Events）和 WebSocket 的差异，然后写一个最小 demo——一个能边接收边输出（streaming）的接口。30 分钟的事，但它是你做任何 Agent 交互的基础。
+2. <strong>用 RAG 做一个“每天读新闻”的小工具，而不是每天手工看简报。</strong> 这个正好同时练到你两个目标：
+   - 输入层：抓 RSS（本期这些链接就是 RSS 来的），
+   - 处理层：简单清洗 + 去重 + 打标签（world / ai / github / policy），
+   - 判断层：对 china_policy 这类“抓到了但正文为空/乱码”的条目<strong>主动标记为无效</strong>——这就是本期我做的事，你把它写进代码里。
+   - 这一步做完，你就有了一个真实的、能跑在自己电脑上的 RAG/Agent 项目，比跟教程做天气机器人强。</p>
+<p><strong>本月内（选一个，不要并行）</strong>
+- 路线 A（偏后端转 AI，我推荐）：读完 Gradiated/grad 的 README，搞清“训练 → 评估 → 发布”三个环节各自需要什么输入输出。<strong>不用跑起来</strong>。目的是建立 post-training 的心智模型，面试里这类问题是区分度的。
+- 路线 B（偏安全）：只看 GPT-6 Cyber 那篇的公开描述，理解“AI 找漏洞”的流程和局限，判断自己有没有安全基础。没有就先放。</p>
+<p><strong>不要做的</strong>
+- 不要一上来 clone <code>unsloth-windows-local-ai-dalelor</code> 跟着装环境。信号弱的仓库会把时间浪费在环境报错上。
+- 不要因为“AI 很热”就去做通用对话应用。材料里已经能看到有商业价值的方向是<strong>垂直、可验证、有明确输入输出</strong>的（安全评估、模型评估发布），不是聊天框。
+- 不要从国际新闻推导“我要不要转行/考公”。本期的国际材料不构成任何这类判断的依据。</p>
+<p><strong>关于公考/政策关注的一条提醒</strong>
+本期政策材料零产出，说明你目前的信息管道在政策这块是哑的。如果公考是你认真考虑的路径，<strong>与其每天看国际新闻，不如每周固定花 30 分钟看官方原文</strong>（政策文件库 + 本省人事考试网的公告）。这两个来源的信息密度比新闻聚合高一个量级，且不会出现本期这种乱码条目。</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>Romania accuses Russia of attacking three cargo ships in Nato country's waters</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Ukraine strikes Russian bridge to Crimea, Russia says</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</strong>（feeds.bbci.co.uk，评分 3.6）：命中国际关键词 Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</strong>（www.theguardian.com，评分 3.5）：命中国际关键词 Gaza，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Introducing GPT-Live-1.2 with full-duplex video</strong>（openai.com，评分 3.36）：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>Harsh0704H/unsloth-windows-local-ai-dalelor</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor</li>
+<li>评分：3.06</li>
+<li>简介：Unsloth Windows Local Ai Dalelor: local AI environment setup and operation for Windows. Stars: 80; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 80，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>Gradiated/grad</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/Gradiated/grad</li>
+<li>评分：3.0</li>
+<li>简介：Open-source post-training stack for developers. Train, evaluate and ship task-specific models. Stars: 1514; Forks: 88; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 1514，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>Introducing GPT-Live-1.2 with full-duplex video</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/introducing-gpt-live-1-2</li>
+<li>评分：3.36</li>
+<li>简介：GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Dynamic Weird Machine Programming</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/dynamic-weird-machine-programming</li>
+<li>评分：3.16</li>
+<li>简介：OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/norad-tracks-santa-2026</li>
+<li>评分：3.16</li>
+<li>简介：Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Investing in San Francisco</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/investing-in-san-francisco-housing</li>
+<li>评分：3.06</li>
+<li>简介：OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Romania accuses Russia of attacking three cargo ships in Nato country's waters</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Concern has been growing across Europe over Russian moves against countries backing Ukraine.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Ukraine strikes Russian bridge to Crimea, Russia says</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.6</li>
+<li>简介：Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</li>
+<li>为什么值得关注：命中国际关键词 Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</h3>
+<ul>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump</li>
+<li>评分：3.5</li>
+<li>简介：The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawi...</li>
+<li>为什么值得关注：命中国际关键词 Gaza，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é®ç®±</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>é©»æ¸¯æ¾³æºæç½ç«</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/home/2023-03/29/content_5748955.htm</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：Harsh0704H/unsloth-windows-local-ai-dalelor。</li>
+<li>重点阅读：Romania accuses Russia of attacking three cargo ships in Nato country's waters。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">Romania accuses Russia of attacking three cargo ships in Nato country's waters</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss">Ukraine strikes Russian bridge to Crimea, Russia says</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss">Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump">Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</a> - www.theguardian.com</li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">Introducing GPT-Live-1.2 with full-duplex video</a> - openai.com</li>
+<li><a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a> - openai.com</li>
+<li><a href="https://openai.com/index/norad-tracks-santa-2026">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a> - openai.com</li>
+<li><a href="https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor">Harsh0704H/unsloth-windows-local-ai-dalelor</a> - GitHub</li>
+<li><a href="https://openai.com/index/investing-in-san-francisco-housing">Investing in San Francisco</a> - openai.com</li>
+<li><a href="https://github.com/Gradiated/grad">Gradiated/grad</a> - GitHub</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
+<li><a href="https://www.gov.cn/home/2023-03/29/content_5748955.htm">é©»æ¸¯æ¾³æºæç½ç«</a> - 中国政府网</li>
+</ul></main></body></html>
