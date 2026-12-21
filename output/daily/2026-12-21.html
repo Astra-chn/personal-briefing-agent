@@ -26,202 +26,263 @@ blockquote {
 code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
 </style></head><body><main class="container"><h1>每日个人简报 - 2026-12-21</h1>
 <h2>AI 生成综述</h2>
-<h1>每日个人简报｜2026-12-21</h1>
-<blockquote>
-<p>本期材料覆盖：GitHub 项目 4 条、AI 新闻 3 条、国际新闻 4 条、中国政策 1 条。<br />
-先说明局限：中国政策材料只有一个官网列表页，没有具体政策文件；国际新闻多条围绕同一军售事件，且部分摘要只有时间戳。因此本期不对中国政策方向、科技就业政策影响做硬结论。</p>
-</blockquote>
+<h1>每日个人简报 · 2026-12-21</h1>
+<p><strong>先说材料质量</strong>：本期 <code>china_policy</code> 只有两条官网列表页条目，标题是乱码、没有正文内容（第 8、9 条），无法支撑任何政策解读。国际方面只有媒体的战事报道，没有政策文件类来源。所以本期我<strong>不做政策和国际形势的延伸结论</strong>，只陈述材料里明确写了什么。</p>
+<hr />
 <h2>一、今日最值得关注的 5 件事</h2>
-<ol>
-<li>
-<p><strong>美国批准约 60 亿美元对以色列军售，多源报道并出现参议员不满标题</strong><br />
-   这是本期国际新闻的主事件，多个来源指向同一事项。材料没有提供具体科技、就业或产业政策条款，不能据此推断对编程学习或 AI 行业的直接影响。<br />
-   来源：<a href="https://www.newindianexpress.com/world/2026/Dec/19/us-approves-6-billion-in-arms-sales-to-israel">New Indian Express</a>、<a href="https://www.radiofarda.com/a/33923959.html">Radio Farda</a>、<a href="https://www.mzamin.com/article/71667">Mazamin</a></p>
-</li>
-<li>
-<p><strong>OpenAI 表示不会追求完全递归自我改进，强调 AI 研究保持人类主导</strong><br />
-   这条更值得关注的是治理信号：AI 公司公开讨论“人类监督”和“不完全自治”的边界。对你做 Agent/RAG 的启发是：项目要保留可中断、可审计、权限边界和人工确认，不要一上来做全自动 Agent。<br />
-   来源：<a href="https://openai.com/index/preserving-human-understanding">OpenAI</a></p>
-</li>
-<li>
-<p><strong>MRNote：开源 AI 工作区，Stars 3839，TypeScript</strong><br />
-   它把写作、绘图、规划以及 Word/Excel/PPT/PDF 编辑放在一个 AI 工作区里，项目由 MR Office 发展而来。产品形态值得看，但项目体量大、综合度高，<strong>不适合作为编程初学者主线项目去通读代码</strong>；适合看功能设计和技术栈。<br />
-   来源：<a href="https://github.com/mrnote-ai/MRNote">GitHub</a></p>
-</li>
-<li>
-<p><strong>fcode：Rust 编写的 coding-agent harness，集成 MCP、ACP、TUI、桌面端和 /swarm</strong><br />
-   它反映的是 Agent 工具链趋势：CLI、桌面端、MCP/ACP 协议、多 Agent 协作。对你来说，<strong>先理解 MCP/ACP 是什么、解决什么问题</strong>，不要一开始啃 Rust 全项目。<br />
-   来源：<a href="https://github.com/ftooling/fcode">GitHub</a></p>
-</li>
-<li>
-<p><strong>Nitpick：开源 AI 代码审查工具，Stars 51</strong><br />
-   定位是抓真实 bug 和安全泄漏，强调“少挑刺”。项目小，适合低成本试用和观察 AI code review 的工作流；但 Stars 少、成熟度未知，先读 README 和 issue，不要直接用于生产。<br />
-   来源：<a href="https://github.com/NitpickCode/Nitpick">GitHub</a></p>
-</li>
-</ol>
-<h2>二、GitHub 热门项目：是否适合你学习</h2>
+<h3>1. 乌克兰三天内第二次袭击克里米亚大桥</h3>
+<ul>
+<li><strong>发生了什么</strong>：12 月 20 日乌方袭击了连接克里米亚与俄罗斯的刻赤大桥，据报道涉及约 200 架无人机和火箭，俄方任命的当地官员称桥上火车通行中断。同一时期欧洲多地出现一系列事件，报道解读为俄方在试图加剧紧张、削弱欧洲对乌支持。</li>
+<li><strong>为什么重要</strong>：这是把战场从"前线"扩展到后方的信号。但注意：材料里"俄方升高紧张""欧洲支持被侵蚀"是记者解读，不是已证实的事实陈述。</li>
+<li><strong>对我</strong>：<strong>无直接影响</strong>。不需要追更细节，也没有材料能说明它对你学习、就业环境的作用。</li>
+<li>来源：https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions</li>
+</ul>
+<h3>2. 中国报告 3 例 MERS 病例，1 例死亡（乌鲁木齐，2015 年以来首次）</h3>
+<ul>
+<li><strong>发生了什么</strong>：WHO 称中国确认 3 例中东呼吸综合征冠状病毒感染，其中 1 例死亡；3 人均为 50 岁以上、有基础疾病，位于新疆乌鲁木齐，是中国自 2015 年以来首次报告。</li>
+<li><strong>为什么重要</strong>：这是国际权威机构确认的公共卫生事件，中国上一次报告是 11 年前。但材料<strong>没有</strong>说明传播链、是否人传人、以及任何防控措施。</li>
+<li><strong>对我</strong>：不需要行动。但这是个好的信息卫生案例——看到"病毒""死亡"字样时，先查 WHO 原文口径，别被二次传播放大。</li>
+<li>来源：https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death</li>
+</ul>
+<h3>3. 伊朗外长称"不屈服"，霍尔木兹海峡又有两艘油轮触雷起火</h3>
+<ul>
+<li><strong>发生了什么</strong>：伊朗外长 Araghchi 在美方制裁背景下称伊朗人不会屈服；伊朗军方称又有两艘油轮在霍尔木兹海峡触雷并起火。</li>
+<li><strong>和科技/就业的关系</strong>：霍尔木兹是全球油运关键通道，油轮遇袭在逻辑上指向油价波动风险。<strong>但材料没有给出油价、航运成本或任何经济数据，我不做推断。</strong> 对你现在的方向（学编程、转 AI）没有可操作含义。</li>
+<li>来源：https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions</li>
+</ul>
+<h3>4. OpenAI 发布"如何测量人类对 AI Agent 的监督"</h3>
+<ul>
+<li><strong>发生了什么</strong>：OpenAI 研究 AI 科研场景中的人类监督程度——追踪 Codex 在设计实验时做了哪些决策，以及研究人员能识别出其中多少。</li>
+<li><strong>为什么值得关注</strong>：这正是 Agent 落地的核心痛点：<strong>Agent 做了决定，人能不能看懂、能不能事后追责</strong>。这是评测/可观测性（observability）方向，不是新模型发布。</li>
+<li><strong>对我的用处</strong>：如果你做 RAG/Agent，日志记录、决策留痕、可回放评测这些工程能力会越来越被要求。这条告诉你"衡量"本身正在变成产品能力。</li>
+<li>来源：https://openai.com/index/human-oversight-of-ai-research</li>
+</ul>
+<h3>5. GitHub：ClassMate（本地优先的 AI 学习伴侣）</h3>
+<ul>
+<li><strong>发生了什么</strong>：Python 项目，桌面宠物 + 网页课堂 + 有依据的视频笔记 + 复习队列 + 专注时长追踪。86 星，2 fork。</li>
+<li><strong>为什么选它</strong>：它是本期唯一和你"通过项目学习、关注自动化工具"直接对得上的项目，而且它自己就是一个"学习流程自动化"示例。</li>
+<li><strong>是否适合你</strong>：见下面 GitHub 板块（有风险提醒）。</li>
+<li>来源：https://github.com/chen-luckymax/ClassMate</li>
+</ul>
+<blockquote>
+<p>说明：第 6 条（基辅芭蕾舞团排演）是文化类报道，材料明确提到国家歌剧院遭空袭受损、演出仍继续。有信息价值但可操作意义低，不占前五。</p>
+</blockquote>
+<hr />
+<h2>二、GitHub 热门项目（附"是否适合你"）</h2>
 <table>
 <thead>
 <tr>
 <th>项目</th>
+<th>语言/热度</th>
 <th>是什么</th>
-<th>是否适合你学</th>
-<th>建议</th>
+<th>适合你吗</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/mrnote-ai/MRNote">MRNote</a></td>
-<td>AI 工作区，TypeScript，Stars 3839</td>
-<td><strong>不适合作为初学者主线</strong>。体量大、功能综合，直接读代码容易迷路</td>
-<td>只看产品功能、目录结构和技术选型，不克隆全量深挖</td>
+<td><strong>ClassMate 课伴</strong></td>
+<td>Python, 86★</td>
+<td>本地优先 AI 学习伴侣：桌面宠物、网页课堂、基于视频内容的笔记、复习队列、专注追踪</td>
+<td><strong>中等适合</strong>，但要谨慎</td>
 </tr>
 <tr>
-<td><a href="https://github.com/NitpickCode/Nitpick">Nitpick</a></td>
-<td>开源 AI 代码审查工具，TypeScript，Stars 51</td>
-<td><strong>适合低成本试用</strong>，但不适合当作成熟基础设施</td>
-<td>读 README，拿自己的小项目试一次，记录误报/漏报</td>
+<td><strong>best-ai-stocks</strong></td>
+<td>Python, 199★</td>
+<td>给美股 AI 股票打分（增长、盈利、动量、估值），不需要 API key</td>
+<td><strong>适合当"数据处理练习"</strong>，不适合当投资依据</td>
 </tr>
 <tr>
-<td><a href="https://github.com/ftooling/fcode">fcode</a></td>
-<td>Rust coding-agent harness，CLI/TUI/桌面/MCP/ACP</td>
-<td><strong>不适合零基础主线</strong>。Rust + 多端 + Agent 协议，复杂度高</td>
-<td>只读 MCP/ACP 相关说明，先建立概念</td>
-</tr>
-<tr>
-<td>[InterviewAssistantAndroid](https://</td>
-<td></td>
-<td></td>
-<td></td>
+<td><strong>AiFrameGenerator</strong></td>
+<td>C#, 74★</td>
+<td>Windows 上给任意窗口做实时 AI 帧生成（RIFE），跑在本地 TensorRT/DirectML，最高 200 FPS</td>
+<td><strong>不适合你</strong></td>
 </tr>
 </tbody>
 </table>
+<p><strong>逐个说清楚：</strong></p>
+<p><strong>ClassMate</strong> — https://github.com/chen-luckymax/ClassMate
+- 值得学的部分：它是一个"本地优先 + 复习队列 + 专注追踪"的完整小产品，你会看到项目怎么把 AI 功能嵌进一个有状态的桌面应用。
+- 风险：86 星、2 fork、发布仅一天，属于<strong>个人新项目</strong>，代码质量和后续维护都没验证过。不要一上来就 clone 下来跑，先读 <code>README</code> 和目录结构。对你这个阶段，<strong>"读结构"比"跑起来"价值更高</strong>。</p>
+<p><strong>best-ai-stocks</strong> — https://github.com/bharinosha/best-ai-stocks
+- 值得学的部分：不需要 API key、纯 Python、逻辑是"把数据按几个指标打分排序"。这类项目对初学者练手很合适——取数据、算指标、排序输出，没有复杂依赖。
+- 但请明确：<strong>它是评分脚本，不是投资建议</strong>。评分规则本身就是作者的假设。你可以拿它练代码，不要拿它做决策。</p>
+<p><strong>AiFrameGenerator</strong> — https://github.com/bozsi-debug/AiFrameGenerator
+- C# + TensorRT/DirectML + Windows 图形栈，对你现在的 Python/后端路线不相关，跳过。3 fork 也是新项目。</p>
+<hr />
+<h2>三、AI 发展动态（本期 3 条，全来自 OpenAI）</h2>
+<p><strong>1. 人类对 Agent 的监督正在被量化</strong>（上面第 4 条）
+- <strong>趋势判断</strong>：AI 领域的重心在从"模型多强"往"人能不能管住它"移。研究场景里，Codex 设计实验的决策有多少能被研究者识别出来——这是一个<strong>可测量的指标</strong>。
+- <strong>对你</strong>：如果你走 RAG/Agent 方向，"把 Agent 每一步记录下来、能回放、能人工介入"是比"调 prompt"更值钱的工程能力。可以把它当作简历项目的一个功能模块，而不是概念。</p>
+<p><strong>2. 推理速度的竞争在往硬件和 kernel 层走</strong>
+- <strong>发生了什么</strong>：OpenAI 称其模型在 Etched 芯片上加速推理，28 小时内构建并优化了一个 Kimi-K3 kernel，达到预估性能上限的 97%。
+- <strong>趋势判断</strong>：推理成本和延迟的优化越来越靠"模型 + 专用硬件 + 手写 kernel"的协同，而不是单纯堆参数。
+- <strong>对你</strong>：不需要学 CUDA。但要建立这个认知——<strong>"后端转 AI"里最稳的入口是推理服务的工程侧</strong>（部署、批处理、缓存、延迟评测），这类知识比手写 kernel 门槛低、需求还在。
+- 来源：https://openai.com/index/faster-inference-with-etched</p>
+<p><strong>3. 小公司用 AI 做流程自动化的真实案例</strong>
+- <strong>发生了什么</strong>：一家小型财富顾问公司用 ChatGPT、Codex 等自动化文书、搭内部小工具、提前发现问题。
+- <strong>趋势判断</strong>：不是"AI 替代岗位"，材料描述的是<strong>小团队用 AI 填掉重复性文书工作</strong>。这类客户故事能说明需求场景，但它是厂商自己发布的营销材料，样本量 1，不能当趋势证据。
+- <strong>对你</strong>：这类"用 AI 自动化文书/内部工具"的场景，恰恰是你最有优势的练习题材——它不要求你懂大模型训练，只要求你能把一个重复流程拆开、写脚本、加个模型节点。
+- 来源：https://openai.com/business/customer-stories/abundance-wealth-counselors</p>
+<hr />
+<h2>四、国际形势</h2>
+<p><strong>本期材料能支持的判断只有两点，我不多做延伸：</strong></p>
+<ol>
+<li><strong>俄乌冲突在 2026-12 出现向后方目标扩展的迹象</strong>：刻赤大桥三天内两次遭袭、欧洲多地同时出现异常事件。这是媒体对一系列孤立事件的<strong>整体解读</strong>，材料未提供官方定性。乌克兰基辅的文化场所（国家歌剧院）也在空袭中受损——材料用两个报道交叉呈现了"战争同时打击基础设施和文化设施"。</li>
+<li><strong>中东航运风险实际发生</strong>：霍尔木兹海峡两艘油轮触雷起火，这是具体事件，不是预测。</li>
+</ol>
+<p><strong>关于"和科技、就业、政策环境的关系"</strong>：
+- 材料里<strong>没有任何</strong>关于制裁细节、能源价格、科技企业受影响、出口管制或就业市场的数据。
+- 我要明确说：<strong>不能用这些战事报道推出"科技政策会变""就业会受影响"的结论</strong>，那是我在编。本期缺这类直接来源。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期没有可用的政策材料。</strong></p>
+<ul>
+<li>第 8 条（court.gov.cn）和第 9 条（gov.cn）都是<strong>官网列表页条目</strong>，标题是编码错误的乱码，无正文、无时间、无具体政策内容，评分 2.92。</li>
+<li>与"中国"相关的实质内容只有一条，即 MERS 病例，来自英国《卫报》转述 WHO，属于<strong>公共卫生事件报道，不是中国政策文件</strong>。</li>
+</ul>
+<p><strong>结论：本期对中国政策不做任何解读。</strong> 想了解政策，建议直接查 gov.cn 的原文发布页，而不是依赖这类列表页抓取条目。</p>
+<hr />
+<h2>六、给你的个人建议（具体可做）</h2>
+<p><strong>今天就做（30 分钟）</strong>
+1. 读 <strong>ClassMate</strong> 的 README 和文件目录，只回答一个问题：它的"复习队列"用了什么数据结构？<strong>不要跑代码</strong>。目标是把一个项目的结构看懂。
+2. 打开 <strong>best-ai-stocks</strong> 看一眼它的指标计算逻辑，判断一下"增长/盈利/动量/估值"四个维度分别用了什么字段。这是很好的数据处理阅读练习。</p>
+<p><strong>这周做</strong>
+3. 从 <strong>"自动化文书/内部小工具"</strong> 这个场景出发，做一个你自己的小项目：选一个你每天重复做的事（比如读新闻、整理笔记），写一个 Python 脚本 + 一次模型调用，输出结构化结果。不要追求 RAG，先做到"能跑通、有输出"。
+4. 给这个脚本加一件事：<strong>把模型的每一次输入输出写进日志文件</strong>。这就是第 4 条新闻说的"人类监督"的最小实现。你会从中学到"可观测性"是什么感觉。</p>
+<p><strong>这个月的方向判断</strong>
+5. <strong>"后端转 AI"最现实的两个落点</strong>：① 推理服务的工程侧（部署、缓存、延迟评测）；② Agent 的可观测与评测（日志、回放、人工介入）。第二个对初学者更友好，也正好对应本期 OpenAI 的那篇研究。
+6. 少看"AI 会取代谁"的讨论，多看<strong>客户案例和工程文档</strong>——本期第 3 条 AI 新闻虽然是营销材料，但它的价值在于告诉你"小公司在花钱买什么"。</p>
+<p><strong>信息摄入习惯</strong>
+7. 本期 china_policy 的乱码条目是个提醒：<strong>抓取来的列表页不等于政策信息</strong>。你要看政策，就得去 gov.cn 找原文，找发文号和日期。
+8. 看到 MERS 这类新闻，第一反应是找 WHO 原始通报，不是转发。这个习惯对你以后做 RAG（需要判断"这个来源可信吗"）是有直接帮助的。</p>
+<hr />
+<p><em>本期材料局限：china_policy 两条均无正文内容；国际类只有战事报道，无政策、能源或经济数据；AI 类 3 条全部来自单一厂商（OpenAI）。上述建议已尽量只基于材料本身，未做因果推断。</em></p>
 <h2>一、今日最值得关注的 5 件事</h2>
 <ul>
-<li><strong>mrnote-ai/MRNote</strong>（GitHub，评分 4.68）：TypeScript 项目，Stars 3839，适合评估是否能拆成练手项目。</li>
-<li><strong>NitpickCode/Nitpick</strong>（GitHub，评分 4.4）：TypeScript 项目，Stars 51，适合评估是否能拆成练手项目。</li>
-<li><strong>ftooling/fcode</strong>（GitHub，评分 4.16）：Rust 项目，Stars 189，适合评估是否能拆成练手项目。</li>
-<li><strong>tokayye/InterviewAssistantAndroid</strong>（GitHub，评分 4.0）：Kotlin 项目，Stars 106，适合评估是否能拆成练手项目。</li>
-<li><strong>Gaetzden İsrail için artık Amerikan kanı akmasın mesajı</strong>（radikal.com.tr，评分 4.0）：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise</strong>（www.theguardian.com，评分 3.88）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>bharinosha/best-ai-stocks</strong>（GitHub，评分 3.72）：Python 项目，Stars 199，适合评估是否能拆成练手项目。</li>
+<li><strong>chen-luckymax/ClassMate</strong>（GitHub，评分 3.72）：Python 项目，Stars 86，适合评估是否能拆成练手项目。</li>
+<li><strong>Iran war live: Araghchi says Iranians will not kneel despite US sanctions</strong>（www.aljazeera.com，评分 3.72）：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+<li><strong>China confirms first Mers virus cases since 2015, including one death</strong>（www.theguardian.com，评分 3.64）：命中国际关键词 China、Middle East，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>二、GitHub 热门项目</h2>
-<h3>mrnote-ai/MRNote</h3>
+<h3>bharinosha/best-ai-stocks</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/mrnote-ai/MRNote</li>
-<li>评分：4.68</li>
-<li>简介：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). Stars: 3839; Forks: 269; Language: TypeScript</li>
-<li>为什么值得关注：TypeScript 项目，Stars 3839，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/bharinosha/best-ai-stocks</li>
+<li>评分：3.72</li>
+<li>简介：Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key. Stars: 199; Forks: 6; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 199，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>NitpickCode/Nitpick</h3>
+<h3>chen-luckymax/ClassMate</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/NitpickCode/Nitpick</li>
-<li>评分：4.4</li>
-<li>简介：Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks. Stars: 51; Forks: 5; Language: TypeScript</li>
-<li>为什么值得关注：TypeScript 项目，Stars 51，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/chen-luckymax/ClassMate</li>
+<li>评分：3.72</li>
+<li>简介：ClassMate 课伴 — local-first AI study companion with a desktop pet, web classroom, grounded video notes, review queue and focus tracking. Stars: 86; Forks: 2; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 86，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>ftooling/fcode</h3>
+<h3>bozsi-debug/AiFrameGenerator</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/ftooling/fcode</li>
-<li>评分：4.16</li>
-<li>简介：Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm Stars: 189; Forks: 3; Language: Rust</li>
-<li>为什么值得关注：Rust 项目，Stars 189，适合评估是否能拆成练手项目。</li>
-</ul>
-<h3>tokayye/InterviewAssistantAndroid</h3>
-<ul>
-<li>来源：GitHub</li>
-<li>链接：https://github.com/tokayye/InterviewAssistantAndroid</li>
-<li>评分：4.0</li>
-<li>简介：Android 面试辅助工具：手机采集会议音频、实时转写问题、AI 生成可编辑建议回答（Kotlin / Compose） Stars: 106; Forks: 3; Language: Kotlin</li>
-<li>为什么值得关注：Kotlin 项目，Stars 106，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/bozsi-debug/AiFrameGenerator</li>
+<li>评分：3.36</li>
+<li>简介：Real-time AI frame generation (RIFE) for any window on Windows. Runs locally on TensorRT or DirectML, up to 200 FPS. Stars: 74; Forks: 3; Language: C#</li>
+<li>为什么值得关注：C# 项目，Stars 74，适合评估是否能拆成练手项目。</li>
 </ul>
 <h2>三、AI 发展动态</h2>
-<h3>Preserving human understanding in the age of superintelligence</h3>
+<h3>Staying in the loop: Measuring human oversight of agent-mediated AI research</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/index/preserving-human-understanding</li>
-<li>评分：3.16</li>
-<li>简介：OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</li>
-<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
-</ul>
-<h3>Honoring human rights defenders</h3>
-<ul>
-<li>来源：openai.com</li>
-<li>链接：https://openai.com/index/honoring-human-rights-defenders</li>
-<li>评分：3.06</li>
-<li>简介：On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</li>
+<li>链接：https://openai.com/index/human-oversight-of-ai-research</li>
+<li>评分：2.82</li>
+<li>简介：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
 <h3>From better models to faster inference with Etched</h3>
 <ul>
 <li>来源：openai.com</li>
 <li>链接：https://openai.com/index/faster-inference-with-etched</li>
-<li>评分：2.98</li>
+<li>评分：2.78</li>
 <li>简介：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
+<h3>How a small wealth firm puts ChatGPT, Codex, and dots to work</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/abundance-wealth-counselors</li>
+<li>评分：2.54</li>
+<li>简介：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</li>
+<li>为什么值得关注：命中关键词 RAG，可能影响学习方向或技术判断。</li>
+</ul>
 <h2>四、国际形势</h2>
-<h3>Gaetzden İsrail için artık Amerikan kanı akmasın mesajı</h3>
+<h3>Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise</h3>
 <ul>
-<li>来源：radikal.com.tr</li>
-<li>链接：https://www.radikal.com.tr/dunya/gaetzden-israil-icin-artik-amerikan-kani-akmasin-mesaji-41817</li>
-<li>评分：4.0</li>
-<li>简介：20261219T083000Z</li>
-<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions</li>
+<li>评分：3.88</li>
+<li>简介：Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was seeking to aggressively heighten tensions in order to erode the continent’s support for Kyiv. The attack, reportedly involving about 200 drones and rockets, brought train traffic on the bridge to a halt, according to Sergey Aksyonov, the region’s Moscow-installed leader. Continue...</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>US approves $6 billion in arms sales to Israel</h3>
+<h3>Iran war live: Araghchi says Iranians will not kneel despite US sanctions</h3>
 <ul>
-<li>来源：newindianexpress.com</li>
-<li>链接：https://www.newindianexpress.com/world/2026/Dec/19/us-approves-6-billion-in-arms-sales-to-israel</li>
-<li>评分：4.0</li>
-<li>简介：20261219T083000Z</li>
-<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss</li>
+<li>评分：3.72</li>
+<li>简介：Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.</li>
+<li>为什么值得关注：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است</h3>
+<h3>China confirms first Mers virus cases since 2015, including one death</h3>
 <ul>
-<li>来源：radiofarda.com</li>
-<li>链接：https://www.radiofarda.com/a/33923959.html</li>
-<li>评分：4.0</li>
-<li>简介：20261219T083000Z</li>
-<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death</li>
+<li>评分：3.64</li>
+<li>简介：Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said. Continue reading...</li>
+<li>为什么值得关注：命中国际关键词 China、Middle East，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর</h3>
+<h3>In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve</h3>
 <ul>
-<li>来源：mzamin.com</li>
-<li>链接：https://www.mzamin.com/article/71667</li>
-<li>评分：4.0</li>
-<li>简介：20261219T083000Z</li>
-<li>为什么值得关注：命中国际关键词 (Ukraine OR Russia OR Middle East OR Gaza OR Israel OR Iran)，有助于判断外部环境和科技政策变化。</li>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength</li>
+<li>评分：3.64</li>
+<li>简介：Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 20th-century opera house. “[We thought] this holy place would never be attacked, never be destroyed,” says ballerina Elina Kutuzova, the star of a new ballet based on Shchedryk, Ukraine’s most celebrated Christmas carol. Continue reading...</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>五、中国国家政策</h2>
-<h3>é¦é¡µ</h3>
+<h3>æé«äººæ°æ³é¢</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：https://www.gov.cn/</li>
+<li>链接：http://www.court.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>é©»å¤æºæ</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://www.gov.cn/home/2023-03/29/content_5748956.htm</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
 <h2>六、对我的个人建议</h2>
 <ol>
-<li>优先拆解：mrnote-ai/MRNote。</li>
-<li>重点阅读：Gaetzden İsrail için artık Amerikan kanı akmasın mesajı。</li>
+<li>优先拆解：bharinosha/best-ai-stocks。</li>
+<li>重点阅读：Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise。</li>
 <li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
 </ol>
 <h2>七、来源链接</h2>
 <ul>
-<li><a href="https://github.com/mrnote-ai/MRNote">mrnote-ai/MRNote</a> - GitHub</li>
-<li><a href="https://github.com/NitpickCode/Nitpick">NitpickCode/Nitpick</a> - GitHub</li>
-<li><a href="https://github.com/ftooling/fcode">ftooling/fcode</a> - GitHub</li>
-<li><a href="https://github.com/tokayye/InterviewAssistantAndroid">tokayye/InterviewAssistantAndroid</a> - GitHub</li>
-<li><a href="https://www.radikal.com.tr/dunya/gaetzden-israil-icin-artik-amerikan-kani-akmasin-mesaji-41817">Gaetzden İsrail için artık Amerikan kanı akmasın mesajı</a> - radikal.com.tr</li>
-<li><a href="https://www.newindianexpress.com/world/2026/Dec/19/us-approves-6-billion-in-arms-sales-to-israel">US approves $6 billion in arms sales to Israel</a> - newindianexpress.com</li>
-<li><a href="https://www.radiofarda.com/a/33923959.html">کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است</a> - radiofarda.com</li>
-<li><a href="https://www.mzamin.com/article/71667">ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর</a> - mzamin.com</li>
-<li><a href="https://openai.com/index/preserving-human-understanding">Preserving human understanding in the age of superintelligence</a> - openai.com</li>
-<li><a href="https://openai.com/index/honoring-human-rights-defenders">Honoring human rights defenders</a> - openai.com</li>
+<li><a href="https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions">Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise</a> - www.theguardian.com</li>
+<li><a href="https://github.com/bharinosha/best-ai-stocks">bharinosha/best-ai-stocks</a> - GitHub</li>
+<li><a href="https://github.com/chen-luckymax/ClassMate">chen-luckymax/ClassMate</a> - GitHub</li>
+<li><a href="https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss">Iran war live: Araghchi says Iranians will not kneel despite US sanctions</a> - www.aljazeera.com</li>
+<li><a href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death">China confirms first Mers virus cases since 2015, including one death</a> - www.theguardian.com</li>
+<li><a href="https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength">In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve</a> - www.theguardian.com</li>
+<li><a href="https://github.com/bozsi-debug/AiFrameGenerator">bozsi-debug/AiFrameGenerator</a> - GitHub</li>
+<li><a href="http://www.court.gov.cn/">æé«äººæ°æ³é¢</a> - 中国政府网</li>
+<li><a href="https://www.gov.cn/home/2023-03/29/content_5748956.htm">é©»å¤æºæ</a> - 中国政府网</li>
+<li><a href="https://openai.com/index/human-oversight-of-ai-research">Staying in the loop: Measuring human oversight of agent-mediated AI research</a> - openai.com</li>
 <li><a href="https://openai.com/index/faster-inference-with-etched">From better models to faster inference with Etched</a> - openai.com</li>
-<li><a href="https://www.gov.cn/">é¦é¡µ</a> - 中国政府网</li>
+<li><a href="https://openai.com/business/customer-stories/abundance-wealth-counselors">How a small wealth firm puts ChatGPT, Codex, and dots to work</a> - openai.com</li>
 </ul></main></body></html>
