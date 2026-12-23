@@ -1,0 +1,278 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-23</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-23</h1>
+<p><strong>本期材料概况</strong>：GitHub 4 条、国际新闻 4 条（其中 3 条是同一事件）、AI 新闻 3 条、中国政策 1 条。
+<strong>先说一个质量问题</strong>：国际新闻的 4 条里有 3 条是“美国国会通过芯片出口管制法案”这同一件事的不同来源；并且这几条的摘要字段只有时间戳，我只能依据标题判断，看不到法案条文细节。中国政策这一条是政府网站列表页，标题乱码，没有实际内容。因此下面涉及政策和国际形势的部分，我不会往深里推断。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<h3>1. 美国国会通过 AI 芯片出口管制法案，已送交特朗普签署</h3>
+<ul>
+<li>来源：<a href="https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508">PerthNow</a>、<a href="https://www.aol.com/articles/congress-clears-ai-chip-export-213435000.html">AOL</a></li>
+<li>相关反应：日本方面担忧 <a href="https://www.newspim.com/news/view/20261222000251">东京电子、尼康受冲击</a>；<a href="https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout">欧盟批评该法并警告贸易后果</a></li>
+<li><strong>为什么重要</strong>：这是一条跨国连锁反应的事件，并非只影响一家公司；从美国立法，到日本设备商，再到欧盟贸易表态，各方都被牵动。半导体设备是 AI 算力的上游，出口管制会改变供应链的成本和流向。</li>
+<li><strong>对你的用处</strong>：</li>
+<li>如果你要考公，或者关注科技政策，这是一类很典型的案例：技术管制如何外溢成贸易与外交问题，欧盟已经在公开表态。</li>
+<li>从个人角度看，它长期会影响云端 AI 的价格与算力供应，但它不会在明天就改变你调用的 API 价格。<strong>不要夸大它对就业的影响</strong>。</li>
+<li><strong>边界说明</strong>：材料中没有法案具体条款，也没有中国官方回应，我不对这两点做推断。</li>
+</ul>
+<h3>2. Intelligent-Model-Router：按 prompt 难度自动选最便宜的模型</h3>
+<ul>
+<li><a href="https://github.com/sherwinvishesh/Intelligent-Model-Router">sherwinvishesh/Intelligent-Model-Router</a>｜Python｜1107 star / 157 fork</li>
+<li>项目自述：在本机给每条 prompt 打分，然后路由到“能完成任务的最便宜模型”，声称最高省 76%（<strong>这是项目方自述，我没有实测</strong>）。</li>
+<li><strong>为什么重要</strong>：模型路由正在从“大厂的内部优化”变成“开源小组件”。这对个人开发者是好事，因为它意味着你可以用便宜模型处理简单请求。</li>
+<li><strong>对你的用处</strong>：这是本期<strong>最适合你动手的项目</strong>，详见下文 GitHub 部分。</li>
+</ul>
+<h3>3. gemlatch：给 Agent 做“配额节省网关”，MCP 生态继续扩张</h3>
+<ul>
+<li><a href="https://github.com/DicSeek/gemlatch">DicSeek/gemlatch</a>｜Rust｜513 star</li>
+<li>项目自述：把 Gemini 网页端封装成 MCP 网关，支持最多 8 路并行，声称省 80%–90% 主力额度。</li>
+<li><strong>为什么重要</strong>：它代表一个趋势：<strong>MCP（Model Context Protocol）正在成为 Agent 连接外部能力的通用接口</strong>。MCP 已经不只是“读文件、查数据库”，现在连浏览器和网页端服务都被包装成 MCP 工具了。</li>
+<li><strong>风险提示</strong>：材料没有说明它接入网页端是否符合服务条款、是否会带来账号风险，你需要自己判断。而且它是 Rust 项目，作为初学者<strong>不建议你改它的代码</strong>。</li>
+</ul>
+<h3>4. OpenAI 更新“安全案例（safety cases）”机制说明</h3>
+<ul>
+<li><a href="https://openai.com/index/openai-safety-cases-update">An update on OpenAI's approach to safety cases</a></li>
+<li>内容：用 safety case 来决定何时开始或暂停一次训练；评估维度包括<strong>对齐（alignment）、可控（containment）、监控（monitoring）</strong>。</li>
+<li><strong>为什么重要</strong>：这是 AI 公司把“安全”做成<strong>可审计的工程文档</strong>，并非空泛口号。“safety case”这个词你会在未来的 AI 监管讨论里反复遇到，它和欧盟、美国的监管语言是同一套。</li>
+<li><strong>对你的用处</strong>：即使你只做应用层，这套词汇也有助于你理解“为什么模型发布会被推迟”这类问题；在科技政策讨论里，这类词汇属于专业表达。</li>
+</ul>
+<h3>5. denkocut：Agent 直接进编辑器改内容</h3>
+<ul>
+<li><a href="https://github.com/Denkocut/denkocut">Denkocut/denkocut</a>｜Rust｜58 star</li>
+<li>形态：人类主导，Agent 通过 CLI 或 MCP 直接操作编辑器，人只负责审核；兼容本地模型、Claude Code、Codex。</li>
+<li><strong>为什么重要</strong>：这是“<strong>Agent 作为协作接口，而不是聊天框</strong>”的一个具体例子。CLI 和 MCP 双入口，人做审查，这个架构值得你的项目参考。</li>
+<li><strong>现实判断</strong>：58 star，早期项目，仅作趋势参考，<strong>不要当作可依赖的工具</strong>。</li>
+</ul>
+<hr />
+<h2>二、GitHub 热门项目（按是否适合你排序）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>语言</th>
+<th>热度</th>
+<th>是否适合你学</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/sherwinvishesh/Intelligent-Model-Router">Intelligent-Model-Router</a></td>
+<td>Python</td>
+<td>1107★</td>
+<td>✅ <strong>最推荐</strong></td>
+<td>Python 与你的技术栈匹配；路由逻辑通常是“打分 → 阈值 → 选模型”，可拆成独立小模块复刻。建议先读代码结构，再自己写一个简化版</td>
+</tr>
+<tr>
+<td><a href="https://github.com/DicSeek/gemlatch">gemlatch</a></td>
+<td>Rust</td>
+<td>513★</td>
+<td>❌ 不建议改代码，✅ 可读 README</td>
+<td>学习它的 MCP 网关设计思路即可；Rust 对初学者门槛高，且网页端接入的合规性材料未说明</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Denkocut/denkocut">denkocut</a></td>
+<td>Rust</td>
+<td>58★</td>
+<td>⚠️ 仅作架构参考</td>
+<td>“Agent + CLI/MCP + 人工审核”的模式值得借鉴，代码不适合你现在改</td>
+</tr>
+<tr>
+<td><a href="https://github.com/iamvista/awesome-academic-map-tw">awesome-academic-map-tw</a></td>
+<td>JavaScript</td>
+<td>113★</td>
+<td>⚠️ 不是代码项目</td>
+<td>是一份学术资源地图（整理 AI 工具与使用界线，多语言）。你若不读研，参考价值有限；但如果你想看“AI 工具边界”怎么讲，可以翻一翻</td>
+</tr>
+</tbody>
+</table>
+<p><strong>建议动作</strong>：本期只挑 Intelligent-Model-Router 一个项目深入，其他三个看 README 就够。初学者同时看四个项目等于没看。</p>
+<hr />
+<h2>三、AI 发展动态</h2>
+<ol>
+<li><strong>安全机制文档化</strong>（OpenAI safety cases）：评估维度已明确为对齐、可控、监控。<strong>趋势影响</strong>：未来模型发布的节奏会更多受到内部安全评估流程的影响，而不是只由能力强弱决定；这也意味着“安全测试”可能变成相关岗位的技能。</li>
+<li><strong>OpenAI 在多伦多开办公室</strong>（<a href="https://openai.com/index/opening-an-openai-office-in-canada">链接</a>）：材料提到加拿大企业用 AI 做<strong>库存管理</strong>和<strong>财务文档审阅</strong>，并本地招聘。<strong>对你的用处</strong>：财务文档审阅是 RAG 的典型场景（检索 + 引用 + 核对），比“聊天机器人”更接近真实企业需求，也更容易做成作品集。</li>
+<li><strong>OpenAI Voyager 计划</strong>（<a href="https://openai.com/index/voyager">链接</a>）：面向企业和研究者开放“下一代能力”的项目。<strong>信息量很低</strong>，材料没有具体内容，<strong>不构成可分析的趋势</strong>，先记着有这个东西即可。</li>
+</ol>
+<hr />
+<h2>四、国际形势</h2>
+<p>本期直接来源只有一个事件（美国芯片出口管制法案），但涉及三个相互关联的方面：</p>
+<ul>
+<li><strong>立法端</strong>：国会通过，已送到特朗普的签署环节，即尚未最终生效（据标题表述）。</li>
+<li><strong>供应链端</strong>：日本设备商（东京电子、尼康）被点名担忧受冲击，说明管制范围外溢到半导体设备而非只有芯片本身。</li>
+<li><strong>贸易端</strong>：欧盟公开批评并警告贸易后果，说明这已经不只是双边问题。</li>
+</ul>
+<p><strong>与科技、就业、政策环境的关系</strong>（克制表述）：
+- 对科技环境：上游设备受限会影响产能与成本，但传导到普通开发者需要时间，<strong>具体多久材料没有说明</strong>。
+- 对政策环境：后续可能有更多国家和地区的反制或磋商表态，这是值得追踪的观测点。
+- 对就业：材料没有提供就业相关数据，<strong>我不做就业结论</strong>。</p>
+<p><strong>本期缺失</strong>：没有中国的官方回应材料，没有具体条款文本。如果你要研究这个话题，需要自己去查官方文件，不要依赖这条新闻摘要。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期缺少有效来源。</strong></p>
+<p>唯一一条 china_policy 是<a href="http://www.cppcc.gov.cn/">中国政府网/全国政协的网站列表页</a>，标题为乱码，没有具体政策内容，属于抓取失败或无实质信息的抓取条目。</p>
+<p><strong>因此我不做任何政策结论</strong>，也不会用 GitHub 或 AI 新闻去拼凑中国政策判断。如果你需要这个板块，建议下一步补充可靠的政策来源，例如国务院政策文件库、部委官网的正式发布，以及政策解读稿，不要使用列表页。</p>
+<hr />
+<h2>六、给你的具体行动建议</h2>
+<p><strong>本周就做（1–2 小时）</strong>
+1. 克隆 Intelligent-Model-Router，先跑通示例，再画出“输入 prompt → 打分 → 选模型”的流程。
+2. 自己写一个 30–50 行的极简路由：按长度、关键词和是否含代码这三个规则打分，超过阈值走强模型，否则走便宜模型。<strong>这就是你的第一个 AI 工程小作品</strong>，比再学一遍教程有用。</p>
+<p><strong>两周内（带作品产出）</strong>
+3. 结合“财务文档审阅”这个真实场景，做一个 RAG 小项目：把几份 PDF 转成文本 → 切块 → 检索 → 让上面的路由器决定用哪个模型回答 → 输出带引用的答案。这一箭三雕：RAG、Agent/路由、后端转 AI。
+4. 想学 MCP 的话，用 Python 官方 SDK 写一个自己的 MCP server（比如“读本地 markdown 笔记”），**</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>sherwinvishesh/Intelligent-Model-Router</strong>（GitHub，评分 4.76）：Python 项目，Stars 1107，适合评估是否能拆成练手项目。</li>
+<li><strong>DicSeek/gemlatch</strong>（GitHub，评分 4.61）：Rust 项目，Stars 513，适合评估是否能拆成练手项目。</li>
+<li><strong>美 반도체 수출통제법에 日도 긴장 ... 도쿄일렉트론 · 니콘 타격 우려</strong>（newspim.com，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>US Congress approves chips export - control bill</strong>（perthnow.com.au，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Congress clears AI chip export bill , sending it to Trump desk</strong>（aol.com，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>sherwinvishesh/Intelligent-Model-Router</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/sherwinvishesh/Intelligent-Model-Router</li>
+<li>评分：4.76</li>
+<li>简介：Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less. Stars: 1107; Forks: 157; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 1107，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>DicSeek/gemlatch</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/DicSeek/gemlatch</li>
+<li>评分：4.61</li>
+<li>简介：Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、等待0 Token、最多8路并行的 Gemini 网页端官方 MCP 网关 Stars: 513; Forks: 54; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 513，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>Denkocut/denkocut</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/Denkocut/denkocut</li>
+<li>评分：4.4</li>
+<li>简介：AI-native video editor for human-led content. Agents edit directly in the editor or via a CLI/MCP while people review. Compatible with local AI models, Claude Code and Codex. Stars: 58; Forks: 3; Language: Rust</li>
+<li>为什么值得关注：Rust 项目，Stars 58，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>iamvista/awesome-academic-map-tw</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/iamvista/awesome-academic-map-tw</li>
+<li>评分：4.08</li>
+<li>简介：臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語） Stars: 113; Forks: 11; Language: JavaScript</li>
+<li>为什么值得关注：JavaScript 项目，Stars 113，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>An update on OpenAI’s approach to safety cases</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/openai-safety-cases-update</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Opening an OpenAI Office in Canada</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/opening-an-openai-office-in-canada</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Introducing OpenAI Voyager</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/voyager</li>
+<li>评分：3.36</li>
+<li>简介：OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>美 반도체 수출통제법에 日도 긴장 ... 도쿄일렉트론 · 니콘 타격 우려</h3>
+<ul>
+<li>来源：newspim.com</li>
+<li>链接：https://www.newspim.com/news/view/20261222000251</li>
+<li>评分：4.48</li>
+<li>简介：20261222T011500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>US Congress approves chips export - control bill</h3>
+<ul>
+<li>来源：perthnow.com.au</li>
+<li>链接：https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508</li>
+<li>评分：4.48</li>
+<li>简介：20261221T231500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Congress clears AI chip export bill , sending it to Trump desk</h3>
+<ul>
+<li>来源：aol.com</li>
+<li>链接：https://www.aol.com/articles/congress-clears-ai-chip-export-213435000.html</li>
+<li>评分：4.48</li>
+<li>简介：20261221T231500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader</h3>
+<ul>
+<li>来源：jowhar.com</li>
+<li>链接：https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout</li>
+<li>评分：4.48</li>
+<li>简介：20261222T181500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>å ¨å½æ¿å</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.cppcc.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：sherwinvishesh/Intelligent-Model-Router。</li>
+<li>重点阅读：美 반도체 수출통제법에 日도 긴장 ... 도쿄일렉트론 · 니콘 타격 우려。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/sherwinvishesh/Intelligent-Model-Router">sherwinvishesh/Intelligent-Model-Router</a> - GitHub</li>
+<li><a href="https://github.com/DicSeek/gemlatch">DicSeek/gemlatch</a> - GitHub</li>
+<li><a href="https://www.newspim.com/news/view/20261222000251">美 반도체 수출통제법에 日도 긴장 ... 도쿄일렉트론 · 니콘 타격 우려</a> - newspim.com</li>
+<li><a href="https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508">US Congress approves chips export - control bill</a> - perthnow.com.au</li>
+<li>参考来源：https://www.standard.net.au/story/9413011/us-congress-approves-chips-export-control-bill</li>
+<li><a href="https://www.aol.com/articles/congress-clears-ai-chip-export-213435000.html">Congress clears AI chip export bill , sending it to Trump desk</a> - aol.com</li>
+<li><a href="https://jowhar.com/eu-slams-us-chip-export-control-law-warns-of-trade-fallout">EU Slams US Chip Export Control Law , Warns of Trade Fallout - Jowhar News Leader</a> - jowhar.com</li>
+<li><a href="https://github.com/Denkocut/denkocut">Denkocut/denkocut</a> - GitHub</li>
+<li><a href="https://github.com/iamvista/awesome-academic-map-tw">iamvista/awesome-academic-map-tw</a> - GitHub</li>
+<li><a href="https://openai.com/index/openai-safety-cases-update">An update on OpenAI’s approach to safety cases</a> - openai.com</li>
+<li><a href="https://openai.com/index/opening-an-openai-office-in-canada">Opening an OpenAI Office in Canada</a> - openai.com</li>
+<li><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a> - openai.com</li>
+<li><a href="http://www.cppcc.gov.cn/">å ¨å½æ¿å</a> - 中国政府网</li>
+</ul></main></body></html>
