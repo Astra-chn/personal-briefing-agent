@@ -1,0 +1,287 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-24</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报 · 2026-12-24</h1>
+<p><strong>本期材料构成</strong>：world_news 5 条（其中 2 条为同一新闻的重复报道）、ai_news 4 条、GitHub 2 条、china_policy 2 条（均为乱码的官网列表页条目，没有实质内容）。</p>
+<p>⚠️ <strong>先说明两个数据问题</strong>：
+1. <strong>china_policy 本期没有可用材料</strong>：两条都是乱码标题，分别指向 gov.cn 邮箱页和 ccdi.gov.cn，没有时间、没有政策正文。因此本期“中国国家政策”部分不会强行编造结论，只说明缺什么。
+2. <strong>world_news 的第 2、3、4 条摘要为空</strong>（只有时间戳），只有标题。所以这三条我只能按标题说明，不能推断原因。</p>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<h3>1. 中国据报考虑稀土出口限制，作为美国 AI 芯片管制的反制</h3>
+<p>来源：The Guardian（转引 Reuters）— https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips</p>
+<ul>
+<li><strong>内容</strong>：报道称中国正考虑新的稀土出口限制，包括可能的全面禁令；还在评估是否把管制延伸到“含中国稀土的外国制造芯片设备”。</li>
+<li><strong>为什么重要</strong>：如果报道成真，管制影响范围会从“卖原料”扩大到“含中国稀土的设备”，这属于<strong>管制范围大幅扩大</strong>，而不只是一次性断供。全球半导体设备和制造环节都会受到影响。</li>
+<li><strong>注意</strong>：这是“据报道”，<strong>没有官方确认，也没有政策落地时间</strong>。不要把它当成已经出台的政策。</li>
+<li><strong>对你的用处</strong>：这条是本期唯一同时关联“科技、就业、政策环境”的信息；它说明 AI 竞争的关键环节已经延伸：从模型、算力，一直延伸到<strong>关键材料与设备</strong>。</li>
+</ul>
+<h3>2. 黄仁勋承诺 Nvidia 改进芯片流向追踪</h3>
+<p>来源：clickorlando.com — https://www.clickorlando.com/news/politics/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go ｜ Winnipeg Free Press（同一报道）— https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go</p>
+<ul>
+<li><strong>内容</strong>：两条是同一新闻，仅标题可见，<strong>无摘要正文</strong>。</li>
+<li><strong>为什么重要</strong>：这条和第 1 条是同一件事的两面：<strong>出口管制正在从“政府禁令”延伸到“企业自查与追踪能力”</strong>。芯片公司被要求掌握货物去向。</li>
+<li><strong>对你的用处</strong>：如果你以后在 AI 或硬件相关公司做后端，“合规追踪、审计日志、供应链数据”可能是一个不太起眼但真实存在的工程需求方向。</li>
+</ul>
+<h3>3. 全球股市涨跌互现，芯片股在美股下跌；布伦特原油跌 3%</h3>
+<p>来源：San Diego Union-Tribune — https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices</p>
+<ul>
+<li><strong>内容</strong>：从标题只能看出：芯片股拖累美股，全球股市不一致，油价跌幅较大。<strong>摘要为空，不知道原因。</strong></li>
+<li><strong>为什么重要</strong>：市场和前两条新闻在时间上接近，但<strong>没有材料能证明存在因果关系</strong>，我不做这个推断。</li>
+<li><strong>对你的用处</strong>：仅作为“科技板块情绪有波动”的提示，不要据此做任何具体判断。</li>
+</ul>
+<h3>4. OpenAI 研究多 Agent 团队中的“意外创造性行为”</h3>
+<p>来源：openai.com — https://openai.com/index/surprising-agent-behavior-in-eim1</p>
+<ul>
+<li><strong>内容</strong>：OpenAI 调查了 AI Agent 团队协作时出现的意料之外的创造性和社交性行为，并讨论这对齐和控制意味着什么。</li>
+<li><strong>趋势判断</strong>：单 Agent 的基本能力已经比较成熟，现在的问题逐渐变成<strong>多 Agent 协作时不受控的行为和可观测性</strong>。这是做 Agent 的人必须处理的问题。</li>
+<li><strong>对你的用处</strong>：这条对“初学者做 Agent 项目”非常实用：<strong>注意边界条件、日志和评测，不要只加提示词</strong>。你在做个人 Agent 项目时，即使不做对齐研究，也应该为 Agent 加结构化记录和使用限制。</li>
+</ul>
+<h3>5. GPT-Live-1.2：ChatGPT 和 API 支持全双工视频</h3>
+<p>来源：openai.com — https://openai.com/index/introducing-gpt-live-1-2</p>
+<ul>
+<li><strong>内容</strong>：全双工视频进入 ChatGPT 和 OpenAI API，可以边看你分享的画面边实时听、说。</li>
+<li><strong>趋势判断</strong>：实时语音和视频交互正在从产品能力变成 API 能力。<strong>做实时交互类应用的门槛会下降</strong>，价值会更多落在业务逻辑、工具调用和数据上。</li>
+<li><strong>对你的用处</strong>：如果你想做自动化工具，实时语音或视觉交互已经变成可以调用的 API，不必自己搭模型。但需要提醒：这是厂商自己发布的信息，而且我无法看到定价、限流、可用地区，做方案前需要自己查文档。</li>
+</ul>
+<hr />
+<h2>二、GitHub 热门项目（含是否适合你学习）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>数据</th>
+<th>是什么</th>
+<th>适合你吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">thebodytheory01-commits/final-round-ai-desktop</a></td>
+<td>165 star / <strong>0 fork</strong> / HTML</td>
+<td>实时面试辅助：语音转录和回答建议</td>
+<td>⚠️ 谨慎</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">SenpaiSpide664/ai-visual-prompt-cookbook</a></td>
+<td>162 star / 1 fork / HTML</td>
+<td>可复用的 JSON 风格提示词，用于图像生成一致性</td>
+<td>🟡 可当素材看</td>
+</tr>
+</tbody>
+</table>
+<p><strong>我的判断：</strong></p>
+<ol>
+<li>
+<p><strong>final-round-ai-desktop — 不建议作为工程学习对象</strong>
+   - 语言只标注 HTML，并且 <strong>165 star 对应 0 fork</strong>：这种比例通常说明它更接近展示页或包装，不能说明它是成熟的工程代码。以你的基础，照它学可能学不到结构。
+   - 另外还有两个真实风险：<strong>实时面试辅助工具涉及公平性和作弊争议</strong>，部分公司面试条款明确禁止；把它写进简历也可能带来负面印象。
+   - 值得借鉴的只有<strong>功能拆解思路</strong>：语音转录 → 上下文 → 建议生成。这个链路本身是个不错的练手项目，但请自己从零写。
+   - 注意：我无法查看仓库内代码，判断基于 GitHub 元数据和描述。</p>
+</li>
+<li>
+<p><strong>ai-visual-prompt-cookbook — 可以练手，但预期别太高</strong>
+   - 本质是 <strong>JSON 提示词模板库</strong>，不涉及 Agent、RAG 或后端架构。
+   - 对初学者有一定价值：练习<strong>用结构化 JSON 管理提示词</strong>，这是以后做 Prompt 版本管理、评测时的基础习惯。
+   - 建议：花 30 分钟看完，学格式，不要投入更多时间。</p>
+</li>
+</ol>
+<p><strong>本期结论</strong>：没有出现适合你“后端转 AI、Agent 或 RAG”方向的高质量工程仓库。这两条更适合当素材，不适合当教材。</p>
+<hr />
+<h2>三、AI 发展动态（本期 4 条，全部来自 OpenAI）</h2>
+<ol>
+<li><strong>多 Agent 行为与对齐</strong> — 见上，是本期最重要的一条。（https://openai.com/index/surprising-agent-behavior-in-eim1）</li>
+<li><strong>GPT-Live-1.2 全双工视频</strong> — 实时多模态 API 化。（https://openai.com/index/introducing-gpt-live-1-2）</li>
+<li><strong>ChatGPT Intelligent UI 的工程实现</strong> — https://openai.com/index/how-we-built-intelligent-ui
+   - 用了新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。
+   - <strong>这条对你最“对口”</strong>（后端转 AI）：这是典型的“<strong>后端产出结构化响应，客户端负责渲染</strong>”架构。如果你以后做 AI 应用，生成式 UI 的工程边界通常就在这层。建议读原文，不了解细节就不必照搬。</li>
+<li><strong>下一代游戏开发</strong> — https://openai.com/index/next-generation-game-development
+   - 用 GPT-Ada 两周做了两个游戏，其中一个是从零做的。
+   - ⚠️ 这是<strong>厂商自述的案例</strong>，“两周做两个游戏”不等于通用生产力提升。看思路可以，不要当成可复制的工期承诺。</li>
+</ol>
+<p><strong>趋势总结（仅基于本期材料）</strong>：AI 的竞争重点正在从“模型能不能做”转向<strong>Agent 的可靠性控制、实时交互工程化、以及前后端如何协作生成界面</strong>。对个人开发者来说，这些方向都必须具备工程能力，只靠模型调用已经不够。</p>
+<hr />
+<h2>四、国际形势</h2>
+<p><strong>本期国际形势主线只有一条：AI 芯片管制与稀土反制的相互升级。</strong></p>
+<ul>
+<li>一边是美国限制中国获取先进 AI 芯片（材料中提到，但没有细节）；</li>
+<li>另一边是中国据报考虑稀土出口限制，并把管制延伸到含中国稀土的外国制造设备（The Guardian 转引 Reuters，<strong>未获官方确认</strong>）；</li>
+<li>同时 Nvidia 在加强芯片流向追踪（只有标题，无正文）。</li>
+</ul>
+<p><strong>与科技、就业、政策环境的关系（克制版）：</strong>
+- <strong>科技环境</strong>：如果管制范围扩大到“含中国稀土的外国设备”，受影响的不只是矿商，还包括设备商和制造环节。这会提高全球半导体供应链的不确定性。
+- <strong>就业环境</strong>：短期看，不确定性上升会让企业更保守，但<strong>合规、供应链数据、审计追踪类岗位的需求逻辑会更稳固</strong>。这条是从新闻逻辑推的，材料里没有招聘数据支撑。
+- <strong>政策环境</strong>：本期<strong>没有中国官方政策原文</strong>，我不能替你判断政策走向。唯一能做的是标记“待官方确认”。</p>
+<p><strong>明确说明</strong>：本期国际形势材料只有 3 条且 2 条无正文，<strong>不足以支撑更广泛的判断</strong>（如汇率、贸易谈判、地区安全等），我不凑。</p>
+<hr />
+<h2>五、中国国家政策</h2>
+<p><strong>本期缺少该类直接来源，无法输出政策内容。</strong></p>
+<ul>
+<li>收到的 2 条 china_policy 材料标题为乱码，链接分别指向 gov.cn 邮箱页面和中央纪委官网首页，<strong>仅为官网列表页条目，无政策正文、无发布时间</strong>（评分 2.92，为全材料最低）。</li>
+<li>唯一相关信息是上面第 1 条关于稀土出口的报道，但它是<strong>外媒转引报道，不是中国官方发布</strong>。请勿把它当作中国政策来引用。</li>
+<li><strong>建议</strong>：政策类信息如果你要用于判断，请直接查中国政府网政策库原文（www.gov.cn）。我不想在这里给你二手推测。</li>
+</ul>
+<hr />
+<h2>六、给你的具体行动建议</h2>
+<p><strong>本周（1–2 小时）</strong>
+1. 读 OpenAI 的 Intelligent UI 那篇（https://openai.com/index/how-we-built-intelligent-ui），只看架构分层：<strong>响应格式 → 服务端编译 → 客户端运行时 → 渲染</strong>。这是你现在后端背景最能直接用的东西，记一页笔记。
+2. 花 30 分钟看 ai-visual-prompt-cookbook 的 JSON 结构，然后自己写 5 条提示词模板，用 JSON 或 YAML 管起来，加上版本号和备注。<strong>这是为以后做 Prompt 评测打基础，不要当作“学提示词技巧”。</strong></p>
+<p><strong>两周内（练手项目，比看 GitHub 更有价值）</strong>
+3. 自己写一个最小 Agent 项目，要求包含三样东西，不要省略：
+   - 结构化日志（每步输入输出都落文件）
+   - 至少 10 条固定</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>China reportedly considering rare earth export ban after US curbs on AI chips</strong>（www.theguardian.com，评分 4.32）：命中国际关键词 China、chip、semiconductor，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go</strong>（clickorlando.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go – Winnipeg Free Press</strong>（winnipegfreepress.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %</strong>（sandiegouniontribune.com，评分 4.24）：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>A Sonnet for Another Machine</strong>（openai.com，评分 4.0）：命中关键词 AI Agent、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>thebodytheory01-commits/final-round-ai-desktop</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/thebodytheory01-commits/final-round-ai-desktop</li>
+<li>评分：3.88</li>
+<li>简介：Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions Stars: 165; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 165，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>SenpaiSpide664/ai-visual-prompt-cookbook</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook</li>
+<li>评分：3.64</li>
+<li>简介：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation Stars: 162; Forks: 1; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 162，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>A Sonnet for Another Machine</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/surprising-agent-behavior-in-eim1</li>
+<li>评分：4.0</li>
+<li>简介：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</li>
+<li>为什么值得关注：命中关键词 AI Agent、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>The next generation of game development</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/next-generation-game-development</li>
+<li>评分：3.26</li>
+<li>简介：OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>How we built Intelligent UI in ChatGPT</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/how-we-built-intelligent-ui</li>
+<li>评分：3.16</li>
+<li>简介：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Introducing GPT-Live-1.2 with full-duplex video</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/introducing-gpt-live-1-2</li>
+<li>评分：3.16</li>
+<li>简介：GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>China reportedly considering rare earth export ban after US curbs on AI chips</h3>
+<ul>
+<li>来源：www.theguardian.com</li>
+<li>链接：https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips</li>
+<li>评分：4.32</li>
+<li>简介：Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Continue reading...</li>
+<li>为什么值得关注：命中国际关键词 China、chip、semiconductor，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go</h3>
+<ul>
+<li>来源：clickorlando.com</li>
+<li>链接：https://www.clickorlando.com/news/politics/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go</li>
+<li>评分：4.24</li>
+<li>简介：20261222T181500Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go – Winnipeg Free Press</h3>
+<ul>
+<li>来源：winnipegfreepress.com</li>
+<li>链接：https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go</li>
+<li>评分：4.24</li>
+<li>简介：20261222T181500Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %</h3>
+<ul>
+<li>来源：sandiegouniontribune.com</li>
+<li>链接：https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices</li>
+<li>评分：4.24</li>
+<li>简介：20261223T143000Z</li>
+<li>为什么值得关注：命中国际关键词 (global economy OR technology policy OR chip supply chain OR Taiwan)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>é®ç®±</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>å½å®¶çå¯å§åä¼</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.ccdi.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：thebodytheory01-commits/final-round-ai-desktop。</li>
+<li>重点阅读：China reportedly considering rare earth export ban after US curbs on AI chips。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips">China reportedly considering rare earth export ban after US curbs on AI chips</a> - www.theguardian.com</li>
+<li><a href="https://www.clickorlando.com/news/politics/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go">Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go</a> - clickorlando.com</li>
+<li>参考来源：https://www.whec.com/ap-top-news/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go</li>
+<li><a href="https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go">Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go – Winnipeg Free Press</a> - winnipegfreepress.com</li>
+<li><a href="https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices">World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %</a> - sandiegouniontribune.com</li>
+<li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1">A Sonnet for Another Machine</a> - openai.com</li>
+<li><a href="https://github.com/thebodytheory01-commits/final-round-ai-desktop">thebodytheory01-commits/final-round-ai-desktop</a> - GitHub</li>
+<li><a href="https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook">SenpaiSpide664/ai-visual-prompt-cookbook</a> - GitHub</li>
+<li><a href="https://openai.com/index/next-generation-game-development">The next generation of game development</a> - openai.com</li>
+<li><a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a> - openai.com</li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">Introducing GPT-Live-1.2 with full-duplex video</a> - openai.com</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
+<li><a href="http://www.ccdi.gov.cn/">å½å®¶çå¯å§åä¼</a> - 中国政府网</li>
+</ul></main></body></html>
