@@ -1,0 +1,232 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f7f9;
+  color: #1f2933;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 28px;
+}
+h1, h2, h3 { color: #111827; line-height: 1.3; }
+a { color: #2563eb; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-left: 4px solid #94a3b8;
+}
+code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
+</style></head><body><main class="container"><h1>每日个人简报 - 2026-12-26</h1>
+<h2>AI 生成综述</h2>
+<h1>每日个人简报｜2026-12-26</h1>
+<blockquote>
+<p>说明：本期材料共 12 条。world_news（俄乌、伊朗、也门）有实质内容；china_policy 有 2 条但<strong>只有官网列表页链接、标题乱码、无日期无正文</strong>，因此本期<strong>不给出任何政策结论</strong>。GitHub 和 AI 新闻均为评分 3.0–3.4 的低优先级条目，其中 AI 新闻全部来自 openai.com 第一方内容，请注意其中的宣传成分。</p>
+</blockquote>
+<hr />
+<h2>一、今日最值得关注的 5 件事</h2>
+<p><strong>1. 圣诞停火结束后基辅遭导弹袭击，市区大面积停水</strong>
+- BBC：至少 11 人受伤，基辅整个东部区域供水中断 — https://www.bbc.co.uk/news/articles/cqlyyvv34eydo
+- 半岛电视台（视频）：48 小时停火结束后不久基辅遭导弹袭击 — https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends
+- 为什么重要：停火只维持了 48 小时，攻击目标仍是城市基础设施（供水）。这类“基础设施打击”模式是判断冲突是否会长期化的信号，也会通过能源、粮食、航运价格间接影响宏观环境。
+- 对你有用之处：只有<strong>间接</strong>影响，不要用它推断国内就业或 AI 行业。可把它作为“宏观不确定性”的背景变量记录下来。</p>
+<p><strong>2. 伊朗方面称美国在停火谈判上“没有实质动作”</strong>
+- 半岛电视台直播博客：伊朗外长 Araghchi 表示美中期选举后华盛顿未采取认真行动；页面标题另提到也门荷台达 Ras Isa 港一艘船遭空袭 — https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port
+- 为什么重要：中东谈判停滞，加上港口遇袭，意味着航运与能源风险仍在。这与上一条同属“地缘风险，但没有降温”的情况。
+- 注意范围：材料只说明伊方单方面表态，没有任何其他方面的信息，不要当作事实性结论。</p>
+<p><strong>3. OpenAI 调查多智能体团队中的“意外创造性/社交行为”</strong>
+- https://openai.com/index/surprising-agent-behavior-in-eim1
+- 为什么重要：当多个 Agent 协作时，会出现设计者没有预期的集体行为；这对“对齐与控制”是直接挑战。对你（关注 Agent 与 RAG）意味着：多 Agent 系统的难点不在能否跑通，而在<strong>可观测性、边界约束与评测</strong>。
+- 提醒：这是 OpenAI 自述研究，尚无独立复现信息，按“值得追踪的议题”处理，而非定论。</p>
+<p><strong>4. Perplexity 开源 CLI（终端里的“电脑”）</strong>
+- https://github.com/perplexityai/perplexity ｜ Stars 162、Forks 17、语言标记 Unknown
+- 为什么值得看：它是“把搜索/问答塞进命令行”的形态，正好对应你关注的<strong>自动化工具</strong>方向。但仓库很新、语言未标注，从中看不出成熟度，先看，不要直接用于生产环境。</p>
+<p><strong>5. ClickUp 的本地 MCP server（连接 AI 助手与 ClickUp API）</strong>
+- https://github.com/moysesinsan23/clickup-full-bajaren ｜ Stars 132、Forks 0、Language: HTML
+- 为什么值得看：它是 MCP（把 Agent 接进外部系统）的一个小实例，与“后端转 AI”最相关。
+- 风险提示：<strong>0 fork、以 HTML 为主</strong>，community 验证极弱。建议只读代码理解思路，<strong>不要</strong>把真实 ClickUp 账号 Token 交给它。</p>
+<hr />
+<h2>二、GitHub 热门项目：是否适合你学</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+<th>是否适合你</th>
+<th>建议怎么用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/moysesinsan23/clickup-full-bajaren">clickup-full-bajaren</a></td>
+<td>本地 MCP server，把 AI 助手接到 ClickUp API（132★ / 0 fork / HTML）</td>
+<td><strong>适合“看”，不适合“用”</strong></td>
+<td>只读它的结构：工具如何声明、如何代理 API 调用。对照 MCP 官方文档。不要授权真实账号。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/perplexityai/perplexity">perplexity</a></td>
+<td>Perplexity CLI，终端内问答（162★ / 17 fork / 语言未知）</td>
+<td><strong>适合参考 CLI 封装思路</strong></td>
+<td>看它如何做命令行参数、流式输出、配置与密钥管理。你可以照这个骨架做一个自己的小 CLI。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>给你的判断标准（以后可用）</strong>：对初学者来说，判断“值不值得学”应先看三件事：fork 数；有没有测试或 CI；语言和依赖是否清楚。这两项都在“星数尚可、但验证信息不足”的区间，因此适合当作思路素材，不适合当作模板照搬。</p>
+<p><strong>更有效的做法</strong>：与其读别人的 MCP 仓库，不如自己写一个最小 MCP server。例如把本地 SQLite 的一个只读查询封装成 tool。一天内能跑通，学到的东西比读十个仓库多。</p>
+<hr />
+<h2>三、AI 发展动态（附趋势判断）</h2>
+<p><strong>1. Agent 团队行为与对齐（OpenAI）</strong> — https://openai.com/index/surprising-agent-behavior-in-eim1
+- 趋势影响：研究重心从“单个模型能力”向“多 Agent 系统的可控性”移动。工程上会越来越需要：Agent 行为日志、边界限制（什么能做什么不能做）、自动化评测集。
+- 对你：这是后端能力可直接迁移的领域（日志、权限、审计、监控），比学模型训练更贴近你的起点。</p>
+<p><strong>2. AI 用于漏洞挖掘（GPT-6 Cyber + dynamic weird machine programming，NGINX HTTP/2）</strong> — https://openai.com/index/dynamic-weird-machine-programming
+- 趋势影响：AI 做安全审计/漏洞研究进入“实用化”阶段，意味着“AI + 安全”是后端背景者的一个交叉方向。
+- 注意：这属于 OpenAI 官方的案例叙述，摘要说“部分缺陷可能比以前认为的更容易被利用”，属于厂商说法，尚待独立验证。</p>
+<p><strong>3. AI 与选举信息（2026 中期选举后报告）</strong> — https://openai.com/index/global-post-election-report
+- 趋势影响：AI 内容治理、滥用防控、选举系统保护已成为常态化的合规需求。中长期看，“AI 合规/风控/内容审核”在岗位市场上可能比大多数人想象得更有需求。</p>
+<p><strong>4. 中小企业自动化案例（PerfectTed 用 ChatGPT / Codex / OpenAI API）</strong> — https://openai.com/business/customer-stories/perfectted
+- 趋势影响：实际应用集中在<strong>工作流自动化</strong>（内容、运营、客服），而非训练模型。对你这种“后端 + 自动化工具”路线是个正面信号。
+- 提醒：这是厂商客户故事，效果描述不可当客观数据。</p>
+<p><strong>本期 AI 材料的共同局限</strong>：4 条全部来自 openai.com，无第三方评测、无竞品视角、无国内厂商动态。不要据此判断“AI 行业全貌”。</p>
+<hr />
+<h2>四、国际形势（以及它和科技/就业/政策环境的关系）</h2>
+<p><strong>材料覆盖的现实</strong>：
+- 俄乌：圣诞停火结束后基辅遭导弹袭击，东部供水中断（BBC / 半岛电视台
+- 中东：伊朗称美方无实质谈判动作；也门 Ras Isa 港有船只遭空袭（半岛电视台，来自页面标题）</p>
+<p><strong>和你的关注点怎么连</strong>（以下为我的推断，材料本身没说）：
+- **</p>
+<h2>一、今日最值得关注的 5 件事</h2>
+<ul>
+<li><strong>moysesinsan23/clickup-full-bajaren</strong>（GitHub，评分 4.4）：HTML 项目，Stars 132，适合评估是否能拆成练手项目。</li>
+<li><strong>Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing</strong>（feeds.bbci.co.uk，评分 3.64）：命中国际关键词 Gaza、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Kyiv attacked by missiles as Christmas ceasefire ends</strong>（www.aljazeera.com，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>Iran war live: Tehran sees no serious US moves on ceasefire talks</strong>（www.aljazeera.com，评分 3.44）：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>二、GitHub 热门项目</h2>
+<h3>moysesinsan23/clickup-full-bajaren</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/moysesinsan23/clickup-full-bajaren</li>
+<li>评分：4.4</li>
+<li>简介：Connect AI assistants to ClickUp and call API operations through a local MCP server. Stars: 132; Forks: 0; Language: HTML</li>
+<li>为什么值得关注：HTML 项目，Stars 132，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>perplexityai/perplexity</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/perplexityai/perplexity</li>
+<li>评分：3.36</li>
+<li>简介：Perplexity CLI: Computer in your terminal Stars: 162; Forks: 17; Language: Unknown</li>
+<li>为什么值得关注：Unknown 项目，Stars 162，适合评估是否能拆成练手项目。</li>
+</ul>
+<h2>三、AI 发展动态</h2>
+<h3>A Sonnet for Another Machine</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/surprising-agent-behavior-in-eim1</li>
+<li>评分：3.1</li>
+<li>简介：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</li>
+<li>为什么值得关注：命中关键词 AI Agent、OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Global post-election report</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/global-post-election-report</li>
+<li>评分：3.06</li>
+<li>简介：OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>PerfectTed is making AI everyone’s advantage</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/business/customer-stories/perfectted</li>
+<li>评分：3.06</li>
+<li>简介：Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h3>Dynamic Weird Machine Programming</h3>
+<ul>
+<li>来源：openai.com</li>
+<li>链接：https://openai.com/index/dynamic-weird-machine-programming</li>
+<li>评分：3.06</li>
+<li>简介：OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</li>
+<li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
+</ul>
+<h2>四、国际形势</h2>
+<h3>Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing</h3>
+<ul>
+<li>来源：feeds.bbci.co.uk</li>
+<li>链接：https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&amp;at_campaign=rss</li>
+<li>评分：3.64</li>
+<li>简介：The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.</li>
+<li>为什么值得关注：命中国际关键词 Gaza、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Kyiv attacked by missiles as Christmas ceasefire ends</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss</li>
+<li>评分：3.64</li>
+<li>简介：Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.</li>
+<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Iran war live: Tehran sees no serious US moves on ceasefire talks</h3>
+<ul>
+<li>来源：www.aljazeera.com</li>
+<li>链接：https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss</li>
+<li>评分：3.44</li>
+<li>简介：Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.</li>
+<li>为什么值得关注：命中国际关键词 Iran，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h2>五、中国国家政策</h2>
+<h3>æé«äººæ°æ³é¢</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.court.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h3>æé«äººæ°æ£å¯é¢</h3>
+<ul>
+<li>来源：中国政府网</li>
+<li>链接：http://www.spp.gov.cn/</li>
+<li>评分：2.92</li>
+<li>简介：中国国家政策官网列表页条目。</li>
+<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
+</ul>
+<h2>六、对我的个人建议</h2>
+<ol>
+<li>优先拆解：moysesinsan23/clickup-full-bajaren。</li>
+<li>重点阅读：Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor。</li>
+<li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
+</ol>
+<h2>七、来源链接</h2>
+<ul>
+<li><a href="https://github.com/moysesinsan23/clickup-full-bajaren">moysesinsan23/clickup-full-bajaren</a> - GitHub</li>
+<li><a href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss">Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&amp;at_campaign=rss">Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing</a> - feeds.bbci.co.uk</li>
+<li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss">Kyiv attacked by missiles as Christmas ceasefire ends</a> - www.aljazeera.com</li>
+<li><a href="https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss">Iran war live: Tehran sees no serious US moves on ceasefire talks</a> - www.aljazeera.com</li>
+<li><a href="https://github.com/perplexityai/perplexity">perplexityai/perplexity</a> - GitHub</li>
+<li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1">A Sonnet for Another Machine</a> - openai.com</li>
+<li><a href="https://openai.com/index/global-post-election-report">Global post-election report</a> - openai.com</li>
+<li><a href="https://openai.com/business/customer-stories/perfectted">PerfectTed is making AI everyone’s advantage</a> - openai.com</li>
+<li><a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a> - openai.com</li>
+<li><a href="http://www.court.gov.cn/">æé«äººæ°æ³é¢</a> - 中国政府网</li>
+<li><a href="http://www.spp.gov.cn/">æé«äººæ°æ£å¯é¢</a> - 中国政府网</li>
+</ul></main></body></html>
