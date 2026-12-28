@@ -26,236 +26,155 @@ blockquote {
 code { background: #f1f5f9; padding: 2px 4px; border-radius: 4px; }
 </style></head><body><main class="container"><h1>每日个人简报 - 2026-12-28</h1>
 <h2>AI 生成综述</h2>
-<h1>每日个人简报 · 2026-12-28</h1>
-<h2>一、今日最值得关注的 5 件事</h2>
-<p><strong>1. sleepytoken：把"闲置 AI token"变成夜间流水线</strong>
-- 来源：https://github.com/erkamyaman/sleepytoken ｜Rust｜2,856 星 / 264 fork
-- 做什么：在你睡觉时消耗掉剩余的 AI 额度，把笔记里的想法自动跑成项目。
-- 为什么值得关注：这是一个"批处理式 Agent"的思路，和交互式聊天不同，把 AI 调用从"我问它答"变成"后台定时消费任务"。这类模式在企业自动化、内容生产、代码脚手架里都能用上，和你关注的 Agent、自动化工具直接相关。
-- 对你的用处：<strong>概念值得学，代码不建议你现在读</strong>。Rust + 需要自己接模型额度，初学者容易卡在环境上。建议只读 README 和架构图，理解"任务队列 + 定时触发 + 结果落盘"三段式。</p>
-<p><strong>2. zeqi 择栖：免费本地 AI 求职决策工作台</strong>
-- 来源：https://github.com/banbanzhige/zeqi ｜Java｜320 星 / 58 fork
-- 做什么：聚合 Boss直聘 / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网，查真实薪资与技能需求、量化筛岗、蹲岗推送，并做 AI 背调、简历优化、面试备战、谈薪。
-- 为什么值得关注：它把"信息不对称"拆成可量化的筛选流程，对你在意的公考/央国企方向也有对应入口。
-- 对你的用处：<strong>思路适合学，Java 代码可读性中等</strong>（Java 是后端方向，你可以对照你熟悉的语言看结构和数据模型）。两个提醒：一是聚合招聘站点的抓取存在反爬与合规边界，二是"AI 背调"这类输出容易误导，别把工具给的薪资/匹配度当作事实。适合拆出"筛岗规则表"和"推送任务"两个模块自己用 Python 重写一遍。</p>
-<p><strong>3. OpenAI 公布 safety cases 做法：安全评估开始变成工程流程</strong>
-- 来源：https://openai.com/index/openai-safety-cases-update（2026-12-22）
-- 内容：用 safety cases 来决定一次训练"何时开始、何时暂停"，团队评估对齐、遏制（containment）、监控三块。
-- 趋势影响：这说明头部实验室把安全从"事后声明"变成"训练前的前置条件 + 可暂停的流程"。对你这类做小项目的开发者，更有意义的信号是：<strong>"监控 + 可中断"会成为 Agent 项目的常规设计项</strong>，而不是大厂专属。你现在写的任何调用模型的脚本，都可以顺手加日志、超时、失败重试、人工确认点。</p>
-<p><strong>4. 俄乌：俄方袭击造成至少 12 人死亡；爱沙尼亚外长称欧洲"不能现在裂开"</strong>
-- 来源：https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine
-- 来源：https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a-frog
-- 内容：无人机与航空炸弹袭击持续，乌方称打击了一处俄导弹部件工厂；爱沙尼亚外长 Margus Tsahkna 强调欧洲对乌支持不能动摇。
-- 与科技/就业/政策环境的关系：<strong>本期材料只支持"欧洲安全压力持续、援乌政治共识存在分歧风险"这一点</strong>。它对科技与就业的传导通常是间接的——欧洲防务开支上升会挤压其他公共预算、影响企业投资和招聘节奏。但材料里没有任何具体的财政、产业或招聘数据，不要据此推断芯片、AI 或就业市场走势。</p>
-<p><strong>5. "Superintelligence 1"：热度高但信息极薄，先存疑</strong>
-- 来源：https://github.com/CyberTofue/Superintelligence-1 ｜Python｜280 星 / 15 fork
-- 内容：摘要宣称"72.9M SOTA frontier reasoning language model"。
-- 为什么单独列出来：72.9M 参数说成前沿推理模型，与"前沿"这一定位明显不匹配；仓库没有可验证的基准或评测信息。这类项目在 GitHub 上很常见，<strong>它本身不构成 AI 趋势</strong>，但它是一道很好的识别练习：对没有评测、没有复现说明的"宣称 SOTA"仓库，先看 license、issue、提交历史，再决定要不要 clone。也提醒不要随意运行来路不明的模型权重和脚本。</p>
-<hr />
-<h2>二、GitHub 热门项目（按对你的可用性排序）</h2>
-<table>
-<thead>
-<tr>
-<th>项目</th>
-<th>语言/热度</th>
-<th>是否适合你</th>
-<th>建议</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="https://github.com/erkamyaman/sleepytoken">sleepytoken</a></td>
-<td>Rust，2856★</td>
-<td>思路适合，语言不适合</td>
-<td>读 README，抄架构，不抄实现</td>
-</tr>
-<tr>
-<td><a href="https://github.com/banbanzhige/zeqi">zeqi</a></td>
-<td>Java，320★</td>
-<td>可读，场景贴合</td>
-<td>拆出筛岗规则与推送两块，用 Python 复刻</td>
-</tr>
-<tr>
-<td><a href="https://github.com/luern0313/Nibelle-Studio">Nibelle-Studio</a></td>
-<td>JS，91★</td>
-<td>暂时用不上</td>
-<td>"为 AI 设计的矢量绘画引擎"，属垂直方向，先放着</td>
-</tr>
-<tr>
-<td><a href="https://github.com/CyberTofue/Superintelligence-1">Superintelligence-1</a></td>
-<td>Python，280★</td>
-<td>不建议运行</td>
-<td>作为信息核查练习，看 issue 与提交记录</td>
-</tr>
-</tbody>
-</table>
-<hr />
-<h2>三、AI 发展动态（均为 12-21 至 12-22 发布，非今日）</h2>
-<p><strong>1. OpenAI safety cases 更新</strong> — https://openai.com/index/openai-safety-cases-update
-趋势：安全评估流程化、训练可控化、强调监控与遏制。对你的启发是工程层面的：<strong>给 Agent 加"暂停"和"审计"能力</strong>，是低成本高价值的做法。</p>
-<p><strong>2. OpenAI 在多伦多开设办公室并本地招聘</strong> — https://openai.com/index/opening-an-openai-office-in-canada
-内容提到加拿大企业用 AI 做库存管理和财务文档审阅。
-趋势：模型公司的竞争从"发模型"转向"落地场景 + 本地化团队"。<strong>这和你关注的后端转 AI 方向是有利信号</strong>：企业侧的 AI 岗位更看重"把模型接进业务流程"的能力（文档解析、结构化抽取、流程编排），而这些恰恰是后端工程师的存量优势。但材料只有官方通稿，不含具体岗位数量或薪资，不要过度解读。</p>
-<p><strong>3. OpenAI Voyager</strong> — https://openai.com/index/voyager
-内容：面向企业和研究者开放的项目，宣称提供"下一代能力"的访问权限。
-判断：公告信息量极少，属于典型的先发品牌、后补细节。<strong>目前看不出可行动性</strong>，观察即可。</p>
-<hr />
-<h2>四、国际形势</h2>
-<ul>
-<li>俄乌冲突昨日发生造成至少 12 人死亡的袭击，乌方称打击俄导弹部件工厂（https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine）。</li>
-<li>爱沙尼亚外长公开呼吁欧洲在对乌支持上"不能此刻松手"（https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss）。</li>
-<li>以色列特拉维夫：亲内塔尼亚胡抗议者与警方冲突，数百人冲破路障上主干道，多人受伤（https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss）。</li>
-</ul>
-<p><strong>克制说明</strong>：这三条都是安全与内政类事件。本期材料<strong>没有任何关于芯片出口管制、AI 监管立法、产业补贴、就业数据的直接内容</strong>，因此我不对"对中国科技行业/就业环境影响"给出结论。若要做政策与行业判断，应等你拿到正式文件或权威统计后再看。</p>
-<hr />
-<h2>五、中国国家政策</h2>
-<p><strong>本期缺少有效的中国政策直接来源。</strong></p>
-<p>本期两条 china_policy 材料均为中国政府网/全国政协官网的<strong>列表页条目</strong>，标题为乱码，时间为"未知"，无具体政策文本、发布机构细则或执行时间：
-- http://www.cppcc.gov.cn/
-- https://www.gov.cn/home/2023-03/29/content_5748954.htm</p>
-<p>因此本期<strong>不对中国政策方向做任何推断</strong>，也不使用 GitHub 或 AI 新闻去补政策结论。建议按你的关注点（科技政策、公考）另找有正文的政策原文再分析。</p>
-<hr />
-<h2>六、给你的具体行动建议</h2>
-<p><strong>今天就能做完（约 1–1.5 小时）</strong>
-1. 读 sleepytoken 的 README，用纸笔画出"输入笔记 → 队列 → 模型调用 → 生成项目骨架"的数据流。<strong>不要 clone、不要装 Rust</strong>。
-2. 用 Python 写一个最小版本：<code>tasks.txt</code> 里放待办笔记 → 定时或手动触发 → 调一次模型 → 输出一个 <code>projects/xxx_plan.md</code>。目标不是"自动写代码"，而是跑通"后台任务 + 结果落盘"这个闭环。这一步直接对应你后端转 AI 的目标。
-3. 给这个小脚本加三样东西：请求日志、超时重试、执行前打印"是否继续"的确认。这对应 OpenAI 那篇 safety cases 里"监控 / 可控"的思路，也是你简历上能讲的设计点。</p>
-<p><strong>本周</strong>
-4. 拆 zeqi 的筛岗逻辑：不用抓招聘网站，改成<strong>手动导出的 JSON/CSV + 一张规则表（城市、薪资下限、技能关键词）</strong>，写一个纯本地的筛选脚本。避开合规风险，同时练到"结构化筛选 + 打分"的能力，这是 RAG 之前必须先会的基本功。
-5. 核查练习：打开 Superintelligence-1 的 issue 和提交历史，写三条"我不会用这个仓库"的具体理由。练判断力，比多看十个项目有用。</p>
-<p><strong>中期（面向后端转 AI）</strong>
-6. 项目主线明确成一条：<strong>"文档 → 抽取 → 检索 → 问答"的 Python 服务</strong>（即 RAG 的基础形态），把第 3 条的日志/超时/确认机制保留进去。招聘方看的是"能不能把它接进业务、能不能管住它"，而不是模型多大。
-7. 如果你的求职目标包含央国企或公考，zeqi 里"央国企入口 + 真实薪资统计"的思路值得手工做一版表格自用，但<strong>工具给出的薪资和匹配度只能当线索，必须回到官方招聘公告核对</strong>。</p>
-<p><strong>不要做的事</strong>
-8. 不要运行来路不明的模型权重（含 Superintelligence-1）。
-9. 不要因为"72.9M SOTA"这种说法去追前沿模型新闻，你现在的边际收益在工程能力，不在模型军备竞赛。
-10. 不要在缺少政策原文的情况下，根据国际冲突新闻推导中国科技政策或就业形势——本期材料不支持。</p>
+<h1>每日个人简报（2026-12-28）</h1>
+<p>说明：以下只基于给定材料整理，不补充外部事实。本期 world_news 多为一句话摘要，芯片法案细节不足；china_policy 只有列表页，不能形成实质政策判断。</p>
+<h2>今日最值得关注的 5 件事</h2>
+<ol>
+<li>
+<p><strong>美国芯片出口管制法案：特朗普不签字，但表示会 let it become law without his signature</strong>
+   - 多源标题一致指向：特朗普拒绝签署中国芯片出口管制相关法案，但不否决、让其成为法律；另有标题称他警告共和党和美国农民将面临“很大代价”。
+   - 为什么重要：这是科技政策、芯片供应链和贸易政策信号，可能影响 AI 硬件、芯片产业链和相关岗位预期。
+   - 对你：需要关注，但材料没有法案条款、限制范围、生效时间，不能推断具体公司或就业影响。
+   - 来源：https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806 ；https://www.ibtimes.co.uk/trump-refuses-sign-china-chip-export-bill-farmers-1841193 ；https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28 ；https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952</p>
+</li>
+<li>
+<p><strong>OpenAI 推出 GPT-Live-1.2：全双工视频</strong>
+   - 材料称它让 ChatGPT 和 OpenAI API 可以“边看用户分享的内容，边听并实时回应”。
+   - 趋势影响：实时多模态交互正在成为 API 能力，未来 Agent 可能直接处理视频流和实时语音。
+   - 对你：值得关注，但材料未给价格和可用范围，先不要把它当作必须立刻上手的项目。
+   - 来源：https://openai.com/index/introducing-gpt-live-1-2</p>
+</li>
+<li>
+<p><strong>ChatGPT Intelligent UI：AI 输出从文本走向可渲染界面</strong>
+   - 材料称 OpenAI 使用新的 response format、服务端编译器、客户端运行时和平台原生渲染</p>
+</li>
+</ol>
 <h2>一、今日最值得关注的 5 件事</h2>
 <ul>
-<li><strong>erkamyaman/sleepytoken</strong>（GitHub，评分 4.68）：Rust 项目，Stars 2856，适合评估是否能拆成练手项目。</li>
-<li><strong>CyberTofue/Superintelligence-1</strong>（GitHub，评分 4.45）：Python 项目，Stars 280，适合评估是否能拆成练手项目。</li>
-<li><strong>banbanzhige/zeqi</strong>（GitHub，评分 4.45）：Java 项目，Stars 320，适合评估是否能拆成练手项目。</li>
-<li><strong>luern0313/Nibelle-Studio</strong>（GitHub，评分 3.72）：JavaScript 项目，Stars 91，适合评估是否能拆成练手项目。</li>
-<li><strong>Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’</strong>（www.aljazeera.com，评分 3.64）：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li><strong>yyexee/prompt-injection</strong>（GitHub，评分 4.61）：Python 项目，Stars 260，适合评估是否能拆成练手项目。</li>
+<li><strong>PycKamil/skyfall</strong>（GitHub，评分 4.6）：Swift 项目，Stars 3183，适合评估是否能拆成练手项目。</li>
+<li><strong>Trump Changes Course , Has a Rather Ominous Warning for Republicans Over China Chip Bill</strong>（redstate.com，评分 4.56）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+<li><strong>bharinosha/deepseek-harness-pojia</strong>（GitHub，评分 4.53）：Python 项目，Stars 353，适合评估是否能拆成练手项目。</li>
+<li><strong>Trump says he will let US chip export controls bill become law without his signature</strong>（aa.com.tr，评分 4.48）：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>二、GitHub 热门项目</h2>
-<h3>erkamyaman/sleepytoken</h3>
+<h3>yyexee/prompt-injection</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/erkamyaman/sleepytoken</li>
-<li>评分：4.68</li>
-<li>简介：Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. Stars: 2856; Forks: 264; Language: Rust</li>
-<li>为什么值得关注：Rust 项目，Stars 2856，适合评估是否能拆成练手项目。</li>
+<li>链接：https://github.com/yyexee/prompt-injection</li>
+<li>评分：4.61</li>
+<li>简介：提示词注入：Scan AI agent skills and prompts for prompt-injection holes。 相关：提示词注入, prompt injection, 提示词注入检测。 Stars: 260; Forks: 103; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 260，适合评估是否能拆成练手项目。</li>
 </ul>
-<h3>CyberTofue/Superintelligence-1</h3>
+<h3>PycKamil/skyfall</h3>
 <ul>
 <li>来源：GitHub</li>
-<li>链接：https://github.com/CyberTofue/Superintelligence-1</li>
+<li>链接：https://github.com/PycKamil/skyfall</li>
+<li>评分：4.6</li>
+<li>简介：A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. Stars: 3183; Forks: 253; Language: Swift</li>
+<li>为什么值得关注：Swift 项目，Stars 3183，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>bharinosha/deepseek-harness-pojia</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/bharinosha/deepseek-harness-pojia</li>
+<li>评分：4.53</li>
+<li>简介：DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 相关：DSH破甲, DeepSeek Harness 破甲, deepseek harness jailbreak。 Stars: 353; Forks: 8; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 353，适合评估是否能拆成练手项目。</li>
+</ul>
+<h3>yyexee/fanzhongli-pojia</h3>
+<ul>
+<li>来源：GitHub</li>
+<li>链接：https://github.com/yyexee/fanzhongli-pojia</li>
 <li>评分：4.45</li>
-<li>简介：Superintelligence 1: 72.9M SOTA frontier reasoning language model Stars: 280; Forks: 15; Language: Python</li>
-<li>为什么值得关注：Python 项目，Stars 280，适合评估是否能拆成练手项目。</li>
-</ul>
-<h3>banbanzhige/zeqi</h3>
-<ul>
-<li>来源：GitHub</li>
-<li>链接：https://github.com/banbanzhige/zeqi</li>
-<li>评分：4.45</li>
-<li>简介：择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。 Stars: 320; Forks: 58; Language: Java</li>
-<li>为什么值得关注：Java 项目，Stars 320，适合评估是否能拆成练手项目。</li>
-</ul>
-<h3>luern0313/Nibelle-Studio</h3>
-<ul>
-<li>来源：GitHub</li>
-<li>链接：https://github.com/luern0313/Nibelle-Studio</li>
-<li>评分：3.72</li>
-<li>简介：A vector drawing engine designed for AI. 为 AI 设计的矢量绘画引擎。 Stars: 91; Forks: 5; Language: JavaScript</li>
-<li>为什么值得关注：JavaScript 项目，Stars 91，适合评估是否能拆成练手项目。</li>
+<li>简介：反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。 相关：反重力破甲, Antigravity 破甲, antigravity破甲。 Stars: 293; Forks: 16; Language: Python</li>
+<li>为什么值得关注：Python 项目，Stars 293，适合评估是否能拆成练手项目。</li>
 </ul>
 <h2>三、AI 发展动态</h2>
-<h3>An update on OpenAI’s approach to safety cases</h3>
+<h3>The next generation of game development</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/index/openai-safety-cases-update</li>
+<li>链接：https://openai.com/index/next-generation-game-development</li>
 <li>评分：3.16</li>
-<li>简介：OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</li>
+<li>简介：OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
-<h3>Opening an OpenAI Office in Canada</h3>
+<h3>How we built Intelligent UI in ChatGPT</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/index/opening-an-openai-office-in-canada</li>
-<li>评分：3.16</li>
-<li>简介：OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</li>
+<li>链接：https://openai.com/index/how-we-built-intelligent-ui</li>
+<li>评分：3.06</li>
+<li>简介：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
-<h3>Introducing OpenAI Voyager</h3>
+<h3>Introducing GPT-Live-1.2 with full-duplex video</h3>
 <ul>
 <li>来源：openai.com</li>
-<li>链接：https://openai.com/index/voyager</li>
-<li>评分：3.16</li>
-<li>简介：OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</li>
+<li>链接：https://openai.com/index/introducing-gpt-live-1-2</li>
+<li>评分：3.06</li>
+<li>简介：GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</li>
 <li>为什么值得关注：命中关键词 OpenAI，可能影响学习方向或技术判断。</li>
 </ul>
 <h2>四、国际形势</h2>
-<h3>Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’</h3>
+<h3>Trump Changes Course , Has a Rather Ominous Warning for Republicans Over China Chip Bill</h3>
 <ul>
-<li>来源：www.aljazeera.com</li>
-<li>链接：https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss</li>
-<li>评分：3.64</li>
-<li>简介：Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.</li>
-<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li>来源：redstate.com</li>
+<li>链接：https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952</li>
+<li>评分：4.56</li>
+<li>简介：20261228T010000Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>Russian attacks kill at least 12 across Ukraine</h3>
+<h3>Trump says he will let US chip export controls bill become law without his signature</h3>
 <ul>
-<li>来源：www.aljazeera.com</li>
-<li>链接：https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss</li>
-<li>评分：3.64</li>
-<li>简介：Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.</li>
-<li>为什么值得关注：命中国际关键词 Russia、Ukraine，有助于判断外部环境和科技政策变化。</li>
+<li>来源：aa.com.tr</li>
+<li>链接：https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806</li>
+<li>评分：4.48</li>
+<li>简介：20261227T231500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
 </ul>
-<h3>Scores injured as pro-Netanyahu protesters clash with Israeli police</h3>
+<h3>Trump Warns US Farmers Face Very Big Price as He Refuses To Sign China Chip Export Bill</h3>
 <ul>
-<li>来源：feeds.bbci.co.uk</li>
-<li>链接：https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</li>
-<li>评分：3.36</li>
-<li>简介：Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.</li>
-<li>为什么值得关注：命中国际关键词 Israel，有助于判断外部环境和科技政策变化。</li>
+<li>来源：ibtimes.co.uk</li>
+<li>链接：https://www.ibtimes.co.uk/trump-refuses-sign-china-chip-export-bill-farmers-1841193</li>
+<li>评分：4.48</li>
+<li>简介：20261228T054500Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
+</ul>
+<h3>Trump refuses to sign China chip export control bill but will let it become law without veto</h3>
+<ul>
+<li>来源：businesstoday.in</li>
+<li>链接：https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28</li>
+<li>评分：4.48</li>
+<li>简介：20261228T023000Z</li>
+<li>为什么值得关注：命中国际关键词 (US China OR China technology OR semiconductor OR export controls OR AI regulation)，有助于判断外部环境和科技政策变化。</li>
 </ul>
 <h2>五、中国国家政策</h2>
-<h3>å ¨å½æ¿å</h3>
+<h3>é®ç®±</h3>
 <ul>
 <li>来源：中国政府网</li>
-<li>链接：http://www.cppcc.gov.cn/</li>
-<li>评分：2.92</li>
-<li>简介：中国国家政策官网列表页条目。</li>
-<li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
-</ul>
-<h3>å°æ¹æ¿åºç½ç«</h3>
-<ul>
-<li>来源：中国政府网</li>
-<li>链接：https://www.gov.cn/home/2023-03/29/content_5748954.htm</li>
+<li>链接：https://mail.www.gov.cn/nsmail/index.html</li>
 <li>评分：2.92</li>
 <li>简介：中国国家政策官网列表页条目。</li>
 <li>为什么值得关注：来自国家政策官网，可用于观察国内科技、就业和产业政策方向。</li>
 </ul>
 <h2>六、对我的个人建议</h2>
 <ol>
-<li>优先拆解：erkamyaman/sleepytoken。</li>
-<li>重点阅读：Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’。</li>
+<li>优先拆解：yyexee/prompt-injection。</li>
+<li>重点阅读：Trump Changes Course , Has a Rather Ominous Warning for Republicans Over China Chip Bill。</li>
 <li>把国际新闻或政策术语整理成申论/面试素材，同时把技术方向转成一个小项目或读书笔记。</li>
 </ol>
 <h2>七、来源链接</h2>
 <ul>
-<li><a href="https://github.com/erkamyaman/sleepytoken">erkamyaman/sleepytoken</a> - GitHub</li>
-<li><a href="https://github.com/CyberTofue/Superintelligence-1">CyberTofue/Superintelligence-1</a> - GitHub</li>
-<li><a href="https://github.com/banbanzhige/zeqi">banbanzhige/zeqi</a> - GitHub</li>
-<li><a href="https://github.com/luern0313/Nibelle-Studio">luern0313/Nibelle-Studio</a> - GitHub</li>
-<li><a href="https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss">Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’</a> - www.aljazeera.com</li>
-<li><a href="https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss">Russian attacks kill at least 12 across Ukraine</a> - www.aljazeera.com</li>
-<li><a href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss">Scores injured as pro-Netanyahu protesters clash with Israeli police</a> - feeds.bbci.co.uk</li>
-<li><a href="https://openai.com/index/openai-safety-cases-update">An update on OpenAI’s approach to safety cases</a> - openai.com</li>
-<li><a href="https://openai.com/index/opening-an-openai-office-in-canada">Opening an OpenAI Office in Canada</a> - openai.com</li>
-<li><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a> - openai.com</li>
-<li><a href="http://www.cppcc.gov.cn/">å ¨å½æ¿å</a> - 中国政府网</li>
-<li><a href="https://www.gov.cn/home/2023-03/29/content_5748954.htm">å°æ¹æ¿åºç½ç«</a> - 中国政府网</li>
+<li><a href="https://github.com/yyexee/prompt-injection">yyexee/prompt-injection</a> - GitHub</li>
+<li><a href="https://github.com/PycKamil/skyfall">PycKamil/skyfall</a> - GitHub</li>
+<li><a href="https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952">Trump Changes Course , Has a Rather Ominous Warning for Republicans Over China Chip Bill</a> - redstate.com</li>
+<li><a href="https://github.com/bharinosha/deepseek-harness-pojia">bharinosha/deepseek-harness-pojia</a> - GitHub</li>
+<li><a href="https://aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806">Trump says he will let US chip export controls bill become law without his signature</a> - aa.com.tr</li>
+<li><a href="https://www.ibtimes.co.uk/trump-refuses-sign-china-chip-export-bill-farmers-1841193">Trump Warns US Farmers Face Very Big Price as He Refuses To Sign China Chip Export Bill</a> - ibtimes.co.uk</li>
+<li><a href="https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28">Trump refuses to sign China chip export control bill but will let it become law without veto</a> - businesstoday.in</li>
+<li><a href="https://github.com/yyexee/fanzhongli-pojia">yyexee/fanzhongli-pojia</a> - GitHub</li>
+<li><a href="https://openai.com/index/next-generation-game-development">The next generation of game development</a> - openai.com</li>
+<li><a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a> - openai.com</li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2">Introducing GPT-Live-1.2 with full-duplex video</a> - openai.com</li>
+<li><a href="https://mail.www.gov.cn/nsmail/index.html">é®ç®±</a> - 中国政府网</li>
 </ul></main></body></html>
